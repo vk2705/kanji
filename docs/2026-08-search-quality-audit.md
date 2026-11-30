@@ -31655,3 +31655,27 @@ this job either way, same as every preceding daily entry's reasoning — the
 pending count is zero regardless of which routine the notice is read as
 covering. Per the task's own guardrail ("If the worklist has 0 pending
 rows, just say so in the doc entry and stop"), stopping here.
+
+## 2026-11-30 — full re-review: 0 pending rows, no-op
+
+Daily firing of the full re-review chunk job (all 3,000 Japanese kanji,
+`docs/kanji_full_review.json` / `backend/full_review.py`). Pre-work checks:
+`git status` showed no uncommitted `backend/data.txt` or
+`docs/kanji_full_review.json` changes (no prior run died midway) — only the
+usual nightly-rebuilt `docs/decomposition_worklist.json` and
+`docs/kanji_review_coverage.tsv`, plus unrelated stray files on this shared
+box, left alone per the task's own instructions. `git pull --no-rebase
+origin master` was already up to date (`d9a4683`, same HEAD the hanzi job
+above saw). `backend/kanji.db` exists.
+
+`cd backend && ./venv/bin/python3 full_review.py --pending-count` returned
+`0 pending / 3000 total` — every Japanese kanji has already been decided
+(keep/fixed/needs-render). Per the task's own guardrail ("If there are 0
+pending rows, say so in the doc entry and stop"), no chunk to work today.
+
+No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
+and no `backend/data.txt` edits were made. The file's top-of-file stop
+notice (2026-11-24, addressed to the search-quality-audit project-lead
+routine specifically) is moot for this job either way, same as the
+preceding daily entries' reasoning — the pending count is zero regardless
+of which routine the notice is read as covering. Stopping here.
