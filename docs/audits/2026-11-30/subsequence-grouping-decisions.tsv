@@ -1,0 +1,74 @@
+host_id	host	frame	candidate_id	candidate	gap	remainder	decision	note
+rtk78	具	78	rtk2190	且	1	rtk8	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk94	別	94	rtk90	召	1	rtk922	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk403	武	403	rtk405	正	1	kangxi56	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk426	裏	426	rtk423	衣	1	rtk185	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk428	哀	428	rtk423	衣	1	rtk11	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk579	遂	579	rtk578	逐	1	kangxi12	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk606	準	606	rtk2891	隼	1	rtk137	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk631	壇	631	rtk2303	坦	2	kangxi8, rtk630	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk663	憂	663	rtk38	百	3	rtk639, kangxi14, kangxi34	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk749	更	749	rtk746	丈	1	rtk12	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk890	聴	890	rtk886	恥	2	rtk10, kangxi122	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1073	褒	1073	rtk423	衣	1	rtk1072	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1074	傑	1074	rtk1038	休	1	kangxi136	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1108	瓦	1108	rtk95	丁	2	prim-pipe, kangxi3	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1121	喚	1121	rtk69	句	3	rtk4, rtk112, kangxi13	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1228	尋	1228	rtk2959	吋	1	kangxi58, rtk80	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1257	曹	1257	rtk30	旦	1	rtk1256	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1294	勝	1294	rtk2534	肋	1	prim-quarter	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1321	強	1321	rtk1320	弘	1	rtk556	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1333	顎	1333	rtk1330	号	2	rtk64, rtk1	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1488	擁	1488	rtk716	推	1	rtk1484	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1601	刹	1601	rtk1600	刈	1	rtk207	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1756	欄	1756	rtk544	棟	1	rtk1743	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1758	倉	1758	rtk1157	戸	2	prim-meeting, rtk11	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1793	束	1793	rtk39	中	1	rtk1, rtk8, rtk207	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1793	束	1793	rtk215	杏	1	prim-pipe, rtk1, rtk8	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1793	束	1793	rtk224	本	2	prim-pipe, rtk11, rtk8	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1793	束	1793	rtk229	未	2	prim-pipe, rtk11, rtk8	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1793	束	1793	rtk230	末	2	prim-pipe, rtk11, rtk8	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1793	束	1793	rtk2297	呆	1	prim-pipe, rtk1, rtk8	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk1887	黄	1887	rtk1934	共	1	rtk1186	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk1950	亜	1950	rtk39	中	1	rtk1	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk2039	面	2039	rtk2190	且	1	kangxi4	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2046	呉	2046	rtk55	只	1	prim-chair	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk2052	極	2052	rtk215	杏	1	rtk752, rtk1, prim-snare	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2052	極	2052	rtk1330	号	3	rtk752, rtk207, rtk1	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2052	極	2052	rtk1331	朽	1	rtk11, rtk752, rtk1	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2052	極	2052	rtk2297	呆	1	rtk752, rtk1, prim-snare	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2067	為	2067	rtk1128	勿	3	prim-fire-radical, prim-katakana-yu, kangxi3	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk2120	鬱	2120	rtk1849	杉	4	rtk2116, rtk207, kangxi14, kangxi192	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2160	能	2160	rtk482	比	1	rtk13, kangxi28	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2196	丹	2196	rtk95	丁	1	prim-katakana-no, kangxi3	reject-noncontiguous-overlap	The matched pieces overlap or cross the host geometry and do not form a coherent visible component.
+rtk2258	脩	2258	rtk1265	用	1	kangxi9, kangxi66	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2278	咎	2278	rtk311	各	1	rtk1023	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2394	梁	2394	rtk88	刃	1	rtk137, rtk207	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2394	梁	2394	rtk138	氷	2	rtk87, rtk207	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2394	梁	2394	rtk139	永	2	rtk87, rtk207	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2394	梁	2394	rtk2390	沐	1	rtk87, kangxi3	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2440	藝	2440	rtk450	芸	3	rtk161, kangxi10, rtk44	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2449	蘭	2449	rtk35	旧	1	rtk1, rtk207, rtk1743, prim-mugwort	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2449	蘭	2449	rtk224	本	1	prim-pipe, rtk12, rtk1743, prim-mugwort	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2449	蘭	2449	rtk229	未	1	prim-pipe, rtk12, rtk1743, prim-mugwort	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2449	蘭	2449	rtk230	末	1	prim-pipe, rtk12, rtk1743, prim-mugwort	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2449	蘭	2449	rtk1747	間	1	prim-pipe, rtk1, rtk207, prim-mugwort	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2449	蘭	2449	rtk1704	華	3	rtk12, rtk207, rtk1743	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2557	橘	2557	rtk107	兄	2	rtk1311, rtk207, kangxi13	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2557	橘	2557	rtk215	杏	1	rtk1311, kangxi10, kangxi13	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2557	橘	2557	rtk2297	呆	1	rtk1311, kangxi10, kangxi13	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2569	橿	2569	rtk224	本	1	rtk14	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2569	橿	2569	rtk229	未	1	rtk14	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2569	橿	2569	rtk230	末	1	rtk14	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2607	牽	2607	rtk1484	玄	1	kangxi14, rtk260	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2620	畢	2620	rtk1186	由	3	kangxi55, rtk1, rtk1	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2620	畢	2620	rtk1194	甲	3	kangxi55, rtk1, rtk1	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2620	畢	2620	rtk1198	申	3	kangxi55, rtk1, rtk1	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2634	碧	2634	rtk279	皇	1	rtk118	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2682	篠	2682	rtk1038	休	1	rtk1007, prim-pipe, kangxi66	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2705	纏	2705	rtk2345	庄	2	rtk1431, rtk185, kangxi10	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2748	訊	2748	rtk359	計	1	rtk75	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2878	鼎	2878	rtk2190	且	1	prim-pipe, rtk1297, prim-half-turtle	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2907	卿	2907	rtk2199	卯	1	prim-silver-grain	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2913	壷	2913	rtk39	中	1	rtk1, rtk341, kangxi14	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.
+rtk2942	黎	2942	rtk2651	黍	1	rtk1128	superseded-by-top-level-grouping	Use the separately rendered operator/top-level grouping; do not add this crossing subsequence.

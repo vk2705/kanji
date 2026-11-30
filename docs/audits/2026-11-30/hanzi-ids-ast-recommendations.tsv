@@ -1,0 +1,894 @@
+id	character	script	ids	operator	direct_children	current_glyph_terms	decision	group_candidates	unavailable_children
+hanzi-4e02	丂	zh-Hani	⿱一㇉	⿱	一 + ㇉	一	needs-component-row		㇉
+hanzi-4e03	七	zh-Hani	⿻㇀乚	⿻	㇀ + 乚	乚	needs-component-row		㇀
+hanzi-4e07	万	zh-Hans	⿱一⿰丿𠃌	⿱	一 + ⿰丿𠃌	一 + 丿 + 𠃌	mixed-level-extra-parts		
+hanzi-4e0a	上	zh-Hani	⿱⺊一	⿱	⺊ + 一	一	needs-component-row		⺊
+hanzi-4e0c	丌	zh-Hani	⿱一⿰丿丨	⿱	一 + ⿰丿丨	一 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-4e0d	不	zh-Hani	⿱一③	⿱	一 + ③	一	needs-component-row		③
+hanzi-4e0e	与	zh-Hans	⿹②一	⿹	② + 一	一	needs-component-row		②
+hanzi-4e1a	业	zh-Hans	⿱④一	⿱	④ + 一	一	needs-component-row		④
+hanzi-4e21	両	zh-Hani	⿱一⿻冂山	⿱	一 + ⿻冂山	一 + 冂 + 山	mixed-level-extra-parts		
+hanzi-4e24	两	zh-Hans	⿱一⿻冂从	⿱	一 + ⿻冂从	一 + 冂 + 从	mixed-level-extra-parts		
+hanzi-4e25	严	zh-Hans	⿳一④厂	⿳	一 + ④ + 厂	一 + 厂	needs-component-row		④
+hanzi-4e27	丧	zh-Hans	⿱⿻土丷⿰𠄌⿺乀丿	⿱	⿻土丷 + ⿰𠄌⿺乀丿	土 + 丷 + 𠄌 + 乀 + 丿	mixed-level-extra-parts		
+hanzi-4e2e	丮	zh-Hani	⿹⺄⿻二丨	⿹	⺄ + ⿻二丨	二 + 丨	needs-component-row		⺄
+hanzi-4e33	丳	zh-Hani	⿻吕⿰丿丨	⿻	吕 + ⿰丿丨	吕 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-4e34	临	zh-Hans	⿰〢⿱⿱𠂉丶𫩏	⿰	〢 + ⿱⿱𠂉丶𫩏	𠂉 + 丶 + 𫩏	needs-component-row		〢
+hanzi-4e3d	丽	zh-Hans	⿱一⿰⿵冂丶⿵冂丶	⿱	一 + ⿰⿵冂丶⿵冂丶	一 + 冂 + 丶 + 冂 + 丶	mixed-level-extra-parts		
+hanzi-4e3e	举	zh-Hans	⿱兴⿻二丨	⿱	兴 + ⿻二丨	兴 + 二 + 丨	mixed-level-extra-parts		
+hanzi-4e4b	之	zh-Hani	⿱丶②	⿱	丶 + ②	丶	needs-component-row		②
+hanzi-4e4c	乌	zh-Hans	⿹③一	⿹	③ + 一	一	needs-component-row		③
+hanzi-4e54	乔	zh-Hans	⿱夭⿰丿丨	⿱	夭 + ⿰丿丨	夭 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-4e55	乕	zh-Hani	⿸𠂆⿻⿻二丨冂	⿸	𠂆 + ⿻⿻二丨冂	𠂋 + 冂	needs-component-row		𠂆
+hanzi-4e7f	乿	zh-Hani	⿰⿱爫糸乚	⿰	⿱爫糸 + 乚	爫 + 糸 + 乚	mixed-level-extra-parts		
+hanzi-4e80	亀	zh-Hani	⿱𠂊⿻日电	⿱	𠂊 + ⿻日电	𠂊 + 日 + 电	mixed-level-extra-parts		
+hanzi-4e81	亁	zh-Hani	⿰⿱十旱乞	⿰	⿱十旱 + 乞	十 + 旱 + 乞	mixed-level-extra-parts		
+hanzi-4e87	亇	zh-Hani	⿱𠂉丨	⿱	𠂉 + 丨	𠂊 + 亅	source-mismatch		
+hanzi-4e89	争	zh-Hans	⿱𠂊⿻⿻コ一亅	⿱	𠂊 + ⿻⿻コ一亅	𠂊 + 一 + 亅	mixed-level-extra-parts		
+hanzi-4e99	亙	zh-Hani	⿳一④一	⿳	一 + ④ + 一	一 + 一	needs-component-row		④
+hanzi-4e9e	亞	zh-Hant	⿳一⑥一	⿳	一 + ⑥ + 一	一 + 一	needs-component-row		⑥
+hanzi-4e9f	亟	zh-Hani	⿱⿻了叹一	⿱	⿻了叹 + 一	了 + 叹 + 一	mixed-level-extra-parts		
+hanzi-4ea6	亦	zh-Hani	⿱亠④	⿱	亠 + ④	亠	needs-component-row		④
+hanzi-4ea7	产	zh-Hans	⿱⿱亠丷厂	⿱	⿱亠丷 + 厂	亠 + 丷 + 厂	mixed-level-extra-parts		
+hanzi-4ead	亭	zh-Hani	⿱⿳亠口冖丁	⿱	⿳亠口冖 + 丁	亠 + 口 + 冖 + 丁	mixed-level-extra-parts		
+hanzi-4eae	亮	zh-Hani	⿱⿳亠口冖几	⿱	⿳亠口冖 + 几	亠 + 口 + 冖 + 几	mixed-level-extra-parts		
+hanzi-4eb0	亰	zh-Hani	⿱亠⿱日小	⿱	亠 + ⿱日小	亠 + 日 + 小	mixed-level-extra-parts		
+hanzi-4eb3	亳	zh-Hani	⿱⿳亠口冖乇	⿱	⿳亠口冖 + 乇	亠 + 口 + 冖 + 乇	mixed-level-extra-parts		
+hanzi-4eb4	亴	zh-Hani	⿳⿳亠口冖土九	⿳	⿳亠口冖 + 土 + 九	亠 + 口 + 冖 + 土 + 九	mixed-level-extra-parts		
+hanzi-4eb7	亷	zh-Hani	⿸产⿻⿻コ一④	⿸	产 + ⿻⿻コ一④	产 + 一	mixed-level-extra-parts		
+hanzi-4eca	今	zh-Hani	⿱亽㇇	⿱	亽 + ㇇	亽	needs-component-row		㇇
+hanzi-4ecb	介	zh-Hani	⿱人⿰丿丨	⿱	人 + ⿰丿丨	人 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-4ed2	仒	zh-Hani	⿱人⺀	⿱	人 + ⺀	人	needs-component-row		⺀
+hanzi-4efa	仺	zh-Hani	⿱人⿷匚一	⿱	人 + ⿷匚一	人 + 匚 + 一	mixed-level-extra-parts		
+hanzi-4f1e	伞	zh-Hans	⿱人⿻丷十	⿱	人 + ⿻丷十	人 + 丷 + 十	mixed-level-extra-parts		
+hanzi-4f24	伤	zh-Hans	⿰亻⿱𠂉力	⿰	亻 + ⿱𠂉力	亻 + 𠂉 + 力	mixed-level-extra-parts		
+hanzi-4f83	侃	zh-Hani	⿰亻⿱口𫶧	⿰	亻 + ⿱口𫶧	亻 + 口 + 𫶧	mixed-level-extra-parts		
+hanzi-4faf	侯	zh-Hani	⿰亻⿱ユ矢	⿰	亻 + ⿱ユ矢	亻 + 矢	mixed-level-extra-parts		
+hanzi-4fb4	侴	zh-Hani	⿱亼⿰丑刂	⿱	亼 + ⿰丑刂	亼 + 丑 + 刂	mixed-level-extra-parts		
+hanzi-4fe2	俢	zh-Hani	⿰亻⿱夂彡	⿰	亻 + ⿱夂彡	亻 + 夂 + 彡	mixed-level-extra-parts		
+hanzi-4fee	修	zh-Hani	⿰⿰亻丨⿱夂彡	⿰	⿰亻丨 + ⿱夂彡	亻 + 丨 + 夂 + 彡	mixed-level-extra-parts		
+hanzi-5009	倉	zh-Hant	⿱亼⿸⿴尸一口	⿱	亼 + ⿸⿴尸一口	亽 + 尸 + 一 + 口	recommend-grouped-primary	亼	
+hanzi-500f	倏	zh-Hani	⿰⿰亻丨⿱夂犬	⿰	⿰亻丨 + ⿱夂犬	亻 + 丨 + 夂 + 犬	mixed-level-extra-parts		
+hanzi-5010	倐	zh-Hani	⿰⿰亻丨⿱夂火	⿰	⿰亻丨 + ⿱夂火	亻 + 丨 + 夂 + 火	mixed-level-extra-parts		
+hanzi-5019	候	zh-Hani	⿰⿰亻丨⿱ユ矢	⿰	⿰亻丨 + ⿱ユ矢	亻 + 丨 + 矢	mixed-level-extra-parts		
+hanzi-5079	偹	zh-Hani	⿰⿰亻丨备	⿰	⿰亻丨 + 备	亻 + 丨 + 备	mixed-level-extra-parts		
+hanzi-507c	偼	zh-Hani	⿰亻⿳⺊⿻コ一龰	⿰	亻 + ⿳⺊⿻コ一龰	亻 + 一 + 龰 + 龰	mixed-level-extra-parts		
+hanzi-5098	傘	zh-Hant	⿱人⿻十𠈌	⿱	人 + ⿻十𠈌	人 + 十 + 𠈌	mixed-level-extra-parts		
+hanzi-50bc	傼	zh-Hani	⿰亻⿱廿⿻口夫	⿰	亻 + ⿱廿⿻口夫	亻 + 廿 + 口 + 夫	mixed-level-extra-parts		
+hanzi-50c3	僃	zh-Hani	⿰亻⿱艹⿹勹用	⿰	亻 + ⿱艹⿹勹用	亻 + 艹 + 勹 + 用	mixed-level-extra-parts		
+hanzi-50ca	僊	zh-Hani	⿰亻⿱䙲巳	⿰	亻 + ⿱䙲巳	亻 + 䙲 + 巳	mixed-level-extra-parts		
+hanzi-50f2	僲	zh-Hani	⿰亻⿱覀舛	⿰	亻 + ⿱覀舛	亻 + 覀 + 舛	mixed-level-extra-parts		
+hanzi-5130	儰	zh-Hant	⿰亻蒍	⿰	亻 + 蒍	亻 + 蔿	source-mismatch		
+hanzi-5135	儵	zh-Hani	⿰⿰亻丨⿱夂黑	⿰	⿰亻丨 + ⿱夂黑	亻 + 丨 + 夂 + 黑	mixed-level-extra-parts		
+hanzi-5149	光	zh-Hani	⿱⺌兀	⿱	⺌ + 兀	兀	source-mismatch		
+hanzi-514d	免	zh-Hani	⿳𠂊𫩏儿	⿳	𠂊 + 𫩏 + 儿	｜ + 一 + 勹 + 儿	needs-component-row		𫩏
+hanzi-514e	兎	zh-Hani	⿱丿⿷⑤丶	⿱	丿 + ⿷⑤丶	丿 + 丶	mixed-level-extra-parts		
+hanzi-515c	兜	zh-Hani	⿱⿲②白コ儿	⿱	⿲②白コ + 儿	白 + 儿	mixed-level-extra-parts		
+hanzi-5160	兠	zh-Hani	⿱⿴北白儿	⿱	⿴北白 + 儿	北 + 白 + 儿	mixed-level-extra-parts		
+hanzi-5169	兩	zh-Hant	⿱一⿻巾𠓜	⿱	一 + ⿻巾𠓜	一 + 巾 + 𠓜	mixed-level-extra-parts		
+hanzi-516a	兪	zh-Hani	⿱亼⿰月巜	⿱	亼 + ⿰月巜	亼 + 月 + 巜 + 巜	mixed-level-extra-parts		
+hanzi-516f	兯	zh-Hani	⿱丷⿱𠃌丨	⿱	丷 + ⿱𠃌丨	丷 + 𠃌 + 丨	mixed-level-extra-parts		
+hanzi-5176	其	zh-Hani	⿱⿱⑤一八	⿱	⿱⑤一 + 八	一 + 八	mixed-level-extra-parts		
+hanzi-5177	具	zh-Hani	⿱⿴且一八	⿱	⿴且一 + 八	且 + 一 + 八	mixed-level-extra-parts		
+hanzi-5178	典	zh-Hani	⿱⑥八	⿱	⑥ + 八	八	needs-component-row		⑥
+hanzi-517b	养	zh-Hans	⿳䒑夫⿰丿丨	⿳	䒑 + 夫 + ⿰丿丨	䒑 + 夫 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-517c	兼	zh-Hani	⿱䒑⿻⿻コ一④	⿱	䒑 + ⿻⿻コ一④	䒑 + 一	mixed-level-extra-parts		
+hanzi-518e	冎	zh-Hani	⿱⿵冂𠃍冂	⿱	⿵冂𠃍 + 冂	冂 + 𠃍	mixed-level-extra-parts		
+hanzi-51a6	冦	zh-Hani	⿱冖⿺元攴	⿱	冖 + ⿺元攴	冖 + 元 + 攴	mixed-level-extra-parts		
+hanzi-51ac	冬	zh-Hans	⿱夂⺀	⿱	夂 + ⺀	夂	needs-component-row		⺀
+hanzi-51ad	冭	zh-Hani	⿱大⺀	⿱	大 + ⺀	大	needs-component-row		⺀
+hanzi-51eb	凫	zh-Hans	⿹④几	⿹	④ + 几	几	needs-component-row		④
+hanzi-51fb	击	zh-Hans	⿱⿻二丨凵	⿱	⿻二丨 + 凵	二 + 丨 + 凵	mixed-level-extra-parts		
+hanzi-51fd	函	zh-Hani	⿶凵⿻了⿱丷八	⿶	凵 + ⿻了⿱丷八	凵 + 了 + 丷 + 八	mixed-level-extra-parts		
+hanzi-51fe	凾	zh-Hani	⿶凵⿻了叹	⿶	凵 + ⿻了叹	凵 + 了 + 叹	mixed-level-extra-parts		
+hanzi-5201	刁	zh-Hani	⿹𠃌㇀	⿹	𠃌 + ㇀	𠃌	needs-component-row		㇀
+hanzi-5203	刃	zh-Hani	⿹𠃌㐅	⿹	𠃌 + 㐅	刀 + 丶	source-mismatch		
+hanzi-5236	制	zh-Hans	⿰⿻牛冂刂	⿰	⿻牛冂 + 刂	牛 + 冂 + 刂	mixed-level-extra-parts		
+hanzi-5246	剆	zh-Hani	⿰⿱丶⑤刂	⿰	⿱丶⑤ + 刂	丶 + 刂	mixed-level-extra-parts		
+hanzi-5289	劉	zh-Hant	⿰⿱⿰③刀金刂	⿰	⿱⿰③刀金 + 刂	刀 + 金 + 刂	mixed-level-extra-parts		
+hanzi-52c6	勆	zh-Hani	⿰⿱丶⑤力	⿰	⿱丶⑤ + 力	丶 + 力	mixed-level-extra-parts		
+hanzi-52d9	務	zh-Hant	⿰矛⿱攵力	⿰	矛 + ⿱攵力	矛 + 务	mixed-level-extra-parts		
+hanzi-52ff	勿	zh-Hani	⿹勹⿱丿丿	⿹	勹 + ⿱丿丿	勹 + 丿 + 丿	mixed-level-extra-parts		
+hanzi-5313	匓	zh-Hani	⿹勹⿰⑤殳	⿹	勹 + ⿰⑤殳	勹 + 殳	mixed-level-extra-parts		
+hanzi-5317	北	zh-Hani	⿰③匕	⿰	③ + 匕	匕	needs-component-row		③
+hanzi-5340	區	zh-Hant	⿷匸品	⿷	匸 + 品	匚 + 品	source-mismatch		
+hanzi-5342	卂	zh-Hani	⿹⺄十	⿹	⺄ + 十	十	needs-component-row		⺄
+hanzi-534a	半	zh-Hani	⿱丷⿻二丨	⿱	丷 + ⿻二丨	丷 + 二 + 丨	mixed-level-extra-parts		
+hanzi-5351	卑	zh-Hani	⿱⿻白丿十	⿱	⿻白丿 + 十	白 + 丿 + 十	mixed-level-extra-parts		
+hanzi-5353	卓	zh-Hani	⿱⺊早	⿱	⺊ + 早	早	needs-component-row		⺊
+hanzi-5355	单	zh-Hans	⿱丷⿻甲一	⿱	丷 + ⿻甲一	丷 + 甲 + 一	mixed-level-extra-parts		
+hanzi-5357	南	zh-Hani	⿱十⿵冂𢆉	⿱	十 + ⿵冂𢆉	十 + 冂 + 𢆉	mixed-level-extra-parts		
+hanzi-5358	単	zh-Hani	⿱𭕄⿻甲一	⿱	𭕄 + ⿻甲一	𭕄 + 甲 + 一	mixed-level-extra-parts		
+hanzi-5360	占	zh-Hani	⿱⺊口	⿱	⺊ + 口	口	needs-component-row		⺊
+hanzi-5362	卢	zh-Hans	⿱⺊尸	⿱	⺊ + 尸	尸	needs-component-row		⺊
+hanzi-5363	卣	zh-Hani	⿱⺊囙	⿱	⺊ + 囙	囙 + 囙	needs-component-row		⺊
+hanzi-5364	卤	zh-Hans	⿱⺊龱	⿱	⺊ + 龱	龱 + 龱	needs-component-row		⺊
+hanzi-5365	卥	zh-Hani	⿱⺊⿴囗⿻⿱丿丿丶	⿱	⺊ + ⿴囗⿻⿱丿丿丶	卜 + 囗 + 丿 + 丿 + 丶	needs-component-row		⺊
+hanzi-5368	卨	zh-Hant	⿱⺊咼	⿱	⺊ + 咼	咼	needs-component-row		⺊
+hanzi-536b	卫	zh-Hans	⿱⿱𠃌丨一	⿱	⿱𠃌丨 + 一	𠃌 + 丨 + 一	mixed-level-extra-parts		
+hanzi-536c	卬	zh-Hani	⿰②卩	⿰	② + 卩	卩	needs-component-row		②
+hanzi-5370	印	zh-Hani	⿰③卩	⿰	③ + 卩	卩	needs-component-row		③
+hanzi-5373	即	zh-Hani	⿰⑤卩	⿰	⑤ + 卩	卩	needs-component-row		⑤
+hanzi-537f	卿	zh-Hani	⿲𠂎⑤卩	⿲	𠂎 + ⑤ + 卩	𠂎 + 卩	needs-component-row		⑤
+hanzi-539f	原	zh-Hani	⿸厂⿱白小	⿸	厂 + ⿱白小	厂 + 白 + 小	mixed-level-extra-parts		
+hanzi-53af	厯	zh-Hani	⿸𠩵⿺乚⿰丶丶	⿸	𠩵 + ⿺乚⿰丶丶	𠩵 + 乚 + 丶 + 丶	needs-component-row		𠩵
+hanzi-53be	厾	zh-Hani	⿹⺄去	⿹	⺄ + 去	去	needs-component-row		⺄
+hanzi-53cf	叏	zh-Hani	⿱⿻ユ丨又	⿱	⿻ユ丨 + 又	ユ + 丨 + 又	mixed-level-extra-parts		
+hanzi-53d3	叓	zh-Hani	⿱⿻一中又	⿱	⿻一中 + 又	一 + 中 + 又	mixed-level-extra-parts		
+hanzi-53d7	受	zh-Hani	⿱⿱爫冖又	⿱	⿱爫冖 + 又	爫 + 冖 + 又	mixed-level-extra-parts		
+hanzi-53da	叚	zh-Hani	⿰⑤⿱コ又	⿰	⑤ + ⿱コ又	又	needs-component-row		⑤
+hanzi-53df	叟	zh-Hani	⿱⿻臼丨又	⿱	⿻臼丨 + 又	臼 + 丨 + 又	mixed-level-extra-parts		
+hanzi-5411	向	zh-Hans	⿵⿱丿冂口	⿵	⿱丿冂 + 口	丿 + 冂 + 口	mixed-level-extra-parts		
+hanzi-5433	吳	zh-Hant	⿺⿱𠃑大口	⿺	⿱𠃑大 + 口	𠃑 + 大 + 口	mixed-level-extra-parts		
+hanzi-5449	呉	zh-Hani	⿳⿺𠃑口一八	⿳	⿺𠃑口 + 一 + 八	𠃑 + 口 + 一 + 八	mixed-level-extra-parts		
+hanzi-5468	周	zh-Hani	⿵⺆𠮷	⿵	⺆ + 𠮷	冂 + 𠮷	needs-component-row		⺆
+hanzi-54f6	哶	zh-Hani	⿰口⺸	⿰	口 + ⺸	口	needs-component-row		⺸
+hanzi-5510	唐	zh-Hani	⿸广⿱肀口	⿸	广 + ⿱肀口	广 + 肀 + 口	mixed-level-extra-parts		
+hanzi-5518	唘	zh-Hani	⿱⿰石又口	⿱	⿰石又 + 口	石 + 又 + 口	mixed-level-extra-parts		
+hanzi-5546	商	zh-Hani	⿱⿱亠丷冏	⿱	⿱亠丷 + 冏	亠 + 丷 + 冏	mixed-level-extra-parts		
+hanzi-5547	啇	zh-Hani	⿱⿱亠丷⿵冂古	⿱	⿱亠丷 + ⿵冂古	亠 + 丷 + 冂 + 古	mixed-level-extra-parts		
+hanzi-5553	啓	zh-Hant	⿱⿰戶攵口	⿱	⿰戶攵 + 口	𢼄 + 口	mixed-level-extra-parts		
+hanzi-556c	啬	zh-Hans	⿱⿻土丷回	⿱	⿻土丷 + 回	土 + 丷 + 回	mixed-level-extra-parts		
+hanzi-5584	善	zh-Hani	⿱⿱羊䒑口	⿱	⿱羊䒑 + 口	羊 + 䒑 + 口	mixed-level-extra-parts		
+hanzi-55aa	喪	zh-Hant	⿱⿻土吅⿰𠄌⿺乀丿	⿱	⿻土吅 + ⿰𠄌⿺乀丿	土 + 吅 + 吅 + 𠄌 + 乀 + 丿	mixed-level-extra-parts		
+hanzi-55ae	單	zh-Hant	⿱吅⿻甲一	⿱	吅 + ⿻甲一	吅 + 吅 + 甲 + 一	mixed-level-extra-parts		
+hanzi-55c7	嗇	zh-Hant	⿱⿻土从回	⿱	⿻土从 + 回	土 + 从 + 回	mixed-level-extra-parts		
+hanzi-55e3	嗣	zh-Hani	⿰⿱口𠕁司	⿰	⿱口𠕁 + 司	口 + 𠕁 + 司	mixed-level-extra-parts		
+hanzi-5606	嘆	zh-Hant	⿰口⿱廿⿻口夫	⿰	口 + ⿱廿⿻口夫	口 + 廿 + 口 + 夫	mixed-level-extra-parts		
+hanzi-563c	嘼	zh-Hani	⿱⿱㽞一口	⿱	⿱㽞一 + 口	㽞 + 一 + 口	mixed-level-extra-parts		
+hanzi-5645	噅	zh-Hant	⿰口為	⿰	口 + 為	口 + 爲	source-mismatch		
+hanzi-5669	噩	zh-Hani	⿱⿻干㗊一	⿱	⿻干㗊 + 一	干 + 㗊 + 一	mixed-level-extra-parts		
+hanzi-56a2	嚢	zh-Hani	⿳⿻一中冖⿳八𠀎𧘇	⿳	⿻一中 + 冖 + ⿳八𠀎𧘇	一 + 中 + 冖 + 八 + 𠀎 + 𧘇	mixed-level-extra-parts		
+hanzi-56ba	嚺	zh-Hani	⿰口⿺辶⿱罒㒸	⿰	口 + ⿺辶⿱罒㒸	口 + 辶 + 罒 + 㒸	mixed-level-extra-parts		
+hanzi-56ca	囊	zh-Hani	⿳⿻一中冖⿱⿱吅𠀎𧘇	⿳	⿻一中 + 冖 + ⿱⿱吅𠀎𧘇	一 + 中 + 冖 + 吅 + 吅 + 𠀎 + 𧘇	mixed-level-extra-parts		
+hanzi-56cf	囏	zh-Hani	⿰⿱廿⿻口夫喜	⿰	⿱廿⿻口夫 + 喜	廿 + 口 + 夫 + 喜	mixed-level-extra-parts		
+hanzi-56df	囟	zh-Hani	⿴⿱丿囗㐅	⿴	⿱丿囗 + 㐅	丿 + 囗 + 㐅	mixed-level-extra-parts		
+hanzi-56ea	囪	zh-Hant	⿴⿱丿囗⿻⿱丿丿丶	⿴	⿱丿囗 + ⿻⿱丿丿丶	丿 + 囗 + 丿 + 丿 + 丶	mixed-level-extra-parts		
+hanzi-56ec	囬	zh-Hani	⿴囗④	⿴	囗 + ④	囗 + 日	needs-component-row		④
+hanzi-56f1	囱	zh-Hans	⿴⿱丿囗夂	⿴	⿱丿囗 + 夂	丿 + 囗 + 夂	mixed-level-extra-parts		
+hanzi-56f3	図	zh-Hani	⿴囗⿱⺀乂	⿴	囗 + ⿱⺀乂	囗 + 乂	mixed-level-extra-parts		
+hanzi-5700	圀	zh-Hani	⿴囗⿱八方	⿴	囗 + ⿱八方	囗 + 八 + 方	mixed-level-extra-parts		
+hanzi-5705	圅	zh-Hani	⿱龴⿴囗𢆉	⿱	龴 + ⿴囗𢆉	龴 + 囗 + 𢆉	mixed-level-extra-parts		
+hanzi-5717	圗	zh-Hani	⿴囗⿳厶十囬	⿴	囗 + ⿳厶十囬	囗 + 厶 + 十 + 囬	mixed-level-extra-parts		
+hanzi-5719	圙	zh-Hani	⿴囗⿱八面	⿴	囗 + ⿱八面	囗 + 八 + 面	mixed-level-extra-parts		
+hanzi-5728	在	zh-Hani	⿸③土	⿸	③ + 土	土	needs-component-row		③
+hanzi-575a	坚	zh-Hans	⿱⿰〢又土	⿱	⿰〢又 + 土	又 + 土	mixed-level-extra-parts		
+hanzi-5782	垂	zh-Hani	⿳丿⑥一	⿳	丿 + ⑥ + 一	丿 + 一	needs-component-row		⑥
+hanzi-57c0	埀	zh-Hani	⿳丿⿻⿻二丨北一	⿳	丿 + ⿻⿻二丨北 + 一	丿 + 二 + 丨 + 北 + 一	mixed-level-extra-parts		
+hanzi-57d3	埓	zh-Hani	⿰土⿱④寸	⿰	土 + ⿱④寸	土 + 寽	mixed-level-extra-parts		
+hanzi-5803	堃	zh-Hani	⿱⿰方方土	⿱	⿰方方 + 土	方 + 方 + 土	mixed-level-extra-parts		
+hanzi-5807	堇	zh-Hani	⿱廿⿻口龶	⿱	廿 + ⿻口龶	廿 + 口 + 龶	mixed-level-extra-parts		
+hanzi-5818	堘	zh-Hani	⿰土⿱龹土	⿰	土 + ⿱龹土	土 + 龹 + 龹 + 土	mixed-level-extra-parts		
+hanzi-5836	堶	zh-Hani	⿰土⿱左月	⿰	土 + ⿱左月	土 + 左 + 月	mixed-level-extra-parts		
+hanzi-5841	塁	zh-Hani	⿳田⿱丷八土	⿳	田 + ⿱丷八 + 土	田 + 丷 + 八 + 土	mixed-level-extra-parts		
+hanzi-584d	塍	zh-Hani	⿰月⿱龹土	⿰	月 + ⿱龹土	月 + 龹 + 龹 + 土	mixed-level-extra-parts		
+hanzi-58ca	壊	zh-Hani	⿰土⿱十𭾱	⿰	土 + ⿱十𭾱	土 + 十 + 𭾱	mixed-level-extra-parts		
+hanzi-58ed	壭	zh-Hani	⿱士⿱𠃌丨	⿱	士 + ⿱𠃌丨	士 + 𠃌 + 丨	mixed-level-extra-parts		
+hanzi-58f7	壷	zh-Hani	⿱士⑧	⿱	士 + ⑧	士	needs-component-row		⑧
+hanzi-58fa	壺	zh-Hant	⿱士⿳冖⑥一	⿱	士 + ⿳冖⑥一	士 + 冖 + 一	mixed-level-extra-parts		
+hanzi-58fd	壽	zh-Hant	⿳⿳士乛工一吋	⿳	⿳士乛工 + 一 + 吋	士 + 乛 + 工 + 一 + 吋	mixed-level-extra-parts		
+hanzi-5900	夀	zh-Hani	⿱⑧吋	⿱	⑧ + 吋	吋	needs-component-row		⑧
+hanzi-5910	夐	zh-Hani	⿳⿱𠂊𠔿目夂	⿳	⿱𠂊𠔿 + 目 + 夂	𠂊 + 𠔿 + 目 + 夂	mixed-level-extra-parts		
+hanzi-5911	夑	zh-Hani	⿱⿲火言火夂	⿱	⿲火言火 + 夂	火 + 言 + 火 + 夂	mixed-level-extra-parts		
+hanzi-5912	夒	zh-Hani	⿱⿳一⿲止自巳八夂	⿱	⿳一⿲止自巳八 + 夂	一 + 止 + 自 + 巳 + 八 + 夂	mixed-level-extra-parts		
+hanzi-5913	夓	zh-Hani	⿳⿴𦥑𦣻八夂	⿳	⿴𦥑𦣻 + 八 + 夂	𦥑 + 𦣻 + 八 + 夂	mixed-level-extra-parts		
+hanzi-591c	夜	zh-Hani	⿱亠⿰亻⿴夂丶	⿱	亠 + ⿰亻⿴夂丶	亠 + 亻 + 夂 + 丶	mixed-level-extra-parts		
+hanzi-5922	夢	zh-Hant	⿱⿳艹罒冖夕	⿱	⿳艹罒冖 + 夕	𦭝 + 冖 + 夕	mixed-level-extra-parts		
+hanzi-5923	夣	zh-Hani	⿱⿳𠫓罒冖夕	⿱	⿳𠫓罒冖 + 夕	𠫓 + 罒 + 冖 + 夕	mixed-level-extra-parts		
+hanzi-5930	夰	zh-Hani	⿱大⿰丿丨	⿱	大 + ⿰丿丨	大 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-5949	奉	zh-Hani	⿱𡗗⿻二丨	⿱	𡗗 + ⿻二丨	𡗗 + 二 + 丨	mixed-level-extra-parts		
+hanzi-594d	奍	zh-Hani	⿱龹⿰丿丨	⿱	龹 + ⿰丿丨	龹 + 龹 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-5950	奐	zh-Hant	⿱⿱𠂊𠔿大	⿱	⿱𠂊𠔿 + 大	𠂊 + 冂 + 八 + 大	mixed-level-extra-parts		
+hanzi-5956	奖	zh-Hans	⿱⿰丬夕大	⿱	⿰丬夕 + 大	丬 + 夕 + 大	mixed-level-extra-parts		
+hanzi-5965	奥	zh-Hans	⿱⿵⿱丿冂米大	⿱	⿵⿱丿冂米 + 大	丿 + 冂 + 米 + 大	mixed-level-extra-parts		
+hanzi-5967	奧	zh-Hant	⿱⿵⿱丿冂釆大	⿱	⿵⿱丿冂釆 + 大	丿 + 冂 + 釆 + 大	mixed-level-extra-parts		
+hanzi-59bb	妻	zh-Hani	⿱⿻十⿻コ一女	⿱	⿻十⿻コ一 + 女	十 + コ + 一 + 女	mixed-level-extra-parts		
+hanzi-5a41	婁	zh-Hant	⿱⑧女	⿱	⑧ + 女	女	needs-component-row		⑧
+hanzi-5a74	婴	zh-Hans	⿱⿰贝贝女	⿱	⿰贝贝 + 女	贝 + 贝 + 女	mixed-level-extra-parts		
+hanzi-5aa0	媠	zh-Hani	⿰女⿱左月	⿰	女 + ⿱左月	女 + 左 + 月	mixed-level-extra-parts		
+hanzi-5aab	媫	zh-Hani	⿰女⿳⺊⿻コ一龰	⿰	女 + ⿳⺊⿻コ一龰	女 + ⺊ + コ + 一 + 龰 + 龰	mixed-level-extra-parts		
+hanzi-5ab5	媵	zh-Hani	⿰月⿱龹女	⿰	月 + ⿱龹女	月 + 龹 + 龹 + 女	mixed-level-extra-parts		
+hanzi-5ad3	嫓	zh-Hani	⿰女⿱⿱𠂊𠔿比	⿰	女 + ⿱⿱𠂊𠔿比	女 + 𠂊 + 𠔿 + 比	mixed-level-extra-parts		
+hanzi-5ae8	嫨	zh-Hani	⿰女⿱廿⿻口夫	⿰	女 + ⿱廿⿻口夫	女 + 廿 + 口 + 夫	mixed-level-extra-parts		
+hanzi-5b0a	嬊	zh-Hani	⿳廿⿴北口女	⿳	廿 + ⿴北口 + 女	廿 + 北 + 口 + 女	mixed-level-extra-parts		
+hanzi-5b0e	嬎	zh-Hani	⿰女⿺免生	⿰	女 + ⿺免生	女 + 免 + 生	mixed-level-extra-parts		
+hanzi-5b14	嬔	zh-Hani	⿰女⿺兔生	⿰	女 + ⿺兔生	女 + 兔 + 生	mixed-level-extra-parts		
+hanzi-5b34	嬴	zh-Hani	⿱吂⿲月女凡	⿱	吂 + ⿲月女凡	吂 + 吂 + 月 + 女 + 凡	mixed-level-extra-parts		
+hanzi-5b3e	嬾	zh-Hant	⿰女賴	⿰	女 + 賴	女 + 頼	source-mismatch		
+hanzi-5b58	存	zh-Hani	⿸③子	⿸	③ + 子	子	needs-component-row		③
+hanzi-5b5b	孛	zh-Hani	⿱⿱十冖子	⿱	⿱十冖 + 子	十 + 冖 + 子	mixed-level-extra-parts		
+hanzi-5bbb	宻	zh-Hani	⿳宀⿻又丷山	⿳	宀 + ⿻又丷 + 山	宀 + 又 + 丷 + 山	mixed-level-extra-parts		
+hanzi-5bbc	宼	zh-Hani	⿱宀⿺元女	⿱	宀 + ⿺元女	宀 + 元 + 女	mixed-level-extra-parts		
+hanzi-5bc5	寅	zh-Hani	⿱宀⿳一由八	⿱	宀 + ⿳一由八	宀 + 一 + 由 + 八	mixed-level-extra-parts		
+hanzi-5bc7	寇	zh-Hani	⿱宀⿺元攴	⿱	宀 + ⿺元攴	宀 + 元 + 攴	mixed-level-extra-parts		
+hanzi-5bce	寎	zh-Hani	⿱宀⿰爿丙	⿱	宀 + ⿰爿丙	宀 + 爿 + 丙	mixed-level-extra-parts		
+hanzi-5bd0	寐	zh-Hani	⿱宀⿰爿未	⿱	宀 + ⿰爿未	宀 + 爿 + 未	mixed-level-extra-parts		
+hanzi-5bd2	寒	zh-Hani	⿱𡨄⺀	⿱	𡨄 + ⺀	𡨄	needs-component-row		𡨄 + ⺀
+hanzi-5bd5	寕	zh-Hani	⿱㝉⿳丿罒丁	⿱	㝉 + ⿳丿罒丁	㝉 + 丿 + 罒 + 丁	needs-component-row		㝉
+hanzi-5bdd	寝	zh-Hans	⿱宀⿰丬𠬶	⿱	宀 + ⿰丬𠬶	宀 + 丬 + 𠬶	mixed-level-extra-parts		
+hanzi-5be1	寡	zh-Hani	⿳宀⿱丆且分	⿳	宀 + ⿱丆且 + 分	宀 + 丆 + 且 + 分	mixed-level-extra-parts		
+hanzi-5bea	寪	zh-Hant	⿱宀為	⿱	宀 + 為	宀 + 爲	source-mismatch		
+hanzi-5bec	寬	zh-Hant	⿱宀⿱艹⿷見丶	⿱	宀 + ⿱艹⿷見丶	宀 + 萈 + 萈	mixed-level-extra-parts		
+hanzi-5bf1	寱	zh-Hani	⿱宀⿰爿臬	⿱	宀 + ⿰爿臬	宀 + 爿 + 臬	mixed-level-extra-parts		
+hanzi-5c02	専	zh-Hani	⿱𤰔寸	⿱	𤰔 + 寸	一 + 由 + 寸	needs-component-row		𤰔
+hanzi-5c07	將	zh-Hant	⿰爿⿱⿴𠂊冫寸	⿰	爿 + ⿱⿴𠂊冫寸	爿 + 𠂊 + 冫 + 寸	mixed-level-extra-parts		
+hanzi-5c08	專	zh-Hant	⿱⑧寸	⿱	⑧ + 寸	寸	needs-component-row		⑧
+hanzi-5c0b	尋	zh-Hant	⿳彐⿰工口寸	⿳	彐 + ⿰工口 + 寸	彐 + 工 + 口 + 寸	mixed-level-extra-parts		
+hanzi-5c0d	對	zh-Hant	⿰⿱业𦍌寸	⿰	⿱业𦍌 + 寸	业 + 𦍌 + 寸	mixed-level-extra-parts		
+hanzi-5c1a	尚	zh-Hani	⿱⺌冋	⿱	⺌ + 冋	冋	source-mismatch		
+hanzi-5c39	尹	zh-Hani	⿻⿻コ一丿	⿻	⿻コ一 + 丿	コ + 一 + 丿	mixed-level-extra-parts		
+hanzi-5c3d	尽	zh-Hans	⿱尺⺀	⿱	尺 + ⺀	尺	needs-component-row		⺀
+hanzi-5c40	局	zh-Hani	⿸尸⿹𠃌口	⿸	尸 + ⿹𠃌口	尸 + 𠃌 + 口	mixed-level-extra-parts		
+hanzi-5c55	展	zh-Hani	⿸尸⿱龷⿰𠄌⿺乀丿	⿸	尸 + ⿱龷⿰𠄌⿺乀丿	尸 + 龷 + 龷 + 𠄌 + 乀 + 丿	mixed-level-extra-parts		
+hanzi-5c5c	屜	zh-Hant	⿸尸⿰彳世	⿸	尸 + ⿰彳世	尸 + 彳 + 世	mixed-level-extra-parts		
+hanzi-5c66	屦	zh-Hans	⿸尸⿰彳娄	⿸	尸 + ⿰彳娄	尸 + 彳 + 娄	mixed-level-extra-parts		
+hanzi-5c67	屧	zh-Hani	⿸尸⿰彳枼	⿸	尸 + ⿰彳枼	尸 + 彳 + 枼	mixed-level-extra-parts		
+hanzi-5c68	屨	zh-Hant	⿸尸⿰彳婁	⿸	尸 + ⿰彳婁	尸 + 彳 + 婁	mixed-level-extra-parts		
+hanzi-5c6b	屫	zh-Hani	⿸尸⿰爿喬	⿸	尸 + ⿰爿喬	尸 + 爿 + 喬	mixed-level-extra-parts		
+hanzi-5c6c	屬	zh-Hant	⿸尸⿱⿻丨⿱丷八蜀	⿸	尸 + ⿱⿻丨⿱丷八蜀	尸 + 丨 + 丷 + 八 + 蜀	mixed-level-extra-parts		
+hanzi-5c9b	岛	zh-Hans	⿹④山	⿹	④ + 山	山	needs-component-row		④
+hanzi-5ca1	岡	zh-Hant	⿵冂⿱䒑山	⿵	冂 + ⿱䒑山	冂 + 䒑 + 山	mixed-level-extra-parts		
+hanzi-5cf1	峱	zh-Hani	⿰犭⿱丑山	⿰	犭 + ⿱丑山	犭 + 丑 + 山	mixed-level-extra-parts		
+hanzi-5cf6	島	zh-Hant	⿹⑦山	⿹	⑦ + 山	山	needs-component-row		⑦
+hanzi-5d0b	崋	zh-Hani	⿱山⑦	⿱	山 + ⑦	山	needs-component-row		⑦
+hanzi-5d47	嵇	zh-Hani	⿰禾⿱尤山	⿰	禾 + ⿱尤山	禾 + 尤 + 山	mixed-level-extra-parts		
+hanzi-5d57	嵗	zh-Hani	⿱山⿵戌𣥂	⿱	山 + ⿵戌𣥂	山 + 戌 + 𣥂	mixed-level-extra-parts		
+hanzi-5d7c	嵼	zh-Hant	⿰山產	⿰	山 + 產	山 + 産	source-mismatch		
+hanzi-5dad	嶭	zh-Hani	⿱山⿰𠂤辛	⿱	山 + ⿰𠂤辛	山 + 𠂤 + 辛	mixed-level-extra-parts		
+hanzi-5db4	嶴	zh-Hant	⿱奧山	⿱	奧 + 山	奥 + 山	source-mismatch		
+hanzi-5de4	巤	zh-Hani	⿳巛龱⑦	⿳	巛 + 龱 + ⑦	巛 + 龱 + 龱	needs-component-row		⑦
+hanzi-5dec	巬	zh-Hani	⿱⿰工几夫	⿱	⿰工几 + 夫	工 + 几 + 夫	mixed-level-extra-parts		
+hanzi-5dfa	巺	zh-Hani	⿳⿰巳巳一八	⿳	⿰巳巳 + 一 + 八	巳 + 巳 + 一 + 八	mixed-level-extra-parts		
+hanzi-5dfd	巽	zh-Hani	⿱⿰巳巳共	⿱	⿰巳巳 + 共	巳 + 巳 + 共	mixed-level-extra-parts		
+hanzi-5e05	帅	zh-Hans	⿰⿰丨丿巾	⿰	⿰丨丿 + 巾	丨 + 丿 + 巾	mixed-level-extra-parts		
+hanzi-5e07	帇	zh-Hani	⿻⿻コ一巾	⿻	⿻コ一 + 巾	彐 + 巾	mixed-level-extra-parts		
+hanzi-5e08	师	zh-Hans	⿰⿰丨丿帀	⿰	⿰丨丿 + 帀	丨 + 丿 + 帀	mixed-level-extra-parts		
+hanzi-5e1d	帝	zh-Hani	⿱⿱⿱亠丷冖巾	⿱	⿱⿱亠丷冖 + 巾	亠 + 丷 + 冖 + 巾	mixed-level-extra-parts		
+hanzi-5e2d	席	zh-Hani	⿸广⿱廿巾	⿸	广 + ⿱廿巾	广 + 廿 + 巾	mixed-level-extra-parts		
+hanzi-5e30	帰	zh-Hani	⿰②帚	⿰	② + 帚	帚	needs-component-row		②
+hanzi-5e36	帶	zh-Hant	⿳⑤冖巾	⿳	⑤ + 冖 + 巾	冖 + 巾	needs-component-row		⑤
+hanzi-5e51	幑	zh-Hani	⿲彳⿱山帀攵	⿲	彳 + ⿱山帀 + 攵	彳 + 山 + 帀 + 攵	mixed-level-extra-parts		
+hanzi-5e73	平	zh-Hani	⿱一⿻丷十	⿱	一 + ⿻丷十	干 + 丷	source-mismatch		
+hanzi-5e77	幷	zh-Hani	⿰⿱丿干⿱丿干	⿰	⿱丿干 + ⿱丿干	丿 + 干 + 丿 + 干	mixed-level-extra-parts		
+hanzi-5e7a	幺	zh-Hant	⿰②丶	⿰	② + 丶	丶	needs-component-row		②
+hanzi-5e7e	幾	zh-Hant	⿹⿻戈𢆶人	⿹	⿻戈𢆶 + 人	戈 + 𢆶 + 人	mixed-level-extra-parts		
+hanzi-5e94	应	zh-Hans	⿸广⿱𭕄一	⿸	广 + ⿱𭕄一	广 + 𭕄 + 一	mixed-level-extra-parts		
+hanzi-5e9a	庚	zh-Hani	⿸广⿻⿻コ一人	⿸	广 + ⿻⿻コ一人	广 + 彐 + 人	mixed-level-extra-parts		
+hanzi-5ea6	度	zh-Hani	⿸广⿱廿又	⿸	广 + ⿱廿又	广 + 廿 + 又	mixed-level-extra-parts		
+hanzi-5eb6	庶	zh-Hani	⿸广⿱廿灬	⿸	广 + ⿱廿灬	广 + 廿 + 灬	mixed-level-extra-parts		
+hanzi-5eb9	庹	zh-Hani	⿸广⿱廿尺	⿸	广 + ⿱廿尺	广 + 廿 + 尺	mixed-level-extra-parts		
+hanzi-5ebb	庻	zh-Hani	⿸广⿱廿从	⿸	广 + ⿱廿从	广 + 廿 + 从	mixed-level-extra-parts		
+hanzi-5ec4	廄	zh-Hant	⿸广⿰⑤殳	⿸	广 + ⿰⑤殳	广 + 殳	mixed-level-extra-parts		
+hanzi-5ecc	廌	zh-Hani	⿸⿸广⿻コ⿰丨丨⿹②灬	⿸	⿸广⿻コ⿰丨丨 + ⿹②灬	广 + 丨 + 丨 + 灬	mixed-level-extra-parts		
+hanzi-5edb	廛	zh-Hani	⿸广⿳里儿土	⿸	广 + ⿳里儿土	广 + 里 + 儿 + 土	mixed-level-extra-parts		
+hanzi-5ee3	廣	zh-Hant	⿸广黃	⿸	广 + 黃	广 + 黄	source-mismatch		
+hanzi-5ef6	延	zh-Hani	⿺廴⿱丿③	⿺	廴 + ⿱丿③	廴 + 丿	mixed-level-extra-parts		
+hanzi-5efe	廾	zh-Hani	⿻一⿰丿丨	⿻	一 + ⿰丿丨	一 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-5f17	弗	zh-Hani	⿻弓⿰丿丨	⿻	弓 + ⿰丿丨	弓 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-5f31	弱	zh-Hani	⿰⿹弓冫⿹弓冫	⿰	⿹弓冫 + ⿹弓冫	弓 + 冫 + 弓 + 冫	mixed-level-extra-parts		
+hanzi-5f40	彀	zh-Hani	⿰⿱⿳士冖一弓殳	⿰	⿱⿳士冖一弓 + 殳	士 + 冖 + 一 + 弓 + 殳	mixed-level-extra-parts		
+hanzi-5f52	归	zh-Hans	⿰⿰丨丿彐	⿰	⿰丨丿 + 彐	丨 + 丿 + 彐	mixed-level-extra-parts		
+hanzi-5f53	当	zh-Hans	⿱⺌彐	⿱	⺌ + 彐	彐	source-mismatch		
+hanzi-5f57	彗	zh-Hani	⿱⿰丰丰彐	⿱	⿰丰丰 + 彐	丰 + 丰 + 彐	mixed-level-extra-parts		
+hanzi-5f58	彘	zh-Hani	⿱彑⿲匕矢匕	⿱	彑 + ⿲匕矢匕	彑 + 匕 + 矢 + 匕	mixed-level-extra-parts		
+hanzi-5f5d	彝	zh-Hans	⿳彑⿰米糸廾	⿳	彑 + ⿰米糸 + 廾	彑 + 米 + 糸 + 廾	mixed-level-extra-parts		
+hanzi-5f5e	彞	zh-Hant	⿳彐⿰米糸廾	⿳	彐 + ⿰米糸 + 廾	彐 + 米 + 糸 + 廾	mixed-level-extra-parts		
+hanzi-5f65	彥	zh-Hant	⿱文⿸厂彡	⿱	文 + ⿸厂彡	文 + 厂 + 彡	mixed-level-extra-parts		
+hanzi-5f67	彧	zh-Hani	⿻或⿱丿丿	⿻	或 + ⿱丿丿	或 + 丿 + 丿	mixed-level-extra-parts		
+hanzi-5f8c	後	zh-Hant	⿰彳⿱幺夊	⿰	彳 + ⿱幺夊	彳 + 幺 + 夂	mixed-level-extra-parts		
+hanzi-5f93	従	zh-Hani	⿰彳⿱丷𤴓	⿰	彳 + ⿱丷𤴓	彳 + 丷 + 𤴓	mixed-level-extra-parts		
+hanzi-5f9e	從	zh-Hant	⿰彳⿱从龰	⿰	彳 + ⿱从龰	彳 + 从 + 龰 + 龰	mixed-level-extra-parts		
+hanzi-5fb0	徰	zh-Hani	⿰彳⿱正正	⿰	彳 + ⿱正正	彳 + 正 + 正	mixed-level-extra-parts		
+hanzi-5fb3	徳	zh-Hani	⿰彳⿳十罒心	⿰	彳 + ⿳十罒心	彳 + 十 + 罒 + 心	mixed-level-extra-parts		
+hanzi-5fc1	忁	zh-Hani	⿰彳⿳𣅽大氺	⿰	彳 + ⿳𣅽大氺	彳 + 𣅽 + 大 + 氺 + 氺	mixed-level-extra-parts		
+hanzi-60a9	悩	zh-Hani	⿰忄⿱𭕄凶	⿰	忄 + ⿱𭕄凶	忄 + 𭕄 + 凶	mixed-level-extra-parts		
+hanzi-60e0	惠	zh-Hani	⿱⑧心	⿱	⑧ + 心	心	needs-component-row		⑧
+hanzi-60ec	惬	zh-Hans	⿰忄⿷匚夹	⿰	忄 + ⿷匚夹	忄 + 匚 + 夹	mixed-level-extra-parts		
+hanzi-60f0	惰	zh-Hani	⿰忄⿱左月	⿰	忄 + ⿱左月	忄 + 左 + 月	mixed-level-extra-parts		
+hanzi-611b	愛	zh-Hant	⿱⿱爫冖𢖻	⿱	⿱爫冖 + 𢖻	爫 + 冖 + 𢖻	needs-component-row		𢖻
+hanzi-6176	慶	zh-Hant	⿸⿸广⿻コ⿰丨丨⿱乛𢖻	⿸	⿸广⿻コ⿰丨丨 + ⿱乛𢖻	广 + 乛 + 𢖻	mixed-level-extra-parts		
+hanzi-6182	憂	zh-Hant	⿱㥑夊	⿱	㥑 + 夊	㥑 + 夂	needs-component-row		㥑
+hanzi-61a9	憩	zh-Hani	⿱⿰舌自心	⿱	⿰舌自 + 心	舌 + 自 + 心	mixed-level-extra-parts		
+hanzi-61b2	憲	zh-Hant	⿱𡩜心	⿱	𡩜 + 心	𫲸 + 罒 + 心	needs-component-row		𡩜
+hanzi-61d0	懐	zh-Hani	⿰忄⿱亠𭾱	⿰	忄 + ⿱亠𭾱	忄 + 亠 + 𭾱	mixed-level-extra-parts		
+hanzi-6216	或	zh-Hani	⿹戈⿱口一	⿹	戈 + ⿱口一	戈 + 口 + 一	mixed-level-extra-parts		
+hanzi-621e	戞	zh-Hani	⿱⑧戈	⿱	⑧ + 戈	戈	needs-component-row		⑧
+hanzi-6220	戠	zh-Hant	⿰音戈	⿰	音 + 戈	戈 + 亠 + 丷 + 日	recommend-grouped-primary	音	
+hanzi-6265	扥	zh-Hani	⿰扌⿻丿七	⿰	扌 + ⿻丿七	扌 + 丿 + 七	mixed-level-extra-parts		
+hanzi-62dc	拜	zh-Hani	⿰龵⿱一丰	⿰	龵 + ⿱一丰	龵 + 龵 + 一 + 丰	mixed-level-extra-parts		
+hanzi-62dd	拝	zh-Hani	⿰扌⿱一丰	⿰	扌 + ⿱一丰	扌 + 一 + 丰	mixed-level-extra-parts		
+hanzi-63b2	掲	zh-Hani	⿰扌⿱日匂	⿰	扌 + ⿱日匂	扌 + 日 + 匂	mixed-level-extra-parts		
+hanzi-63fa	揺	zh-Hani	⿰扌⿱爫𠙻	⿰	扌 + ⿱爫𠙻	扌 + 爫 + 𠙻	mixed-level-extra-parts		
+hanzi-6442	摂	zh-Hani	⿰扌⿱耳⿱丷八	⿰	扌 + ⿱耳⿱丷八	扌 + 耳 + 丷 + 八	mixed-level-extra-parts		
+hanzi-647f	摿	zh-Hani	⿰扌⿱人音	⿰	扌 + ⿱人音	扌 + 人 + 音	mixed-level-extra-parts		
+hanzi-649d	撝	zh-Hant	⿰扌為	⿰	扌 + 為	扌 + 爲	source-mismatch		
+hanzi-64a7	撧	zh-Hant	⿰扌絶	⿰	扌 + 絶	扌 + 絕	source-mismatch		
+hanzi-64e5	擥	zh-Hant	⿱⿰臣⿱⿱𠂉一罒手	⿱	⿰臣⿱⿱𠂉一罒 + 手	臣 + 𠂉 + 一 + 罒 + 手	mixed-level-extra-parts		
+hanzi-6528	攨	zh-Hani	⿰扌⿳穴瓜㼌	⿰	扌 + ⿳穴瓜㼌	扌 + 穴 + 瓜 + 㼌	mixed-level-extra-parts		
+hanzi-6534	攴	zh-Hani	⿱⺊又	⿱	⺊ + 又	又	needs-component-row		⺊
+hanzi-6538	攸	zh-Hani	⿰⿰亻丨攵	⿰	⿰亻丨 + 攵	亻 + 丨 + 攵	mixed-level-extra-parts		
+hanzi-6562	敢	zh-Hani	⿰⿱乛耳攵	⿰	⿱乛耳 + 攵	乛 + 耳 + 攵	mixed-level-extra-parts		
+hanzi-6563	散	zh-Hani	⿰⿱龷⺼攵	⿰	⿱龷⺼ + 攵	龷 + 龷 + 攵	mixed-level-extra-parts		
+hanzi-656b	敫	zh-Hani	⿰⿱白方攵	⿰	⿱白方 + 攵	白 + 方 + 攵	mixed-level-extra-parts		
+hanzi-657b	敻	zh-Hani	⿱⿱𠂊𠔿⿱目攵	⿱	⿱𠂊𠔿 + ⿱目攵	𠂊 + 𠔿 + 目 + 攵	mixed-level-extra-parts		
+hanzi-6589	斉	zh-Hani	⿱文⿲丿二丨	⿱	文 + ⿲丿二丨	文 + 丿 + 二 + 丨	mixed-level-extra-parts		
+hanzi-65a1	斡	zh-Hani	⿰𠦝⿱人斗	⿰	𠦝 + ⿱人斗	𠦝 + 人 + 斗	mixed-level-extra-parts		
+hanzi-65ad	断	zh-Hans	⿰⿺𠃊米斤	⿰	⿺𠃊米 + 斤	𠃊 + 米 + 斤	mixed-level-extra-parts		
+hanzi-65b5	斵	zh-Hani	⿰⿱⿰③刀亞斤	⿰	⿱⿰③刀亞 + 斤	刀 + 亞 + 斤	mixed-level-extra-parts		
+hanzi-65b9	方	zh-Hani	⿱亠⿰丿𠃌	⿱	亠 + ⿰丿𠃌	亠 + 丿 + 𠃌	mixed-level-extra-parts		
+hanzi-65bb	斻	zh-Hani	⿰方⿱𠂉几	⿰	方 + ⿱𠂉几	方 + 𠂉 + 几	mixed-level-extra-parts		
+hanzi-65be	斾	zh-Hani	⿰方⿱𠂉巾	⿰	方 + ⿱𠂉巾	方 + 𠂉 + 巾	mixed-level-extra-parts		
+hanzi-65bf	斿	zh-Hani	⿰方⿱𠂉子	⿰	方 + ⿱𠂉子	方 + 𠂉 + 子	mixed-level-extra-parts		
+hanzi-65c1	旁	zh-Hani	⿱⿱⿱亠丷冖方	⿱	⿱⿱亠丷冖 + 方	亠 + 丷 + 冖 + 方	mixed-level-extra-parts		
+hanzi-65c2	旂	zh-Hani	⿰方⿱𠂉斤	⿰	方 + ⿱𠂉斤	方 + 𠂉 + 斤	mixed-level-extra-parts		
+hanzi-65c3	旃	zh-Hani	⿰方⿱𠂉丹	⿰	方 + ⿱𠂉丹	方 + 𠂉 + 丹	mixed-level-extra-parts		
+hanzi-65c4	旄	zh-Hani	⿰方⿱𠂉毛	⿰	方 + ⿱𠂉毛	方 + 𠂉 + 毛	mixed-level-extra-parts		
+hanzi-65c5	旅	zh-Hani	⿰方⿱𠂉④	⿰	方 + ⿱𠂉④	方 + 𠂉	mixed-level-extra-parts		
+hanzi-65c6	旆	zh-Hani	⿰方⿱𠂉巿	⿰	方 + ⿱𠂉巿	方 + 𠂉 + 巿	mixed-level-extra-parts		
+hanzi-65c7	旇	zh-Hani	⿰方⿱𠂉皮	⿰	方 + ⿱𠂉皮	方 + 𠂉 + 皮	mixed-level-extra-parts		
+hanzi-65ca	旊	zh-Hani	⿰方⿱𠂉瓦	⿰	方 + ⿱𠂉瓦	方 + 𠂉 + 瓦	mixed-level-extra-parts		
+hanzi-65cc	旌	zh-Hani	⿰方⿱𠂉生	⿰	方 + ⿱𠂉生	方 + 𠂉 + 生	mixed-level-extra-parts		
+hanzi-65cd	旍	zh-Hani	⿰方⿱𠂉令	⿰	方 + ⿱𠂉令	方 + 𠂉 + 令	mixed-level-extra-parts		
+hanzi-65ce	旎	zh-Hani	⿰方⿱𠂉尼	⿰	方 + ⿱𠂉尼	方 + 𠂉 + 尼	mixed-level-extra-parts		
+hanzi-65cf	族	zh-Hani	⿰方⿱𠂉矢	⿰	方 + ⿱𠂉矢	方 + 𠂉 + 矢	mixed-level-extra-parts		
+hanzi-65d0	旐	zh-Hani	⿰方⿱𠂉兆	⿰	方 + ⿱𠂉兆	方 + 𠂉 + 兆	mixed-level-extra-parts		
+hanzi-65d2	旒	zh-Hani	⿰方⿱𠂉㐬	⿰	方 + ⿱𠂉㐬	方 + 𠂉 + 㐬	mixed-level-extra-parts		
+hanzi-65d3	旓	zh-Hani	⿰方⿱𠂉肖	⿰	方 + ⿱𠂉肖	方 + 𠂉 + 肖	mixed-level-extra-parts		
+hanzi-65d6	旖	zh-Hani	⿰方⿱𠂉奇	⿰	方 + ⿱𠂉奇	方 + 𠂉 + 奇	mixed-level-extra-parts		
+hanzi-65d7	旗	zh-Hani	⿰方⿱𠂉其	⿰	方 + ⿱𠂉其	方 + 𠂉 + 其	mixed-level-extra-parts		
+hanzi-65da	旚	zh-Hani	⿰方⿱𠂉票	⿰	方 + ⿱𠂉票	方 + 𠂉 + 票	mixed-level-extra-parts		
+hanzi-65db	旛	zh-Hani	⿰方⿱𠂉番	⿰	方 + ⿱𠂉番	方 + 𠂉 + 番	mixed-level-extra-parts		
+hanzi-65dc	旜	zh-Hani	⿰方⿱𠂉亶	⿰	方 + ⿱𠂉亶	方 + 𠂉 + 亶	mixed-level-extra-parts		
+hanzi-65dd	旝	zh-Hant	⿰方⿱𠂉會	⿰	方 + ⿱𠂉會	方 + 𠂉 + 會	mixed-level-extra-parts		
+hanzi-65de	旞	zh-Hani	⿰方⿱𠂉遂	⿰	方 + ⿱𠂉遂	方 + 𠂉 + 遂	mixed-level-extra-parts		
+hanzi-65df	旟	zh-Hant	⿰方⿱𠂉與	⿰	方 + ⿱𠂉與	方 + 𠂉 + 與	mixed-level-extra-parts		
+hanzi-65e2	既	zh-Hani	⿰⑤旡	⿰	⑤ + 旡	旡	needs-component-row		⑤
+hanzi-6649	晉	zh-Hant	⿱⿳一厸一日	⿱	⿳一厸一 + 日	一 + 厸 + 厸 + 一 + 日	mixed-level-extra-parts		
+hanzi-665d	晝	zh-Hant	⿱⿱𦘒一旦	⿱	⿱𦘒一 + 旦	𦘒 + 一 + 旦	mixed-level-extra-parts		
+hanzi-66b5	暵	zh-Hani	⿰日⿱廿⿻口夫	⿰	日 + ⿱廿⿻口夫	日 + 堇	mixed-level-extra-parts		
+hanzi-66b9	暹	zh-Hani	⿺辶⿱日隹	⿺	辶 + ⿱日隹	辶 + 日 + 隹	mixed-level-extra-parts		
+hanzi-66f4	更	zh-Hani	⿱一⿻日乂	⿱	一 + ⿻日乂	一 + 日 + 乂	mixed-level-extra-parts		
+hanzi-66f8	書	zh-Hant	⿱⿱𦘒一日	⿱	⿱𦘒一 + 日	𦘒 + 一 + 日	mixed-level-extra-parts		
+hanzi-66f9	曹	zh-Hani	⿱⿻一曲日	⿱	⿻一曲 + 日	一 + 曲 + 日	mixed-level-extra-parts		
+hanzi-6702	朂	zh-Hani	⿱日⿸耳力	⿱	日 + ⿸耳力	日 + 耳 + 力	mixed-level-extra-parts		
+hanzi-6717	朗	zh-Hani	⿰⿱丶⑤月	⿰	⿱丶⑤ + 月	丶 + 月	mixed-level-extra-parts		
+hanzi-671b	望	zh-Hani	⿱⿰亡月王	⿱	⿰亡月 + 王	亡 + 月 + 王	mixed-level-extra-parts		
+hanzi-6722	朢	zh-Hani	⿱⿰臣月王	⿱	⿰臣月 + 王	臣 + 月 + 王	mixed-level-extra-parts		
+hanzi-679c	果	zh-Hani	⿻日木	⿻	日 + 木	田 + 木	source-mismatch		
+hanzi-67a3	枣	zh-Hans	⿱朿⺀	⿱	朿 + ⺀	朿	needs-component-row		⺀
+hanzi-67ad	枭	zh-Hans	⿹④木	⿹	④ + 木	木	needs-component-row		④
+hanzi-67be	枾	zh-Hani	⿰木⑤	⿰	木 + ⑤	木	needs-component-row		⑤
+hanzi-67e1	柡	zh-Hani	⿰木⿱二水	⿰	木 + ⿱二水	木 + 二 + 水	mixed-level-extra-parts		
+hanzi-6803	栃	zh-Hani	⿰木⿸𠂆万	⿰	木 + ⿸𠂆万	木 + 𠂆 + 万	mixed-level-extra-parts		
+hanzi-6806	栆	zh-Hani	⿱⿻大口⺀	⿱	⿻大口 + ⺀	大 + 口	needs-component-row		⺀
+hanzi-6834	栴	zh-Hani	⿰木⿱𠂉丹	⿰	木 + ⿱𠂉丹	木 + 𠂉 + 丹	mixed-level-extra-parts		
+hanzi-684c	桌	zh-Hani	⿱⺊杲	⿱	⺊ + 杲	杲	needs-component-row		⺊
+hanzi-685c	桜	zh-Hani	⿰木⿱𭕄女	⿰	木 + ⿱𭕄女	木 + 𭕄 + 女	mixed-level-extra-parts		
+hanzi-6868	桨	zh-Hans	⿱⿰丬夕木	⿱	⿰丬夕 + 木	丬 + 夕 + 木	mixed-level-extra-parts		
+hanzi-6873	桳	zh-Hani	⿰木⿱厶夲	⿰	木 + ⿱厶夲	木 + 厶 + 夲	mixed-level-extra-parts		
+hanzi-687c	桼	zh-Hani	⿱木⿱人氺	⿱	木 + ⿱人氺	木 + 人 + 氺 + 氺	mixed-level-extra-parts		
+hanzi-6881	梁	zh-Hani	⿱⿰氵刅木	⿱	⿰氵刅 + 木	氵 + 刅 + 木	mixed-level-extra-parts		
+hanzi-689d	條	zh-Hant	⿰⿰亻丨⿱攵木	⿰	⿰亻丨 + ⿱攵木	亻 + 丨 + 条	mixed-level-extra-parts		
+hanzi-689f	梟	zh-Hant	⿹⑦木	⿹	⑦ + 木	木	needs-component-row		⑦
+hanzi-68b7	梷	zh-Hani	⿱⿰占又木	⿱	⿰占又 + 木	占 + 又 + 木	mixed-level-extra-parts		
+hanzi-68c4	棄	zh-Hant	⿱𠫓⿻廿木	⿱	𠫓 + ⿻廿木	𠫓 + 廿 + 木	mixed-level-extra-parts		
+hanzi-68fb	棻	zh-Hani	⿱艹𣏰	⿱	艹 + 𣏰	芬 + 木	needs-component-row		𣏰
+hanzi-6955	楕	zh-Hani	⿰木⿱左月	⿰	木 + ⿱左月	木 + 左 + 月	mixed-level-extra-parts		
+hanzi-697d	楽	zh-Hani	⿱⿴⿱丷八白木	⿱	⿴⿱丷八白 + 木	丷 + 八 + 白 + 木	mixed-level-extra-parts		
+hanzi-698b	榋	zh-Hani	⿰木⿱彐⿰彐彐	⿰	木 + ⿱彐⿰彐彐	木 + 彐 + 彐 + 彐	mixed-level-extra-parts		
+hanzi-6996	榖	zh-Hani	⿰⿱⿳士冖一木殳	⿰	⿱⿳士冖一木 + 殳	士 + 冖 + 一 + 木 + 殳	mixed-level-extra-parts		
+hanzi-69a6	榦	zh-Hani	⿰𠦝⿱人木	⿰	𠦝 + ⿱人木	𠦝 + 人 + 木	mixed-level-extra-parts		
+hanzi-69ae	榮	zh-Hant	⿱𤇾朩	⿱	𤇾 + 朩	𤇾 + 木	needs-component-row		𤇾
+hanzi-69e7	槧	zh-Hant	⿱斬朩	⿱	斬 + 朩	斬 + 木	source-mismatch		
+hanzi-69f1	槱	zh-Hani	⿰木⿱酉灬	⿰	木 + ⿱酉灬	木 + 酉 + 灬	mixed-level-extra-parts		
+hanzi-69f3	槳	zh-Hant	⿱將朩	⿱	將 + 朩	將 + 木	source-mismatch		
+hanzi-69fc	槼	zh-Hant	⿱規朩	⿱	規 + 朩	規 + 木	source-mismatch		
+hanzi-6a02	樂	zh-Hant	⿱⿲幺白幺朩	⿱	⿲幺白幺 + 朩	幺 + 白 + 幺 + 木	source-mismatch		
+hanzi-6a40	橀	zh-Hani	⿰木⿱㐬皿	⿰	木 + ⿱㐬皿	木 + 㐬 + 皿	mixed-level-extra-parts		
+hanzi-6a46	橆	zh-Hani	⿱⿳𠂉卌一林	⿱	⿳𠂉卌一 + 林	𠂉 + 卌 + 一 + 林	mixed-level-extra-parts		
+hanzi-6a50	橐	zh-Hani	⿳⿻一中冖䂞	⿳	⿻一中 + 冖 + 䂞	一 + 中 + 冖 + 䂞	needs-component-row		䂞
+hanzi-6a7b	橻	zh-Hani	⿰木⿱丑⿰丑丑	⿰	木 + ⿱丑⿰丑丑	木 + 丑 + 丑 + 丑	mixed-level-extra-parts		
+hanzi-6a83	檃	zh-Hani	⿱⿰阝𤔌木	⿱	⿰阝𤔌 + 木	阝 + 𤔌 + 木	mixed-level-extra-parts		
+hanzi-6abf	檿	zh-Hant	⿱厭朩	⿱	厭 + 朩	厭 + 木	source-mismatch		
+hanzi-6adc	櫜	zh-Hani	⿱⿳⿻一中冖咎木	⿱	⿳⿻一中冖咎 + 木	一 + 中 + 冖 + 咎 + 木	mixed-level-extra-parts		
+hanzi-6ae3	櫣	zh-Hani	⿰木⿺辶莗	⿰	木 + ⿺辶莗	木 + 辶 + 莗 + 莗	mixed-level-extra-parts		
+hanzi-6aeb	櫫	zh-Hant	⿱豬朩	⿱	豬 + 朩	豬 + 木	source-mismatch		
+hanzi-6af1	櫱	zh-Hant	⿱辥朩	⿱	辥 + 朩	辥 + 木	source-mismatch		
+hanzi-6afd	櫽	zh-Hant	⿱隱朩	⿱	隱 + 朩	隱 + 木	source-mismatch		
+hanzi-6b12	欒	zh-Hant	⿱䜌朩	⿱	䜌 + 朩	䜌 + 木	needs-component-row		䜌
+hanzi-6b33	欳	zh-Hani	⿰⿱⺊𠕁欠	⿰	⿱⺊𠕁 + 欠	𠕁 + 欠	mixed-level-extra-parts		
+hanzi-6b34	欴	zh-Hani	⿰⿱丶⑤欠	⿰	⿱丶⑤ + 欠	丶 + 欠	mixed-level-extra-parts		
+hanzi-6b3e	款	zh-Hani	⿰⿱士示欠	⿰	⿱士示 + 欠	士 + 示 + 欠	mixed-level-extra-parts		
+hanzi-6b4e	歎	zh-Hani	⿰⿱廿⿻口夫欠	⿰	⿱廿⿻口夫 + 欠	廿 + 口 + 夫 + 欠	mixed-level-extra-parts		
+hanzi-6b60	歠	zh-Hani	⿰⿱叕酉欠	⿰	⿱叕酉 + 欠	叕 + 酉 + 欠	mixed-level-extra-parts		
+hanzi-6b66	武	zh-Hani	⿹⿶弋一止	⿹	⿶弋一 + 止	弋 + 一 + 止	mixed-level-extra-parts		
+hanzi-6b6f	歯	zh-Hani	⿱止⿶凵米	⿱	止 + ⿶凵米	止 + 凵 + 米	mixed-level-extra-parts		
+hanzi-6b70	歰	zh-Hani	⿱⿰刃刃𣥖	⿱	⿰刃刃 + 𣥖	刃 + 刃 + 𣥖	needs-component-row		𣥖
+hanzi-6b72	歲	zh-Hant	⿱止⿵戌𣥂	⿱	止 + ⿵戌𣥂	止 + 戌 + 𣥂	mixed-level-extra-parts		
+hanzi-6b73	歳	zh-Hani	⿱止⿵戌小	⿱	止 + ⿵戌小	止 + 戌 + 小	mixed-level-extra-parts		
+hanzi-6b78	歸	zh-Hant	⿰⿱𠂤止帚	⿰	⿱𠂤止 + 帚	𠂤 + 止 + 帚	mixed-level-extra-parts		
+hanzi-6b7a	歺	zh-Hani	⿱⺊夕	⿱	⺊ + 夕	夕	needs-component-row		⺊
+hanzi-6b7f	歿	zh-Hant	⿰歹⿱勹又	⿰	歹 + ⿱勹又	歹 + 勹 + 又	mixed-level-extra-parts		
+hanzi-6b87	殇	zh-Hans	⿰歹⿱𠂉𠃓	⿰	歹 + ⿱𠂉𠃓	歹 + 𠂉 + 𠃓	mixed-level-extra-parts		
+hanzi-6bb5	段	zh-Hani	⿰⑤殳	⿰	⑤ + 殳	殳	needs-component-row		⑤
+hanzi-6bba	殺	zh-Hant	⿰⿱㐅朮殳	⿰	⿱㐅朮 + 殳	杀 + 殳	mixed-level-extra-parts		
+hanzi-6bc0	毀	zh-Hant	⿰⿱臼土殳	⿰	⿱臼土 + 殳	臼 + 土 + 殳	mixed-level-extra-parts		
+hanzi-6bc2	毂	zh-Hans	⿰⿳士冖车殳	⿰	⿳士冖车 + 殳	士 + 冖 + 车 + 殳	mixed-level-extra-parts		
+hanzi-6bdb	毛	zh-Hani	⿱丿⿻二乚	⿱	丿 + ⿻二乚	丿 + 二 + 乚	mixed-level-extra-parts		
+hanzi-6beb	毫	zh-Hani	⿱⿳亠口冖毛	⿱	⿳亠口冖 + 毛	亠 + 口 + 冖 + 毛	mixed-level-extra-parts		
+hanzi-6bfb	毻	zh-Hani	⿰⿱左月毛	⿰	⿱左月 + 毛	左 + 月 + 毛	mixed-level-extra-parts		
+hanzi-6c18	氘	zh-Hani	⿹气⿰丿丨	⿹	气 + ⿰丿丨	气 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-6c34	水	zh-Hani	⿲㇇亅⿺乀丿	⿲	㇇ + 亅 + ⿺乀丿	亅 + 乀 + 丿	needs-component-row		㇇
+hanzi-6c3a	氺	zh-Hani	⿻亅⿱丷八	⿻	亅 + ⿱丷八	亅 + 丷 + 八	mixed-level-extra-parts		
+hanzi-6c42	求	zh-Hani	⿺⿻一氺丶	⿺	⿻一氺 + 丶	一 + 氺 + 氺 + 丶	mixed-level-extra-parts		
+hanzi-6c92	沒	zh-Hant	⿰氵⿱勹又	⿰	氵 + ⿱勹又	氵 + 勹 + 又	mixed-level-extra-parts		
+hanzi-6cbf	沿	zh-Hani	⿰氵⿱几口	⿰	氵 + ⿱几口	氵 + 几 + 口	mixed-level-extra-parts		
+hanzi-6d46	浆	zh-Hans	⿱⿰丬夕水	⿱	⿰丬夕 + 水	丬 + 夕 + 水	mixed-level-extra-parts		
+hanzi-6da9	涩	zh-Hans	⿰氵⿱刃止	⿰	氵 + ⿱刃止	氵 + 刃 + 止	mixed-level-extra-parts		
+hanzi-6e01	渁	zh-Hani	⿰氵⿱水水	⿰	氵 + ⿱水水	氵 + 水 + 水	mixed-level-extra-parts		
+hanzi-6e07	渇	zh-Hani	⿰氵⿱日匂	⿰	氵 + ⿱日匂	氵 + 日 + 匂	mixed-level-extra-parts		
+hanzi-6e0b	渋	zh-Hani	⿰氵⿱止⿱丷八	⿰	氵 + ⿱止⿱丷八	氵 + 止 + 丷 + 八	mixed-level-extra-parts		
+hanzi-6e13	渓	zh-Hani	⿰氵⿱爫夫	⿰	氵 + ⿱爫夫	氵 + 爫 + 夫	mixed-level-extra-parts		
+hanzi-6e80	満	zh-Hani	⿰氵⿱艹両	⿰	氵 + ⿱艹両	氵 + 艹 + 両	mixed-level-extra-parts		
+hanzi-6e84	溄	zh-Hani	⿰氵⿱山𡕖	⿰	氵 + ⿱山𡕖	氵 + 山 + 𡕖	mixed-level-extra-parts		
+hanzi-6ed8	滘	zh-Hani	⿰氵⿱㓁𢀛	⿰	氵 + ⿱㓁𢀛	氵 + 㓁 + 𢀛	mixed-level-extra-parts		
+hanzi-6efb	滻	zh-Hant	⿰氵產	⿰	氵 + 產	氵 + 産	source-mismatch		
+hanzi-6f22	漢	zh-Hant	⿰氵⿱廿⿻口夫	⿰	氵 + ⿱廿⿻口夫	氵 + 廿 + 口 + 夫	mixed-level-extra-parts		
+hanzi-6f41	潁	zh-Hant	⿰⿱匕水頁	⿰	⿱匕水 + 頁	匕 + 水 + 頁	mixed-level-extra-parts		
+hanzi-6f42	潂	zh-Hani	⿰氵⿱山並	⿰	氵 + ⿱山並	氵 + 山 + 並	mixed-level-extra-parts		
+hanzi-6f43	潃	zh-Hani	⿲氵彳⿱攵月	⿲	氵 + 彳 + ⿱攵月	氵 + 彳 + 攵 + 月	mixed-level-extra-parts		
+hanzi-6f78	潸	zh-Hani	⿰氵⿱林月	⿰	氵 + ⿱林月	氵 + 林 + 月	mixed-level-extra-parts		
+hanzi-6f9a	澚	zh-Hani	⿰氵⿱⿵⿱丿冂米丂	⿰	氵 + ⿱⿵⿱丿冂米丂	氵 + 丿 + 冂 + 米 + 丂	mixed-level-extra-parts		
+hanzi-704b	灋	zh-Hani	⿰氵⿸廌去	⿰	氵 + ⿸廌去	氵 + 廌 + 去	mixed-level-extra-parts		
+hanzi-7099	炙	zh-Hani	⿱⿴𠂊⺀火	⿱	⿴𠂊⺀ + 火	𠂊 + 火	mixed-level-extra-parts		
+hanzi-70bf	炿	zh-Hani	⿰火⿴𠔾丶	⿰	火 + ⿴𠔾丶	火 + 𠔾 + 丶	mixed-level-extra-parts		
+hanzi-70c9	烉	zh-Hani	⿱⿱𠂊𠔿火	⿱	⿱𠂊𠔿 + 火	𠂊 + 𠔿 + 火	mixed-level-extra-parts		
+hanzi-70cf	烏	zh-Hant	⿹⑥灬	⿹	⑥ + 灬	灬	needs-component-row		⑥
+hanzi-7109	焉	zh-Hani	⿱正⿹②灬	⿱	正 + ⿹②灬	正 + 灬	mixed-level-extra-parts		
+hanzi-710f	焏	zh-Hani	⿱⿻了叹灬	⿱	⿻了叹 + 灬	了 + 叹 + 灬	mixed-level-extra-parts		
+hanzi-7114	焔	zh-Hani	⿰火⿱𠂊旧	⿰	火 + ⿱𠂊旧	火 + 𠂊 + 旧	mixed-level-extra-parts		
+hanzi-7121	無	zh-Hant	⿱⿳𠂉卌一灬	⿱	⿳𠂉卌一 + 灬	𠂉 + 卌 + 一 + 灬	mixed-level-extra-parts		
+hanzi-7136	然	zh-Hani	⿱⿰⿴𠂊冫犬灬	⿱	⿰⿴𠂊冫犬 + 灬	𠂊 + 冫 + 犬 + 灬	mixed-level-extra-parts		
+hanzi-716d	煭	zh-Hani	⿱⿰𣧄刂灬	⿱	⿰𣧄刂 + 灬	𣧄 + 刂 + 灬	mixed-level-extra-parts		
+hanzi-7188	熈	zh-Hani	⿱⿲㇓臣巳灬	⿱	⿲㇓臣巳 + 灬	臣 + 巳 + 灬	mixed-level-extra-parts		
+hanzi-71af	熯	zh-Hani	⿰火⿱廿⿻口夫	⿰	火 + ⿱廿⿻口夫	火 + 廿 + 口 + 夫	mixed-level-extra-parts		
+hanzi-71d5	燕	zh-Hani	⿳廿⿴北口灬	⿳	廿 + ⿴北口 + 灬	廿 + 北 + 口 + 灬	mixed-level-extra-parts		
+hanzi-71de	燞	zh-Hani	⿱⿰隹欠灬	⿱	⿰隹欠 + 灬	隹 + 欠 + 灬	mixed-level-extra-parts		
+hanzi-71df	營	zh-Hant	⿱𤇾吕	⿱	𤇾 + 吕	𤇾 + 呂	needs-component-row		𤇾
+hanzi-71ee	燮	zh-Hani	⿱⿲火言火又	⿱	⿲火言火 + 又	火 + 言 + 火 + 又	mixed-level-extra-parts		
+hanzi-7202	爂	zh-Hani	⿱⿶⿱𦥑冖同火	⿱	⿶⿱𦥑冖同 + 火	𦥑 + 冖 + 同 + 火	mixed-level-extra-parts		
+hanzi-7215	爕	zh-Hani	⿱⿲火言火火	⿱	⿲火言火 + 火	火 + 言 + 火 + 火	mixed-level-extra-parts		
+hanzi-7228	爨	zh-Hani	⿱⿶⿱𦥑冖同𤍾	⿱	⿶⿱𦥑冖同 + 𤍾	𦥑 + 冖 + 同 + 𤍾	needs-component-row		𤍾
+hanzi-722d	爭	zh-Hant	⿱爫⿻⿻コ一亅	⿱	爫 + ⿻⿻コ一亅	爫 + 一 + 亅	mixed-level-extra-parts		
+hanzi-7231	爱	zh-Hans	⿱⿱爫冖友	⿱	⿱爫冖 + 友	爫 + 冖 + 友	mixed-level-extra-parts		
+hanzi-723e	爾	zh-Hant	⿱一⿱八⿻巾㸚	⿱	一 + ⿱八⿻巾㸚	一 + 八 + 巾 + 㸚	mixed-level-extra-parts		
+hanzi-7256	牖	zh-Hani	⿰片⿸户甫	⿰	片 + ⿸户甫	片 + 户 + 甫	mixed-level-extra-parts		
+hanzi-727d	牽	zh-Hant	⿱⿱亠⿻幺冖牛	⿱	⿱亠⿻幺冖 + 牛	亠 + 幺 + 冖 + 牛	mixed-level-extra-parts		
+hanzi-7280	犀	zh-Hani	⿸尸⿱⿻丨⿱丷八牛	⿸	尸 + ⿱⿻丨⿱丷八牛	尸 + 丨 + 丷 + 八 + 牛	mixed-level-extra-parts		
+hanzi-7363	獣	zh-Hani	⿰⿳畄一口犬	⿰	⿳畄一口 + 犬	畄 + 一 + 口 + 犬	mixed-level-extra-parts		
+hanzi-7387	率	zh-Hani	⿱⿻玄⿱丷八十	⿱	⿻玄⿱丷八 + 十	玄 + 丷 + 八 + 十	mixed-level-extra-parts		
+hanzi-7388	玈	zh-Hani	⿰玄⿱𠂉④	⿰	玄 + ⿱𠂉④	玄 + 𠂉	mixed-level-extra-parts		
+hanzi-73ed	班	zh-Hani	⿲王②王	⿲	王 + ② + 王	王 + 王	needs-component-row		②
+hanzi-73f1	珱	zh-Hani	⿰王⿱𭕄女	⿰	王 + ⿱𭕄女	王 + 𭕄 + 女	mixed-level-extra-parts		
+hanzi-7474	瑴	zh-Hani	⿰⿱⿳士冖一王殳	⿰	⿱⿳士冖一王 + 殳	士 + 冖 + 一 + 王 + 殳	mixed-level-extra-parts		
+hanzi-74b3	璳	zh-Hani	⿰王⿱朱貝	⿰	王 + ⿱朱貝	王 + 朱 + 貝	mixed-level-extra-parts		
+hanzi-74ba	璺	zh-Hani	⿱⿶⿱𦥑冖同玉	⿱	⿶⿱𦥑冖同 + 玉	𦥑 + 冖 + 同 + 玉	mixed-level-extra-parts		
+hanzi-74ca	瓊	zh-Hant	⿰王敻	⿰	王 + 敻	王 + 夐	source-mismatch		
+hanzi-74e5	瓥	zh-Hani	⿱⿰瓜豕䖵	⿱	⿰瓜豕 + 䖵	瓜 + 豕 + 䖵	needs-component-row		䖵
+hanzi-750d	甍	zh-Hani	⿱⿳艹罒冖瓦	⿱	⿳艹罒冖 + 瓦	艹 + 罒 + 冖 + 瓦	mixed-level-extra-parts		
+hanzi-751a	甚	zh-Hani	⿱⑤匹	⿱	⑤ + 匹	匹	needs-component-row		⑤
+hanzi-7522	產	zh-Hant	⿱文⿸厂生	⿱	文 + ⿸厂生	文 + 厂 + 生	mixed-level-extra-parts		
+hanzi-7528	用	zh-Hani	⿵冂⿻二丨	⿵	冂 + ⿻二丨	冂 + 二 + 丨	mixed-level-extra-parts		
+hanzi-7529	甩	zh-Hani	⿵冂⿻二乚	⿵	冂 + ⿻二乚	冂 + 二 + 乚	mixed-level-extra-parts		
+hanzi-752b	甫	zh-Hani	⿺⿻十月丶	⿺	⿻十月 + 丶	十 + 月 + 丶	mixed-level-extra-parts		
+hanzi-753b	画	zh-Hans	⿱一⿶凵田	⿱	一 + ⿶凵田	一 + 凵 + 田	mixed-level-extra-parts		
+hanzi-754f	畏	zh-Hani	⿳田一⿰𠄌⿺乀丿	⿳	田 + 一 + ⿰𠄌⿺乀丿	田 + 一 + 𠄌 + 乀 + 丿	mixed-level-extra-parts		
+hanzi-7559	留	zh-Hani	⿱⿰③刀田	⿱	⿰③刀 + 田	刀 + 田	mixed-level-extra-parts		
+hanzi-7562	畢	zh-Hant	⿻⑨一	⿻	⑨ + 一	田 + 丰	needs-component-row		⑨
+hanzi-756b	畫	zh-Hant	⿳⿱𦘒一田一	⿳	⿱𦘒一 + 田 + 一	𦘒 + 一 + 田 + 一	mixed-level-extra-parts		
+hanzi-7575	畵	zh-Hani	⿱⿱𦘒一⿶凵田	⿱	⿱𦘒一 + ⿶凵田	𦘒 + 一 + 凵 + 田	mixed-level-extra-parts		
+hanzi-757a	畺	zh-Hani	⿳⿱一田⿱一田一	⿳	⿱一田 + ⿱一田 + 一	一 + 田 + 一 + 田 + 一	mixed-level-extra-parts		
+hanzi-757b	畻	zh-Hani	⿰田⿱龹土	⿰	田 + ⿱龹土	田 + 龹 + 龹 + 土	mixed-level-extra-parts		
+hanzi-757f	畿	zh-Hani	⿹⿻戈𢆶田	⿹	⿻戈𢆶 + 田	戈 + 𢆶 + 田	mixed-level-extra-parts		
+hanzi-7582	疂	zh-Hani	⿳田⿱丷八冝	⿳	田 + ⿱丷八 + 冝	田 + 丷 + 八 + 冝	mixed-level-extra-parts		
+hanzi-7586	疆	zh-Hani	⿰⿹弓土畺	⿰	⿹弓土 + 畺	弓 + 土 + 畺	mixed-level-extra-parts		
+hanzi-7588	疈	zh-Hani	⿲畐②畐	⿲	畐 + ② + 畐	畐 + 畐	needs-component-row		②
+hanzi-758e	疎	zh-Hani	⿰𤴔束	⿰	𤴔 + 束	疋 + 束	needs-component-row		𤴔
+hanzi-758f	疏	zh-Hani	⿰𤴔㐬	⿰	𤴔 + 㐬	疋 + 㐬	needs-component-row		𤴔
+hanzi-7590	疐	zh-Hani	⿳⿱十冖田疋	⿳	⿱十冖 + 田 + 疋	十 + 冖 + 田 + 疋	mixed-level-extra-parts		
+hanzi-7591	疑	zh-Hani	⿰𠤕⿱龴疋	⿰	𠤕 + ⿱龴疋	𠤕 + 龴 + 疋	needs-component-row		𠤕
+hanzi-7596	疖	zh-Hans	⿸疒⿱𠃌丨	⿸	疒 + ⿱𠃌丨	疒 + 𠃌 + 丨	mixed-level-extra-parts		
+hanzi-759f	疟	zh-Hans	⿸疒⿻匚一	⿸	疒 + ⿻匚一	疒 + 匚 + 一	mixed-level-extra-parts		
+hanzi-7617	瘗	zh-Hans	⿸疒⿱夹土	⿸	疒 + ⿱夹土	疒 + 夹 + 土	mixed-level-extra-parts		
+hanzi-762a	瘪	zh-Hans	⿸疒⿱自仓	⿸	疒 + ⿱自仓	疒 + 自 + 仓	mixed-level-extra-parts		
+hanzi-765f	癟	zh-Hant	⿸疒⿱自侖	⿸	疒 + ⿱自侖	疒 + 自 + 侖	mixed-level-extra-parts		
+hanzi-7676	癶	zh-Hani	⿰②③	⿰	② + ③		needs-component-row		② + ③
+hanzi-767a	発	zh-Hani	⿱癶⿻二儿	⿱	癶 + ⿻二儿	癶 + 二 + 儿	mixed-level-extra-parts		
+hanzi-7690	皐	zh-Hani	⿱白⿻十⿰二二	⿱	白 + ⿻十⿰二二	白 + 十 + 二	mixed-level-extra-parts		
+hanzi-76ca	益	zh-Hani	⿱⿱䒑八皿	⿱	⿱䒑八 + 皿	䒑 + 八 + 皿	mixed-level-extra-parts		
+hanzi-76d1	监	zh-Hans	⿱⿰〢⿱𠂉丶皿	⿱	⿰〢⿱𠂉丶 + 皿	𠂉 + 丶 + 皿	mixed-level-extra-parts		
+hanzi-76e3	監	zh-Hant	⿱⿰臣⿱𠂉一皿	⿱	⿰臣⿱𠂉一 + 皿	臣 + 𠂉 + 丶 + 皿	mixed-level-extra-parts		
+hanzi-76e5	盥	zh-Hani	⿱⿴𦥑水皿	⿱	⿴𦥑水 + 皿	𦥑 + 水 + 皿	mixed-level-extra-parts		
+hanzi-76e7	盧	zh-Hant	⿸虍⿱田皿	⿸	虍 + ⿱田皿	虍 + 田 + 皿	mixed-level-extra-parts		
+hanzi-76ec	盬	zh-Hani	⿱⿰臣⿱𠂉古皿	⿱	⿰臣⿱𠂉古 + 皿	臣 + 𠂉 + 古 + 皿	mixed-level-extra-parts		
+hanzi-76f4	直	zh-Hani	⿱十⿺𠃊目	⿱	十 + ⿺𠃊目	十 + 目 + 𠃊	mixed-level-extra-parts		
+hanzi-770c	県	zh-Hani	⿱⿺𠃊目小	⿱	⿺𠃊目 + 小	𠃊 + 目 + 小	mixed-level-extra-parts		
+hanzi-7714	眔	zh-Hani	⿱罒⑤	⿱	罒 + ⑤	罒	needs-component-row		⑤
+hanzi-771e	眞	zh-Hani	⿳匕⿺𠃊目八	⿳	匕 + ⿺𠃊目 + 八	匕 + 𠃊 + 目 + 八	mixed-level-extra-parts		
+hanzi-7742	睂	zh-Hani	⿱⿰仌丨⿸厂目	⿱	⿰仌丨 + ⿸厂目	仌 + 仌 + 丨 + 厂 + 目	mixed-level-extra-parts		
+hanzi-7789	瞉	zh-Hani	⿰⿱⿳士冖一目殳	⿰	⿱⿳士冖一目 + 殳	士 + 冖 + 一 + 目 + 殳	mixed-level-extra-parts		
+hanzi-77c8	矈	zh-Hani	⿰目⿳白穴方	⿰	目 + ⿳白穴方	目 + 白 + 穴 + 方	mixed-level-extra-parts		
+hanzi-77db	矛	zh-Hani	⿱龴⿹𠄐丿	⿱	龴 + ⿹𠄐丿	龴 + 𠄐 + 丿	mixed-level-extra-parts		
+hanzi-7963	祣	zh-Hani	⿰礻⿱𠂉④	⿰	礻 + ⿱𠂉④	礻 + 𠂉	mixed-level-extra-parts		
+hanzi-796d	祭	zh-Hani	⿱⿰⿴𠂊冫②示	⿱	⿰⿴𠂊冫② + 示	月 + 又 + 示	mixed-level-extra-parts		
+hanzi-79a4	禤	zh-Hani	⿰礻⿱罒羽	⿰	礻 + ⿱罒羽	礻 + 罒 + 羽	mixed-level-extra-parts		
+hanzi-79c9	秉	zh-Hani	⿻禾⿻コ一	⿻	禾 + ⿻コ一	禾 + 一	mixed-level-extra-parts		
+hanzi-7a01	稁	zh-Hani	⿱⿳亠口冖禾	⿱	⿳亠口冖 + 禾	亠 + 口 + 冖 + 禾	mixed-level-extra-parts		
+hanzi-7a32	稲	zh-Hani	⿰禾⿱爫旧	⿰	禾 + ⿱爫旧	禾 + 爫 + 旧	mixed-level-extra-parts		
+hanzi-7a3d	稽	zh-Hani	⿰禾⿱尤旨	⿰	禾 + ⿱尤旨	禾 + 尤 + 旨	mixed-level-extra-parts		
+hanzi-7a4e	穎	zh-Hant	⿰⿱匕禾頁	⿰	⿱匕禾 + 頁	匕 + 禾 + 頁	mixed-level-extra-parts		
+hanzi-7a68	穨	zh-Hant	⿰禿貴	⿰	禿 + 貴	秃 + 貴	source-mismatch		
+hanzi-7a6f	穯	zh-Hani	⿰禾⿱⿻土吅回	⿰	禾 + ⿱⿻土吅回	禾 + 土 + 吅 + 吅 + 回	mixed-level-extra-parts		
+hanzi-7a9b	窛	zh-Hani	⿱穴⿺元女	⿱	穴 + ⿺元女	穴 + 元 + 女	mixed-level-extra-parts		
+hanzi-7ac0	竀	zh-Hant	⿱穴⿰正見	⿱	穴 + ⿰正見	穴 + 正 + 見	mixed-level-extra-parts		
+hanzi-7ac3	竃	zh-Hani	⿳穴土⿻日电	⿳	穴 + 土 + ⿻日电	穴 + 土 + 亀	mixed-level-extra-parts		
+hanzi-7aca	竊	zh-Hant	⿱穴⿰釆⿳⺊𠔿禸	⿱	穴 + ⿰釆⿳⺊𠔿禸	穴 + 釆 + 𠔿 + 禸	mixed-level-extra-parts		
+hanzi-7acb	立	zh-Hani	⿱⿱亠丷一	⿱	⿱亠丷 + 一	亠 + 丷 + 一	mixed-level-extra-parts		
+hanzi-7ad2	竒	zh-Hani	⿱⿱亠丷可	⿱	⿱亠丷 + 可	亠 + 丷 + 可	mixed-level-extra-parts		
+hanzi-7ad6	竖	zh-Hans	⿱⿰〢又立	⿱	⿰〢又 + 立	又 + 立	mixed-level-extra-parts		
+hanzi-7adc	竜	zh-Hani	⿱立⿻日乚	⿱	立 + ⿻日乚	立 + 电	mixed-level-extra-parts		
+hanzi-7af7	竷	zh-Hani	⿰章⿱夅夂	⿰	章 + ⿱夅夂	章 + 夅 + 夂	mixed-level-extra-parts		
+hanzi-7ba7	箧	zh-Hans	⿱竹⿷匚夹	⿱	竹 + ⿷匚夹	竹 + 匚 + 夹	mixed-level-extra-parts		
+hanzi-7c1a	簚	zh-Hani	⿳竹罒⿹戈巾	⿳	竹 + 罒 + ⿹戈巾	竹 + 罒 + 戈 + 巾	mixed-level-extra-parts		
+hanzi-7c59	籙	zh-Hant	⿱竹錄	⿱	竹 + 錄	竹 + 録	source-mismatch		
+hanzi-7ca4	粤	zh-Hans	⿱⿴⿱丿囗米丂	⿱	⿴⿱丿囗米 + 丂	丿 + 囗 + 米 + 丂	mixed-level-extra-parts		
+hanzi-7cb1	粱	zh-Hani	⿱⿰氵刅米	⿱	⿰氵刅 + 米	氵 + 刅 + 米	mixed-level-extra-parts		
+hanzi-7cb5	粵	zh-Hant	⿱⿴⿱丿囗釆丂	⿱	⿴⿱丿囗釆 + 丂	丿 + 囗 + 釆 + 丂	mixed-level-extra-parts		
+hanzi-7cd3	糓	zh-Hani	⿰⿱⿳士冖一米殳	⿰	⿱⿳士冖一米 + 殳	士 + 冖 + 一 + 米 + 殳	mixed-level-extra-parts		
+hanzi-7cf9	糹	zh-Hant	⿱幺③	⿱	幺 + ③	幺	needs-component-row		③
+hanzi-7d01	紁	zh-Hant	⿰糹义	⿰	糹 + 义	糹 + 叉	source-mismatch		
+hanzi-7d0d	納	zh-Hant	⿰糹內	⿰	糹 + 內	糹 + 内	source-mismatch		
+hanzi-7d22	索	zh-Hani	⿱⿱十冖糸	⿱	⿱十冖 + 糸	十 + 冖 + 糸	mixed-level-extra-parts		
+hanzi-7d27	紧	zh-Hans	⿱⿰〢又糸	⿱	⿰〢又 + 糸	又 + 糸	mixed-level-extra-parts		
+hanzi-7d55	絕	zh-Hant	⿰糹⿱刀巴	⿰	糹 + ⿱刀巴	糹 + 刀 + 巴	mixed-level-extra-parts		
+hanzi-7d5b	絛	zh-Hant	⿰⿰亻丨⿱攵糸	⿰	⿰亻丨 + ⿱攵糸	亻 + 丨 + 夂 + 糸	mixed-level-extra-parts		
+hanzi-7d7d	絽	zh-Hant	⿰糹呂	⿰	糹 + 呂	糹 + 吕	source-mismatch		
+hanzi-7d90	綐	zh-Hant	⿰糹兌	⿰	糹 + 兌	糹 + 兑	source-mismatch		
+hanzi-7d99	継	zh-Hani	⿰糹⿺𠃊米	⿰	糹 + ⿺𠃊米	糹 + 𠃊 + 米	mixed-level-extra-parts		
+hanzi-7dc3	緃	zh-Hani	⿰糹⿱从龰	⿰	糹 + ⿱从龰	糹 + 从 + 龰 + 龰	mixed-level-extra-parts		
+hanzi-7e01	縁	zh-Hani	⿰糹⿱彐𧰨	⿰	糹 + ⿱彐𧰨	糹 + 彐 + 𧰨	mixed-level-extra-parts		
+hanzi-7e04	縄	zh-Hani	⿰糹⿻日电	⿰	糹 + ⿻日电	糹 + 田 + 乙	mixed-level-extra-parts		
+hanzi-7e09	縉	zh-Hant	⿰糹晉	⿰	糹 + 晉	糹 + 晋	source-mismatch		
+hanzi-7e20	縠	zh-Hani	⿰⿱⿳士冖一糸殳	⿰	⿱⿳士冖一糸 + 殳	士 + 冖 + 一 + 糸 + 殳	mixed-level-extra-parts		
+hanzi-7e23	縣	zh-Hant	⿰⿱⿴且一小系	⿰	⿱⿴且一小 + 系	且 + 一 + 小 + 系	mixed-level-extra-parts		
+hanzi-7e49	繉	zh-Hani	⿰糹⿱目兆	⿰	糹 + ⿱目兆	糹 + 目 + 兆	mixed-level-extra-parts		
+hanzi-7e4a	繊	zh-Hani	⿰糹⿹𢦏业	⿰	糹 + ⿹𢦏业	糹 + 𢦏 + 业	mixed-level-extra-parts		
+hanzi-7e6d	繭	zh-Hant	⿱艹⿻⿵冂丨𬗌	⿱	艹 + ⿻⿵冂丨𬗌	艹 + 冂 + 丨 + 𬗌	needs-component-row		艹
+hanzi-7e87	纇	zh-Hant	⿰⿱米糸頁	⿰	⿱米糸 + 頁	米 + 糸 + 頁	mixed-level-extra-parts		
+hanzi-7ee7	继	zh-Hans	⿰纟⿺𠃊米	⿰	纟 + ⿺𠃊米	纟 + 𠃊 + 米	mixed-level-extra-parts		
+hanzi-7f42	罂	zh-Hans	⿱⿰贝贝缶	⿱	⿰贝贝 + 缶	贝 + 贝 + 缶	mixed-level-extra-parts		
+hanzi-7f51	网	zh-Hans	⿵冂⿰㐅㐅	⿵	冂 + ⿰㐅㐅	冂 + 㐅 + 㐅	mixed-level-extra-parts		
+hanzi-7f5a	罚	zh-Hans	⿱罒⿰讠刂	⿱	罒 + ⿰讠刂	罒 + 讠 + 刂	mixed-level-extra-parts		
+hanzi-7f7d	罽	zh-Hani	⿱罒⿸厂剡	⿱	罒 + ⿸厂剡	罒 + 厂 + 剡	mixed-level-extra-parts		
+hanzi-7f81	羁	zh-Hans	⿱罒⿰革马	⿱	罒 + ⿰革马	罒 + 革 + 马	mixed-level-extra-parts		
+hanzi-7f8a	羊	zh-Hani	⿱䒑⿻二丨	⿱	䒑 + ⿻二丨	䒑 + 二 + 丨	mixed-level-extra-parts		
+hanzi-7f8b	羋	zh-Hant	⿱⿴卝丨干	⿱	⿴卝丨 + 干	卝 + 丨 + 二 + 丨	source-mismatch		
+hanzi-7fb2	羲	zh-Hani	⿱𦍌⿻⿱禾丂③	⿱	𦍌 + ⿻⿱禾丂③	𦍌 + 禾 + 丂	needs-component-row		𦍌
+hanzi-7fb8	羸	zh-Hani	⿱吂⿲月羊凡	⿱	吂 + ⿲月羊凡	吂 + 吂 + 月 + 羊 + 凡	mixed-level-extra-parts		
+hanzi-7fdb	翛	zh-Hani	⿰⿰亻丨⿱夂羽	⿰	⿰亻丨 + ⿱夂羽	亻 + 丨 + 夂 + 羽	mixed-level-extra-parts		
+hanzi-7fe4	翤	zh-Hani	⿰⿱口𠕁羽	⿰	⿱口𠕁 + 羽	口 + 𠕁 + 羽	mixed-level-extra-parts		
+hanzi-7ff0	翰	zh-Hani	⿰𠦝⿱人羽	⿰	𠦝 + ⿱人羽	𠦝 + 人 + 羽	mixed-level-extra-parts		
+hanzi-8004	耄	zh-Hani	⿱老毛	⿱	老 + 毛	耂 + 毛	recommend-grouped-primary	老	
+hanzi-8008	耈	zh-Hani	⿱老句	⿱	老 + 句	耂 + 句	recommend-grouped-primary	老	
+hanzi-800b	耋	zh-Hani	⿱老至	⿱	老 + 至	耂 + 至	recommend-grouped-primary	老	
+hanzi-8056	聖	zh-Hant	⿱𦔻𡈼	⿱	𦔻 + 𡈼	𦔻 + 王	needs-component-row		𦔻 + 𡈼
+hanzi-806b	聫	zh-Hani	⿰耳⿱𢆶大	⿰	耳 + ⿱𢆶大	耳 + 𢆶 + 大	mixed-level-extra-parts		
+hanzi-8070	聰	zh-Hant	⿰耳⿱囪心	⿰	耳 + ⿱囪心	耳 + 悤	mixed-level-extra-parts		
+hanzi-8074	聴	zh-Hani	⿰耳⿳十罒心	⿰	耳 + ⿳十罒心	耳 + 十 + 罒 + 心	mixed-level-extra-parts		
+hanzi-807c	聼	zh-Hani	⿰⿱乛耳𢛳	⿰	⿱乛耳 + 𢛳	乛 + 耳 + 𢛳	needs-component-row		𢛳
+hanzi-807d	聽	zh-Hant	⿰⿹耳壬𢛳	⿰	⿹耳壬 + 𢛳	耳 + 壬 + 𢛳	needs-component-row		𢛳
+hanzi-8080	肀	zh-Hani	⿻⿻コ一丨	⿻	⿻コ一 + 丨	一 + 丨	mixed-level-extra-parts		
+hanzi-8096	肖	zh-Hani	⿱⺌月	⿱	⺌ + 月	月	source-mismatch		
+hanzi-80a6	肦	zh-Hani	⿰⺼分	⿰	⺼ + 分	分	needs-component-row		⺼
+hanzi-80b8	肸	zh-Hani	⿰月⿱八十	⿰	月 + ⿱八十	月 + 八 + 十	mixed-level-extra-parts		
+hanzi-80bb	肻	zh-Hani	⿱⺊肎	⿱	⺊ + 肎	肎	needs-component-row		⺊
+hanzi-80be	肾	zh-Hans	⿱⿰〢又月	⿱	⿰〢又 + 月	又 + 月	mixed-level-extra-parts		
+hanzi-80e4	胤	zh-Hani	⿲丿⿱幺月乚	⿲	丿 + ⿱幺月 + 乚	丿 + 幺 + 月 + 乚	mixed-level-extra-parts		
+hanzi-8105	脅	zh-Hant	⿱劦⺼	⿱	劦 + ⺼	劦 + 月	needs-component-row		⺼
+hanzi-8108	脈	zh-Hant	⿰⺼𠂢	⿰	⺼ + 𠂢	月 + 𠂢	needs-component-row		⺼
+hanzi-810a	脊	zh-Hani	⿱⿻人⿱丷八月	⿱	⿻人⿱丷八 + 月	人 + 丷 + 八 + 月	mixed-level-extra-parts		
+hanzi-811b	脛	zh-Hant	⿰⺼巠	⿰	⺼ + 巠	月 + 巠	needs-component-row		⺼
+hanzi-8125	脥	zh-Hant	⿰⺼夾	⿰	⺼ + 夾	月 + 夾	needs-component-row		⺼
+hanzi-8129	脩	zh-Hani	⿰⿰亻丨𡕙	⿰	⿰亻丨 + 𡕙	亻 + 丨 + 𡕙	needs-component-row		𡕙
+hanzi-812b	脫	zh-Hant	⿰⺼兌	⿰	⺼ + 兌	月 + 兌	needs-component-row		⺼
+hanzi-8133	脳	zh-Hani	⿰月⿱𭕄凶	⿰	月 + ⿱𭕄凶	月 + 𭕄 + 凶	mixed-level-extra-parts		
+hanzi-8139	脹	zh-Hant	⿰⺼長	⿰	⺼ + 長	月 + 長	needs-component-row		⺼
+hanzi-814e	腎	zh-Hant	⿱臤⺼	⿱	臤 + ⺼	臤 + 月	needs-component-row		⺼
+hanzi-8161	腡	zh-Hant	⿰⺼咼	⿰	⺼ + 咼	月 + 咼	needs-component-row		⺼
+hanzi-8166	腦	zh-Hant	⿰⺼𡿺	⿰	⺼ + 𡿺	月 + 𡿺	needs-component-row		⺼ + 𡿺
+hanzi-816a	腪	zh-Hant	⿰⺼軍	⿰	⺼ + 軍	月 + 軍	needs-component-row		⺼
+hanzi-816b	腫	zh-Hant	⿰⺼重	⿰	⺼ + 重	月 + 重	needs-component-row		⺼
+hanzi-8173	腳	zh-Hant	⿰⺼卻	⿰	⺼ + 卻	月 + 卻	needs-component-row		⺼
+hanzi-8178	腸	zh-Hant	⿰⺼昜	⿰	⺼ + 昜	月 + 昜	needs-component-row		⺼
+hanzi-817e	腾	zh-Hans	⿰月⿱龹马	⿰	月 + ⿱龹马	月 + 龹 + 龹 + 马	mixed-level-extra-parts		
+hanzi-8183	膃	zh-Hant	⿰⺼𥁕	⿰	⺼ + 𥁕	月 + 𥁕	needs-component-row		⺼ + 𥁕
+hanzi-818b	膋	zh-Hant	⿱𤇾⺼	⿱	𤇾 + ⺼	𤇾 + 月	needs-component-row		𤇾 + ⺼
+hanzi-8192	膒	zh-Hant	⿰⺼區	⿰	⺼ + 區	月 + 區	needs-component-row		⺼
+hanzi-8195	膕	zh-Hant	⿰⺼國	⿰	⺼ + 國	月 + 國	needs-component-row		⺼
+hanzi-819e	膞	zh-Hant	⿰⺼專	⿰	⺼ + 專	月 + 專	needs-component-row		⺼
+hanzi-81a0	膠	zh-Hant	⿰⺼翏	⿰	⺼ + 翏	月 + 翏	needs-component-row		⺼
+hanzi-81a2	膢	zh-Hant	⿰⺼婁	⿰	⺼ + 婁	月 + 婁	needs-component-row		⺼
+hanzi-81a5	膥	zh-Hani	⿱⿰末成肉	⿱	⿰末成 + 肉	末 + 成 + 肉	mixed-level-extra-parts		
+hanzi-81a9	膩	zh-Hant	⿰⺼貳	⿰	⺼ + 貳	月 + 貳	needs-component-row		⺼
+hanzi-81ae	膮	zh-Hant	⿰⺼堯	⿰	⺼ + 堯	月 + 堯	needs-component-row		⺼
+hanzi-81b4	膴	zh-Hant	⿰⺼無	⿰	⺼ + 無	月 + 無	needs-component-row		⺼
+hanzi-81b7	膷	zh-Hant	⿰⺼鄉	⿰	⺼ + 鄉	月 + 鄉	needs-component-row		⺼
+hanzi-81b9	膹	zh-Hant	⿰⺼賁	⿰	⺼ + 賁	月 + 賁	needs-component-row		⺼
+hanzi-81bd	膽	zh-Hant	⿰⺼詹	⿰	⺼ + 詹	月 + 詹	needs-component-row		⺼
+hanzi-81be	膾	zh-Hant	⿰⺼會	⿰	⺼ + 會	月 + 會	needs-component-row		⺼
+hanzi-81bf	膿	zh-Hant	⿰⺼農	⿰	⺼ + 農	月 + 農	needs-component-row		⺼
+hanzi-81c7	臇	zh-Hant	⿰⺼雋	⿰	⺼ + 雋	月 + 雋	needs-component-row		⺼
+hanzi-81c9	臉	zh-Hant	⿰⺼僉	⿰	⺼ + 僉	月 + 僉	needs-component-row		⺼
+hanzi-81cd	臍	zh-Hant	⿰⺼齊	⿰	⺼ + 齊	月 + 齊	needs-component-row		⺼
+hanzi-81cf	臏	zh-Hant	⿰⺼賓	⿰	⺼ + 賓	月 + 賓	needs-component-row		⺼
+hanzi-81d7	臗	zh-Hant	⿰⺼寬	⿰	⺼ + 寬	月 + 寬	needs-component-row		⺼
+hanzi-81d8	臘	zh-Hant	⿰⺼巤	⿰	⺼ + 巤	月 + 巤	needs-component-row		⺼
+hanzi-81da	臚	zh-Hant	⿰⺼盧	⿰	⺼ + 盧	月 + 盧	needs-component-row		⺼
+hanzi-81dd	臝	zh-Hani	⿱吂⿲月果凡	⿱	吂 + ⿲月果凡	吂 + 吂 + 月 + 果 + 凡	mixed-level-extra-parts		
+hanzi-81df	臟	zh-Hant	⿰⺼藏	⿰	⺼ + 藏	月 + 藏	needs-component-row		⺼
+hanzi-81e2	臢	zh-Hant	⿰⺼贊	⿰	⺼ + 贊	月 + 贊	needs-component-row		⺼
+hanzi-81e6	臦	zh-Hani	⿰⑥臣	⿰	⑥ + 臣	臣	needs-component-row		⑥
+hanzi-81e8	臨	zh-Hant	⿰臣⿱𠂉品	⿰	臣 + ⿱𠂉品	臣 + 𠂉 + 品	mixed-level-extra-parts		
+hanzi-81ee	臮	zh-Hani	⿱自⿲人亻人	⿱	自 + ⿲人亻人	自 + 人 + 亻 + 人	mixed-level-extra-parts		
+hanzi-8203	舃	zh-Hani	⿱臼⿹②灬	⿱	臼 + ⿹②灬	臼 + 灬	mixed-level-extra-parts		
+hanzi-8204	舄	zh-Hani	⿱臼⿹勹灬	⿱	臼 + ⿹勹灬	臼 + 勹 + 灬	mixed-level-extra-parts		
+hanzi-8206	舆	zh-Hans	⿶⿳𦥑一八车	⿶	⿳𦥑一八 + 车	𦥑 + 一 + 八 + 车	mixed-level-extra-parts		
+hanzi-8207	與	zh-Hant	⿶⿳𦥑一八⿹②丿	⿶	⿳𦥑一八 + ⿹②丿	𦥑 + 一 + 八 + 丿	mixed-level-extra-parts		
+hanzi-8208	興	zh-Hant	⿶⿳𦥑一八同	⿶	⿳𦥑一八 + 同	𦥑 + 一 + 八 + 同	mixed-level-extra-parts		
+hanzi-8209	舉	zh-Hant	⿱與⿻二丨	⿱	與 + ⿻二丨	與 + 二 + 丨	mixed-level-extra-parts		
+hanzi-820a	舊	zh-Hant	⿱雈臼	⿱	雈 + 臼	萑 + 臼	source-mismatch		
+hanzi-820b	舋	zh-Hani	⿱⿶⿱𦥑冖同且	⿱	⿶⿱𦥑冖同 + 且	𦥑 + 冖 + 同 + 且	mixed-level-extra-parts		
+hanzi-821c	舜	zh-Hani	⿱⿱爫冖舛	⿱	⿱爫冖 + 舛	爫 + 冖 + 舛	mixed-level-extra-parts		
+hanzi-821d	舝	zh-Hani	⿳𫝀⿳巛冖厶㐄	⿳	𫝀 + ⿳巛冖厶 + 㐄	𫝀 + 巛 + 冖 + 厶 + 㐄	mixed-level-extra-parts		
+hanzi-821e	舞	zh-Hani	⿱⿳𠂉卌一舛	⿱	⿳𠂉卌一 + 舛	𠂉 + 卌 + 一 + 舛	mixed-level-extra-parts		
+hanzi-8239	船	zh-Hani	⿰舟⿱𠘧口	⿰	舟 + ⿱𠘧口	舟 + 𠘧 + 口	mixed-level-extra-parts		
+hanzi-8271	艱	zh-Hant	⿰⿱廿⿻口夫艮	⿰	⿱廿⿻口夫 + 艮	廿 + 口 + 夫 + 艮	mixed-level-extra-parts		
+hanzi-8282	节	zh-Hans	⿱艹⿱𠃌丨	⿱	艹 + ⿱𠃌丨	艹 + 𠃌 + 丨	mixed-level-extra-parts		
+hanzi-8288	芈	zh-Hans	⿱艹⿻二丨	⿱	艹 + ⿻二丨	艹 + 二 + 丨	needs-component-row		艹
+hanzi-82bb	芻	zh-Hant	⿱⿹勹屮⿹勹屮	⿱	⿹勹屮 + ⿹勹屮	勹 + 屮 + 勹 + 屮	mixed-level-extra-parts		
+hanzi-8330	茰	zh-Hani	⿱艹⿻日乂	⿱	艹 + ⿻日乂	艹 + 日 + 乂	mixed-level-extra-parts		
+hanzi-83b5	莵	zh-Hani	⿱艹⿷⿱丿⑤丶	⿱	艹 + ⿷⿱丿⑤丶	艹 + 丿 + 丶	mixed-level-extra-parts		
+hanzi-83eb	菫	zh-Hani	⿳艹一⿻口龶	⿳	艹 + 一 + ⿻口龶	艹 + 一 + 口 + 龶	mixed-level-extra-parts		
+hanzi-83ef	華	zh-Hant	⿱艹⑦	⿱	艹 + ⑦	艹	needs-component-row		⑦
+hanzi-8408	萈	zh-Hani	⿱艹⿷見丶	⿱	艹 + ⿷見丶	艹 + 見 + 丶	mixed-level-extra-parts		
+hanzi-8428	萨	zh-Hans	⿱艹⿰阝产	⿱	艹 + ⿰阝产	艹 + 阝 + 产	mixed-level-extra-parts		
+hanzi-8487	蒇	zh-Hans	⿱艹⿵戊贝	⿱	艹 + ⿵戊贝	艹 + 戊 + 贝	mixed-level-extra-parts		
+hanzi-8525	蔥	zh-Hant	⿱艹⿱囪心	⿱	艹 + ⿱囪心	艹 + 悤	mixed-level-extra-parts		
+hanzi-8546	蕆	zh-Hant	⿱艹⿵戊貝	⿱	艹 + ⿵戊貝	艹 + 戊 + 貝	mixed-level-extra-parts		
+hanzi-8550	蕐	zh-Hani	⿳艹一⿻⿻二丨𠈌	⿳	艹 + 一 + ⿻⿻二丨𠈌	艹 + 一 + 二 + 丨 + 𠈌	mixed-level-extra-parts		
+hanzi-855d	蕝	zh-Hant	⿱艹絕	⿱	艹 + 絕	艹 + 絶	source-mismatch		
+hanzi-8572	蕲	zh-Hans	⿱艹⿰单斤	⿱	艹 + ⿰单斤	艹 + 单 + 斤	mixed-level-extra-parts		
+hanzi-857b	蕻	zh-Hani	⿱艹⿰镸共	⿱	艹 + ⿰镸共	艹 + 镸 + 共	mixed-level-extra-parts		
+hanzi-858e	薎	zh-Hani	⿱⿳艹罒冖伐	⿱	⿳艹罒冖 + 伐	艹 + 罒 + 冖 + 伐	mixed-level-extra-parts		
+hanzi-859a	薚	zh-Hani	⿱艹⿰歹昜	⿱	艹 + ⿰歹昜	艹 + 歹 + 昜	mixed-level-extra-parts		
+hanzi-859b	薛	zh-Hani	⿱艹⿰𠂤辛	⿱	艹 + ⿰𠂤辛	艹 + 𠂤 + 辛	mixed-level-extra-parts		
+hanzi-85a8	薨	zh-Hani	⿱⿳艹罒冖死	⿱	⿳艹罒冖 + 死	艹 + 罒 + 冖 + 死	mixed-level-extra-parts		
+hanzi-8604	蘄	zh-Hant	⿱艹⿰單斤	⿱	艹 + ⿰單斤	艹 + 單 + 斤	mixed-level-extra-parts		
+hanzi-8608	蘈	zh-Hant	⿱艹頹	⿱	艹 + 頹	艹 + 頽	source-mismatch		
+hanzi-861b	蘛	zh-Hani	⿱艹⿰甚育	⿱	艹 + ⿰甚育	艹 + 甚 + 育	mixed-level-extra-parts		
+hanzi-8637	蘷	zh-Hani	⿳艹⿳一⿲止白巳八夂	⿳	艹 + ⿳一⿲止白巳八 + 夂	艹 + 一 + 止 + 白 + 巳 + 八 + 夂	mixed-level-extra-parts		
+hanzi-8644	虄	zh-Hani	⿱艹⿰虫⿱夂産	⿱	艹 + ⿰虫⿱夂産	艹 + 虫 + 夂 + 産	mixed-level-extra-parts		
+hanzi-8650	虐	zh-Hani	⿸虍⿻匚一	⿸	虍 + ⿻匚一	虍 + 匚 + 一	mixed-level-extra-parts		
+hanzi-865b	虛	zh-Hant	⿸虍⑥	⿸	虍 + ⑥	虍	needs-component-row		⑥
+hanzi-865c	虜	zh-Hant	⿸虍⿱毌力	⿸	虍 + ⿱毌力	虍 + 男	mixed-level-extra-parts		
+hanzi-8671	虱	zh-Hani	⿹⺄䖝	⿹	⺄ + 䖝	䖝	needs-component-row		⺄ + 䖝
+hanzi-877f	蝿	zh-Hani	⿰虫⿻日电	⿰	虫 + ⿻日电	虫 + 田 + 乙	mixed-level-extra-parts		
+hanzi-8792	螒	zh-Hani	⿰𠦝⿱人虫	⿰	𠦝 + ⿱人虫	𠦝 + 人 + 虫	mixed-level-extra-parts		
+hanzi-87d7	蟗	zh-Hani	⿱⿳⿻一中冖出虫	⿱	⿳⿻一中冖出 + 虫	一 + 中 + 冖 + 出 + 虫	mixed-level-extra-parts		
+hanzi-87e1	蟡	zh-Hant	⿰虫為	⿰	虫 + 為	虫 + 爲	source-mismatch		
+hanzi-8803	蠃	zh-Hani	⿱吂⿲月虫凡	⿱	吂 + ⿲月虫凡	吂 + 吂 + 月 + 虫 + 凡	mixed-level-extra-parts		
+hanzi-8839	蠹	zh-Hani	⿱⿳⿻一中冖石䖵	⿱	⿳⿻一中冖石 + 䖵	一 + 中 + 冖 + 石 + 䖵	needs-component-row		䖵
+hanzi-8853	術	zh-Hant	⿲彳朮亍	⿲	彳 + 朮 + 亍	彳 + 术 + 亍	source-mismatch		
+hanzi-8870	衰	zh-Hani	⿳亠⿻口一𧘇	⿳	亠 + ⿻口一 + 𧘇	亠 + 口 + 一 + 𧘇	mixed-level-extra-parts		
+hanzi-8885	袅	zh-Hans	⿹④衣	⿹	④ + 衣	衣	needs-component-row		④
+hanzi-889e	袞	zh-Hant	⿳亠⿱儿口𧘇	⿳	亠 + ⿱儿口 + 𧘇	亠 + 㕣 + 𧘇	mixed-level-extra-parts		
+hanzi-88ca	裊	zh-Hant	⿹⑦衣	⿹	⑦ + 衣	衣	needs-component-row		⑦
+hanzi-88e6	裦	zh-Hani	⿳亠⿰③矛𧘇	⿳	亠 + ⿰③矛 + 𧘇	亠 + 矛 + 𧘇	mixed-level-extra-parts		
+hanzi-890e	褎	zh-Hani	⿳亠⿰③禾𧘇	⿳	亠 + ⿰③禾 + 𧘇	亠 + 禾 + 𧘇	mixed-level-extra-parts		
+hanzi-890f	褏	zh-Hani	⿳亠⿰③由𧘇	⿳	亠 + ⿰③由 + 𧘇	亠 + 由 + 𧘇	mixed-level-extra-parts		
+hanzi-893c	褼	zh-Hani	⿰衤⿱䙲巳	⿰	衤 + ⿱䙲巳	衤 + 䙲 + 巳	mixed-level-extra-parts		
+hanzi-8943	襃	zh-Hani	⿳亠⿰③呆𧘇	⿳	亠 + ⿰③呆 + 𧘇	亠 + 呆 + 𧘇	mixed-level-extra-parts		
+hanzi-8944	襄	zh-Hani	⿳亠⿱吅𠀎𧘇	⿳	亠 + ⿱吅𠀎 + 𧘇	亠 + 吅 + 吅 + 𠀎 + 𧘇	mixed-level-extra-parts		
+hanzi-8956	襖	zh-Hant	⿰衤奧	⿰	衤 + 奧	衤 + 奥	source-mismatch		
+hanzi-8980	覀	zh-Hani	⿱一⿻口⿰丨丨	⿱	一 + ⿻口⿰丨丨	一 + 口 + 丨 + 丨	mixed-level-extra-parts		
+hanzi-89a7	覧	zh-Hani	⿱⿰臣⿱𠂉丶見	⿱	⿰臣⿱𠂉丶 + 見	臣 + 𠂉 + 丶 + 見	mixed-level-extra-parts		
+hanzi-89b7	覷	zh-Hant	⿰虛見	⿰	虛 + 見	虚 + 見	source-mismatch		
+hanzi-89bd	覽	zh-Hant	⿱⿰臣⿱⿱𠂉一罒見	⿱	⿰臣⿱⿱𠂉一罒 + 見	臣 + 𠂉 + 一 + 罒 + 見	mixed-level-extra-parts		
+hanzi-89c8	览	zh-Hans	⿱⿰〢⿱𠂉丶见	⿱	⿰〢⿱𠂉丶 + 见	𠂉 + 丶 + 见	mixed-level-extra-parts		
+hanzi-89de	觞	zh-Hans	⿰角⿱𠂉𠃓	⿰	角 + ⿱𠂉𠃓	角 + 𠂉 + 𠃓	mixed-level-extra-parts		
+hanzi-89f2	觲	zh-Hani	⿰角⿱𦍌牛	⿰	角 + ⿱𦍌牛	角 + 𦍌 + 牛	mixed-level-extra-parts		
+hanzi-89f3	觳	zh-Hani	⿰⿱⿳士冖一角殳	⿰	⿱⿳士冖一角 + 殳	士 + 冖 + 一 + 角 + 殳	mixed-level-extra-parts		
+hanzi-8a25	訥	zh-Hant	⿰言內	⿰	言 + 內	言 + 内	source-mismatch		
+hanzi-8a39	訹	zh-Hant	⿰言朮	⿰	言 + 朮	言 + 术	source-mismatch		
+hanzi-8a67	詧	zh-Hani	⿱⿰⿴𠂊冫②言	⿱	⿰⿴𠂊冫② + 言	𠂊 + 冫 + 言	mixed-level-extra-parts		
+hanzi-8a79	詹	zh-Hani	⿸厃⿱儿言	⿸	厃 + ⿱儿言	厃 + 儿 + 言	mixed-level-extra-parts		
+hanzi-8aa4	誤	zh-Hant	⿰言吳	⿰	言 + 吳	言 + 吴	source-mismatch		
+hanzi-8acd	諍	zh-Hant	⿰言爭	⿰	言 + 爭	言 + 争	source-mismatch		
+hanzi-8afa	諺	zh-Hant	⿰言彥	⿰	言 + 彥	言 + 彦	source-mismatch		
+hanzi-8b7c	譼	zh-Hant	⿱⿰臣⿱⿱𠂉一罒言	⿱	⿰臣⿱⿱𠂉一罒 + 言	臣 + 𠂉 + 一 + 罒 + 言	mixed-level-extra-parts		
+hanzi-8b82	讂	zh-Hant	⿰言敻	⿰	言 + 敻	言 + 夐	source-mismatch		
+hanzi-8c4b	豋	zh-Hani	⿱⿰⿴𠂊冫②豆	⿱	⿰⿴𠂊冫② + 豆	癶 + 豆	mixed-level-extra-parts		
+hanzi-8c6a	豪	zh-Hani	⿱⿳亠口冖豕	⿱	⿳亠口冖 + 豕	亠 + 口 + 冖 + 豕	mixed-level-extra-parts		
+hanzi-8c70	豰	zh-Hani	⿰⿱⿳士冖一豕殳	⿰	⿱⿳士冖一豕 + 殳	士 + 冖 + 一 + 豕 + 殳	mixed-level-extra-parts		
+hanzi-8c9e	貞	zh-Hant	⿱⺊貝	⿱	⺊ + 貝	貝	needs-component-row		⺊
+hanzi-8cad	貭	zh-Hani	⿸𠂆⿱十貝	⿸	𠂆 + ⿱十貝	𠂆 + 十 + 貝	needs-component-row		𠂆
+hanzi-8cae	貮	zh-Hani	⿹⿶弋一貝	⿹	⿶弋一 + 貝	弋 + 一 + 貝	mixed-level-extra-parts		
+hanzi-8cb3	貳	zh-Hant	⿹弋⿱二貝	⿹	弋 + ⿱二貝	弋 + 二 + 貝	mixed-level-extra-parts		
+hanzi-8cbf	貿	zh-Hant	⿱⿰③刀貝	⿱	⿰③刀 + 貝	刀 + 貝	mixed-level-extra-parts		
+hanzi-8cd3	賓	zh-Hant	⿱⿱宀⿱一𣥂貝	⿱	⿱宀⿱一𣥂 + 貝	宀 + 一 + 𣥂 + 貝	mixed-level-extra-parts		
+hanzi-8ceb	賫	zh-Hant	⿳⿻十从冖貝	⿳	⿻十从 + 冖 + 貝	十 + 从 + 冖 + 貝	mixed-level-extra-parts		
+hanzi-8cf4	賴	zh-Hant	⿰束⿱刀貝	⿰	束 + ⿱刀貝	束 + 負	mixed-level-extra-parts		
+hanzi-8cf7	賷	zh-Hani	⿳⿻十吅冖貝	⿳	⿻十吅 + 冖 + 貝	十 + 吅 + 吅 + 冖 + 貝	mixed-level-extra-parts		
+hanzi-8cf8	賸	zh-Hant	⿰月⿱龹貝	⿰	月 + ⿱龹貝	月 + 龹 + 龹 + 貝	mixed-level-extra-parts		
+hanzi-8d01	贁	zh-Hani	⿰⿱貝貝攵	⿰	⿱貝貝 + 攵	貝 + 貝 + 攵	mixed-level-extra-parts		
+hanzi-8d0f	贏	zh-Hant	⿱吂⿲月貝卂	⿱	吂 + ⿲月貝卂	吂 + 吂 + 月 + 貝 + 凡	mixed-level-extra-parts		
+hanzi-8d12	贒	zh-Hani	⿱⿰臣忠貝	⿱	⿰臣忠 + 貝	臣 + 忠 + 貝	mixed-level-extra-parts		
+hanzi-8d1b	贛	zh-Hant	⿰章⿱夂貢	⿰	章 + ⿱夂貢	章 + 夂 + 貢	mixed-level-extra-parts		
+hanzi-8d1e	贞	zh-Hans	⿱⺊贝	⿱	⺊ + 贝	贝	needs-component-row		⺊
+hanzi-8d24	贤	zh-Hans	⿱⿰〢又贝	⿱	⿰〢又 + 贝	又 + 贝	mixed-level-extra-parts		
+hanzi-8d28	质	zh-Hans	⿸𠂆⿱十贝	⿸	𠂆 + ⿱十贝	𠂆 + 十 + 贝	needs-component-row		𠂆
+hanzi-8d30	贰	zh-Hans	⿹弋⿱二贝	⿹	弋 + ⿱二贝	弋 + 二 + 贝	mixed-level-extra-parts		
+hanzi-8d38	贸	zh-Hans	⿱⿰③刀贝	⿱	⿰③刀 + 贝	刀 + 贝	mixed-level-extra-parts		
+hanzi-8d4d	赍	zh-Hans	⿱⿱⿻十从冖贝	⿱	⿱⿻十从冖 + 贝	十 + 从 + 冖 + 贝	mixed-level-extra-parts		
+hanzi-8d62	赢	zh-Hans	⿱吂⿲月贝凡	⿱	吂 + ⿲月贝凡	吂 + 吂 + 月 + 贝 + 凡	mixed-level-extra-parts		
+hanzi-8d63	赣	zh-Hans	⿰章⿱夂贡	⿰	章 + ⿱夂贡	章 + 夂 + 贡	mixed-level-extra-parts		
+hanzi-8d64	赤	zh-Hani	⿱土④	⿱	土 + ④	土	needs-component-row		④
+hanzi-8d71	赱	zh-Hani	⿱土③	⿱	土 + ③	土	needs-component-row		③
+hanzi-8e28	踨	zh-Hani	⿰𧾷⿱从龰	⿰	𧾷 + ⿱从龰	𧾷 + 从 + 龰 + 龰	needs-component-row		𧾷
+hanzi-8edc	軜	zh-Hant	⿰車內	⿰	車 + 內	車 + 内	source-mismatch		
+hanzi-8ee3	軣	zh-Hani	⿱車⿱丷八	⿱	車 + ⿱丷八	車 + 丷 + 八	mixed-level-extra-parts		
+hanzi-8f3f	輿	zh-Hant	⿶⿳𦥑一八車	⿶	⿳𦥑一八 + 車	𦥑 + 一 + 八 + 車	mixed-level-extra-parts		
+hanzi-8f42	轂	zh-Hant	⿰⿱⿳士冖一車殳	⿰	⿱⿳士冖一車 + 殳	士 + 冖 + 一 + 車 + 殳	mixed-level-extra-parts		
+hanzi-8f94	辔	zh-Hans	⿱⿲纟车纟口	⿱	⿲纟车纟 + 口	纟 + 车 + 纟 + 口	mixed-level-extra-parts		
+hanzi-8fa8	辨	zh-Hani	⿲辛②辛	⿲	辛 + ② + 辛	辛 + 辛	needs-component-row		②
+hanzi-8faa	辪	zh-Hani	⿰⿱止𠂤辛	⿰	⿱止𠂤 + 辛	止 + 𠂤 + 辛	mixed-level-extra-parts		
+hanzi-8fb0	辰	zh-Hani	⿸厂⿱二⿰𠄌⿺乀丿	⿸	厂 + ⿱二⿰𠄌⿺乀丿	厂 + 二 + 𠄌 + 乀 + 丿	mixed-level-extra-parts		
+hanzi-9030	逰	zh-Hani	⿺辶⿰扌⿱𠂉子	⿺	辶 + ⿰扌⿱𠂉子	辶 + 扌 + 𠂉 + 子	mixed-level-extra-parts		
+hanzi-9040	遀	zh-Hani	⿺辶⿱左月	⿺	辶 + ⿱左月	辶 + 左 + 月	mixed-level-extra-parts		
+hanzi-9077	遷	zh-Hant	⿺辶䙴	⿺	辶 + 䙴	辶 + 䙲 + 巳	needs-component-row		䙴
+hanzi-9083	邃	zh-Hani	⿺辶⿱穴㒸	⿺	辶 + ⿱穴㒸	辶 + 穴 + 㒸	mixed-level-extra-parts		
+hanzi-9089	邉	zh-Hani	⿺辶⿳自穴口	⿺	辶 + ⿳自穴口	辶 + 自 + 穴 + 口	mixed-level-extra-parts		
+hanzi-908d	邍	zh-Hani	⿺辶⿱备录	⿺	辶 + ⿱备录	辶 + 备 + 录	mixed-level-extra-parts		
+hanzi-90a3	那	zh-Hani	⿰⿻刀二阝	⿰	⿻刀二 + 阝	刀 + 二 + 阝	mixed-level-extra-parts		
+hanzi-90ce	郎	zh-Hani	⿰⿱丶⑤阝	⿰	⿱丶⑤ + 阝	丶 + 阝	mixed-level-extra-parts		
+hanzi-90d2	郒	zh-Hani	⿰⿱丶⑤邑	⿰	⿱丶⑤ + 邑	丶 + 邑	mixed-level-extra-parts		
+hanzi-90f7	郷	zh-Hani	⿲乡⑤阝	⿲	乡 + ⑤ + 阝	乡 + 阝	needs-component-row		⑤
+hanzi-912c	鄬	zh-Hant	⿰為阝	⿰	為 + 阝	爲 + 阝	source-mismatch		
+hanzi-9171	酱	zh-Hans	⿱⿰丬夕酉	⿱	⿰丬夕 + 酉	丬 + 夕 + 酉	mixed-level-extra-parts		
+hanzi-9173	酳	zh-Hani	⿰酉⿱幺月	⿰	酉 + ⿱幺月	酉 + 幺 + 月	mixed-level-extra-parts		
+hanzi-9193	醓	zh-Hani	⿰酉⿱冘皿	⿰	酉 + ⿱冘皿	酉 + 冘 + 皿	mixed-level-extra-parts		
+hanzi-91af	醯	zh-Hani	⿰酉⿱㐬皿	⿰	酉 + ⿱㐬皿	酉 + 㐬 + 皿	mixed-level-extra-parts		
+hanzi-91c1	釁	zh-Hant	⿱⿶⿱𦥑冖⿵𠔼丅⿱酉分	⿱	⿶⿱𦥑冖⿵𠔼丅 + ⿱酉分	𦥑 + 冖 + 同 + 酉 + 分	mixed-level-extra-parts		
+hanzi-91cc	里	zh-Hans	⿱⿻甲一一	⿱	⿻甲一 + 一	甲 + 一 + 一	mixed-level-extra-parts		
+hanzi-91d1	金	zh-Hani	⿱人⿻王丷	⿱	人 + ⿻王丷	人 + 王 + 丷	mixed-level-extra-parts		
+hanzi-91dc	釜	zh-Hani	⿱父⿻王丷	⿱	父 + ⿻王丷	父 + 王 + 丷	mixed-level-extra-parts		
+hanzi-9209	鈉	zh-Hant	⿰金內	⿰	金 + 內	金 + 内	source-mismatch		
+hanzi-921e	鈞	zh-Hant	⿰金勻	⿰	金 + 勻	金 + 匀	source-mismatch		
+hanzi-9253	鉓	zh-Hani	⿰金⿱𠂉巾	⿰	金 + ⿱𠂉巾	金 + 𠂉 + 巾	mixed-level-extra-parts		
+hanzi-925b	鉛	zh-Hant	⿰金⿱儿口	⿰	金 + ⿱儿口	金 + 𠘧 + 口	mixed-level-extra-parts		
+hanzi-9265	鉥	zh-Hant	⿰金朮	⿰	金 + 朮	金 + 术	source-mismatch		
+hanzi-9274	鉴	zh-Hans	⿱⿰〢⿱𠂉丶金	⿱	⿰〢⿱𠂉丶 + 金	𠂉 + 丶 + 金	mixed-level-extra-parts		
+hanzi-928a	銊	zh-Hant	⿰金戍	⿰	金 + 戍	金 + 戌	source-mismatch		
+hanzi-928f	銏	zh-Hant	⿰金冊	⿰	金 + 冊	金 + 册	source-mismatch		
+hanzi-929f	銟	zh-Hani	⿰金⿱山巾	⿰	金 + ⿱山巾	金 + 山 + 巾	mixed-level-extra-parts		
+hanzi-92a2	銢	zh-Hani	⿰金⿱二水	⿰	金 + ⿱二水	金 + 二 + 水	mixed-level-extra-parts		
+hanzi-92a9	銩	zh-Hant	⿰金丟	⿰	金 + 丟	金 + 丢	source-mismatch		
+hanzi-92c1	鋁	zh-Hant	⿰金呂	⿰	金 + 呂	金 + 吕	source-mismatch		
+hanzi-92c4	鋄	zh-Hani	⿰金⿱灭又	⿰	金 + ⿱灭又	金 + 灭 + 又	mixed-level-extra-parts		
+hanzi-92d8	鋘	zh-Hant	⿰金吳	⿰	金 + 吳	金 + 吴	source-mismatch		
+hanzi-931a	錚	zh-Hant	⿰金爭	⿰	金 + 爭	金 + 争	source-mismatch		
+hanzi-9373	鍳	zh-Hani	⿱⿰臣⿱𠂉丶金	⿱	⿰臣⿱𠂉丶 + 金	臣 + 𠂉 + 丶 + 金	mixed-level-extra-parts		
+hanzi-93ab	鎫	zh-Hani	⿰金⿳⿱丿冈八夂	⿰	金 + ⿳⿱丿冈八夂	金 + 丿 + 冈 + 八 + 夂	mixed-level-extra-parts		
+hanzi-93df	鏟	zh-Hant	⿰金產	⿰	金 + 產	金 + 産	source-mismatch		
+hanzi-93f9	鏹	zh-Hant	⿰金強	⿰	金 + 強	金 + 强	source-mismatch		
+hanzi-9404	鐄	zh-Hant	⿰金黃	⿰	金 + 黃	金 + 黄	source-mismatch		
+hanzi-9421	鐡	zh-Hani	⿰金⿹𢦏⿱口䒑	⿰	金 + ⿹𢦏⿱口䒑	金 + 𢦏 + 口 + 䒑	mixed-level-extra-parts		
+hanzi-9452	鑒	zh-Hant	⿱⿰臣⿱⿱𠂉一罒金	⿱	⿰臣⿱⿱𠂉一罒 + 金	臣 + 𠂉 + 一 + 罒 + 金	mixed-level-extra-parts		
+hanzi-9459	鑙	zh-Hant	⿰金⿱𮂱旨	⿰	金 + ⿱𮂱旨	金 + 𮂱 + 旨	mixed-level-extra-parts		
+hanzi-945d	鑝	zh-Hani	⿰金⿺辶莑	⿰	金 + ⿺辶莑	金 + 辶 + 莑 + 莑	mixed-level-extra-parts		
+hanzi-94c5	铅	zh-Hans	⿰钅⿱𠘧口	⿰	钅 + ⿱𠘧口	钅 + 𠘧 + 口	mixed-level-extra-parts		
+hanzi-9577	長	zh-Hant	⿳④一⿰𠄌⿺乀丿	⿳	④ + 一 + ⿰𠄌⿺乀丿	一 + 𠄌 + 乀 + 丿	needs-component-row		④
+hanzi-9578	镸	zh-Hani	⿱④𠫔	⿱	④ + 𠫔	𠫔	needs-component-row		④ + 𠫔
+hanzi-95ad	閭	zh-Hant	⿵門呂	⿵	門 + 呂	門 + 吕	source-mismatch		
+hanzi-95b7	閷	zh-Hant	⿰⿱㐅朮閃	⿰	⿱㐅朮 + 閃	杀 + 閃	mixed-level-extra-parts		
+hanzi-9665	陥	zh-Hani	⿰阝⿱𠂊旧	⿰	阝 + ⿱𠂊旧	阝 + 𠂊 + 旧	mixed-level-extra-parts		
+hanzi-9679	陹	zh-Hani	⿰阝⿱升日	⿰	阝 + ⿱升日	阝 + 升 + 日	mixed-level-extra-parts		
+hanzi-9682	隂	zh-Hani	⿰阝⿱人镸	⿰	阝 + ⿱人镸	阝 + 人 + 镸	mixed-level-extra-parts		
+hanzi-9689	隉	zh-Hant	⿰阝⿱臼土	⿰	阝 + ⿱臼土	阝 + 𬛸	mixed-level-extra-parts		
+hanzi-968b	隋	zh-Hani	⿰阝⿱左月	⿰	阝 + ⿱左月	阝 + 左 + 月	mixed-level-extra-parts		
+hanzi-96ab	隫	zh-Hant	⿰阝賁	⿰	阝 + 賁	阝 + 賁	needs-component-row		賁
+hanzi-96b2	隲	zh-Hant	⿰阝⿱少馬	⿰	阝 + ⿱少馬	阝 + 少 + 馬	mixed-level-extra-parts		
+hanzi-96b7	隷	zh-Hani	⿰⿱士示隶	⿰	⿱士示 + 隶	士 + 示 + 隶	mixed-level-extra-parts		
+hanzi-96cb	雋	zh-Hant	⿱隹④	⿱	隹 + ④	隹	needs-component-row		④
+hanzi-96cd	雍	zh-Hani	⿱亠⿰乡隹	⿱	亠 + ⿰乡隹	亠 + 乡 + 隹	mixed-level-extra-parts		
+hanzi-96d7	雗	zh-Hani	⿰𠦝⿱人隹	⿰	𠦝 + ⿱人隹	𠦝 + 人 + 隹	mixed-level-extra-parts		
+hanzi-96dc	雜	zh-Hant	⿰⿱𠅃木隹	⿰	⿱𠅃木 + 隹	𠅃 + 木 + 隹	mixed-level-extra-parts		
+hanzi-96e3	難	zh-Hant	⿰⿱廿⿻口夫隹	⿰	⿱廿⿻口夫 + 隹	廿 + 口 + 夫 + 隹	mixed-level-extra-parts		
+hanzi-96fb	電	zh-Hant	⿱雨⿻日乚	⿱	雨 + ⿻日乚	雨 + 日 + 乚	mixed-level-extra-parts		
+hanzi-9720	霠	zh-Hani	⿱雨⿰立今	⿱	雨 + ⿰立今	雨 + 立 + 今	mixed-level-extra-parts		
+hanzi-973f	霿	zh-Hani	⿱雨⿰矛⿱夂目	⿱	雨 + ⿰矛⿱夂目	雨 + 矛 + 夂 + 目	mixed-level-extra-parts		
+hanzi-9797	鞗	zh-Hani	⿰⿰亻丨⿱夂革	⿰	⿰亻丨 + ⿱夂革	亻 + 丨 + 夂 + 革	mixed-level-extra-parts		
+hanzi-97db	韛	zh-Hant	⿰韋⿱卄⿸厂用	⿰	韋 + ⿱卄⿸厂用	韋 + 𤰇	mixed-level-extra-parts		
+hanzi-97de	韞	zh-Hant	⿰韋𥁕	⿰	韋 + 𥁕	韋 + 昷	needs-component-row		𥁕
+hanzi-97f2	韲	zh-Hani	⿱⿱亠⿲刀丫③韭	⿱	⿱亠⿲刀丫③ + 韭	亠 + 刀 + 丫 + 韭	mixed-level-extra-parts		
+hanzi-982e	頮	zh-Hant	⿰⿱水廾頁	⿰	⿱水廾 + 頁	水 + 廾 + 頁	mixed-level-extra-parts		
+hanzi-983f	頿	zh-Hani	⿰⿱彡此頁	⿰	⿱彡此 + 頁	彡 + 此 + 頁	mixed-level-extra-parts		
+hanzi-9848	顈	zh-Hani	⿰⿱匕糸頁	⿰	⿱匕糸 + 頁	匕 + 糸 + 頁	mixed-level-extra-parts		
+hanzi-988d	颍	zh-Hans	⿰⿱匕水页	⿰	⿱匕水 + 页	匕 + 水 + 页	mixed-level-extra-parts		
+hanzi-9892	颒	zh-Hans	⿰⿱水廾頁	⿰	⿱水廾 + 頁	水 + 廾 + 頁	mixed-level-extra-parts		
+hanzi-9896	颖	zh-Hans	⿰⿱匕禾页	⿰	⿱匕禾 + 页	匕 + 禾 + 页	mixed-level-extra-parts		
+hanzi-98a3	颣	zh-Hans	⿰⿱米糸页	⿰	⿱米糸 + 页	米 + 糸 + 页	mixed-level-extra-parts		
+hanzi-98e0	飠	zh-Hant	⿱人⿱丶⑤	⿱	人 + ⿱丶⑤	人 + 丶	mixed-level-extra-parts		
+hanzi-98ed	飭	zh-Hant	⿰飠⿱𠂉力	⿰	飠 + ⿱𠂉力	飠 + 𠂉 + 力	mixed-level-extra-parts		
+hanzi-98fe	飾	zh-Hant	⿰飠⿱𠂉巾	⿰	飠 + ⿱𠂉巾	飠 + 𠂉 + 巾	mixed-level-extra-parts		
+hanzi-9929	餩	zh-Hant	⿰飠⿱人亥	⿰	飠 + ⿱人亥	飠 + 人 + 亥	mixed-level-extra-parts		
+hanzi-996c	饬	zh-Hans	⿰饣⿱𠂉力	⿰	饣 + ⿱𠂉力	饣 + 𠂉 + 力	mixed-level-extra-parts		
+hanzi-9970	饰	zh-Hans	⿰饣⿱𠂉巾	⿰	饣 + ⿱𠂉巾	饣 + 𠂉 + 巾	mixed-level-extra-parts		
+hanzi-99ac	馬	zh-Hant	⿹⑥灬	⿹	⑥ + 灬	灬	needs-component-row		⑥
+hanzi-99fe	駾	zh-Hant	⿰馬兌	⿰	馬 + 兌	馬 + 兑	source-mismatch		
+hanzi-9a04	騄	zh-Hant	⿰馬彔	⿰	馬 + 彔	馬 + 录	source-mismatch		
+hanzi-9a49	驉	zh-Hant	⿰馬虛	⿰	馬 + 虛	馬 + 虚	source-mismatch		
+hanzi-9a58	驘	zh-Hani	⿱吂⿲月馬凡	⿱	吂 + ⿲月馬凡	吂 + 吂 + 月 + 馬 + 凡	mixed-level-extra-parts		
+hanzi-9a6c	马	zh-Hans	⿹②一	⿹	② + 一	一	needs-component-row		②
+hanzi-9aa8	骨	zh-Hani	⿱⑤月	⿱	⑤ + 月	月	needs-component-row		⑤
+hanzi-9ad9	髙	zh-Hani	⿳亠④冋	⿳	亠 + ④ + 冋	亠 + 冋	needs-component-row		④
+hanzi-9b0c	鬌	zh-Hani	⿱髟⿱左月	⿱	髟 + ⿱左月	髟 + 左 + 月	mixed-level-extra-parts		
+hanzi-9b1b	鬛	zh-Hani	⿳髟龱⑦	⿳	髟 + 龱 + ⑦	髟 + 龱 + 龱	needs-component-row		⑦
+hanzi-9b30	鬰	zh-Hani	⿳棥冖⿰鬯彡	⿳	棥 + 冖 + ⿰鬯彡	棥 + 冖 + 鬯 + 彡	mixed-level-extra-parts		
+hanzi-9b31	鬱	zh-Hant	⿳⿲木缶木冖⿰鬯彡	⿳	⿲木缶木 + 冖 + ⿰鬯彡	木 + 缶 + 木 + 冖 + 鬯 + 彡	mixed-level-extra-parts		
+hanzi-9b32	鬲	zh-Hani	⿳一口⿵𦉪丅	⿳	一 + 口 + ⿵𦉪丅	一 + 口 + 𦉪 + 丅	mixed-level-extra-parts		
+hanzi-9b3c	鬼	zh-Hani	⿱甶⿺儿厶	⿱	甶 + ⿺儿厶	甶 + 甶 + 儿 + 厶	mixed-level-extra-parts		
+hanzi-9b76	魶	zh-Hant	⿰魚內	⿰	魚 + 內	魚 + 内	source-mismatch		
+hanzi-9bb5	鮵	zh-Hant	⿰魚兌	⿰	魚 + 兌	魚 + 兑	source-mismatch		
+hanzi-9bba	鮺	zh-Hant	⿸⿱𦍌丿魚	⿸	⿱𦍌丿 + 魚	羊 + 魚	mixed-level-extra-parts		
+hanzi-9bc8	鯈	zh-Hant	⿰⿰亻丨⿱攵魚	⿰	⿰亻丨 + ⿱攵魚	亻 + 丨 + 夂 + 魚	mixed-level-extra-parts		
+hanzi-9bd7	鯗	zh-Hant	⿱⿱䒑夫魚	⿱	⿱䒑夫 + 魚	䒑 + 夫 + 魚	mixed-level-extra-parts		
+hanzi-9c16	鰖	zh-Hani	⿰魚⿱左月	⿰	魚 + ⿱左月	魚 + 左 + 月	mixed-level-extra-parts		
+hanzi-9c25	鰥	zh-Hant	⿰魚𥄳	⿰	魚 + 𥄳	魚 + 眔 + 眔	needs-component-row		𥄳
+hanzi-9c34	鰴	zh-Hant	⿲彳⿳山一魚攵	⿲	彳 + ⿳山一魚 + 攵	彳 + 山 + 一 + 魚 + 攵	mixed-level-extra-parts		
+hanzi-9c4b	鱋	zh-Hant	⿰魚虛	⿰	魚 + 虛	魚 + 虚	source-mismatch		
+hanzi-9c51	鱑	zh-Hant	⿰魚黃	⿰	魚 + 黃	魚 + 黄	source-mismatch		
+hanzi-9c5d	鱝	zh-Hant	⿰魚賁	⿰	魚 + 賁	魚 + 賁	needs-component-row		賁
+hanzi-9ce5	鳥	zh-Hant	⿹⑦灬	⿹	⑦ + 灬	灬	needs-component-row		⑦
+hanzi-9cec	鳬	zh-Hant	⿹⑦几	⿹	⑦ + 几	几	needs-component-row		⑦
+hanzi-9cf8	鳸	zh-Hant	⿸戶鳥	⿸	戶 + 鳥	户 + 鳥	source-mismatch		
+hanzi-9d56	鵖	zh-Hant	⿰皀鳥	⿰	皀 + 鳥	鳥	source-mismatch		
+hanzi-9d8f	鶏	zh-Hani	⿰⿱爫夫鳥	⿰	⿱爫夫 + 鳥	爫 + 夫 + 鳥	mixed-level-extra-parts		
+hanzi-9dbe	鶾	zh-Hani	⿰𠦝⿱𠂉鳥	⿰	𠦝 + ⿱𠂉鳥	𠦝 + 𠂉 + 鳥	mixed-level-extra-parts		
+hanzi-9dc7	鷇	zh-Hant	⿰⿱⿳士冖一鳥殳	⿰	⿱⿳士冖一鳥 + 殳	士 + 冖 + 一 + 鳥 + 殳	mixed-level-extra-parts		
+hanzi-9df0	鷰	zh-Hant	⿳廿⿴北口鳥	⿳	廿 + ⿴北口 + 鳥	廿 + 北 + 口 + 鳥	mixed-level-extra-parts		
+hanzi-9e01	鸁	zh-Hant	⿱吂⿲月鳥凡	⿱	吂 + ⿲月鳥凡	吂 + 吂 + 月 + 鳥 + 凡	mixed-level-extra-parts		
+hanzi-9e1f	鸟	zh-Hans	⿹④一	⿹	④ + 一	一	needs-component-row		④
+hanzi-9e75	鹵	zh-Hant	⿱⺊⿴囗𠂭	⿱	⺊ + ⿴囗𠂭	囗 + 𠂭	needs-component-row		⺊
+hanzi-9e7d	鹽	zh-Hant	⿱⿰臣⿱𠂉鹵皿	⿱	⿰臣⿱𠂉鹵 + 皿	臣 + 𠂉 + 鹵 + 皿	mixed-level-extra-parts		
+hanzi-9e7f	鹿	zh-Hani	⿸⿸广⿻コ⿰丨丨比	⿸	⿸广⿻コ⿰丨丨 + 比	广 + 丨 + 丨 + 比	mixed-level-extra-parts		
+hanzi-9ea5	麥	zh-Hant	⿳⿻十从人夕	⿳	⿻十从 + 人 + 夕	來 + 夂	source-mismatch		
+hanzi-9ec3	黃	zh-Hant	⿳廿⿱一田八	⿳	廿 + ⿱一田 + 八	廿 + 一 + 由 + 八	mixed-level-extra-parts		
+hanzi-9ecc	黌	zh-Hant	⿱𦥯黃	⿱	𦥯 + 黃	𦥯 + 黄	needs-component-row		𦥯
+hanzi-9ecd	黍	zh-Hani	⿱禾⿱人氺	⿱	禾 + ⿱人氺	禾 + 人 + 氺 + 氺	mixed-level-extra-parts		
+hanzi-9ece	黎	zh-Hani	⿱𥝢⿱人氺	⿱	𥝢 + ⿱人氺	𥝢 + 人 + 氺 + 氺	needs-component-row		𥝢
+hanzi-9ed1	黑	zh-Hani	⿱⑧灬	⿱	⑧ + 灬	灬	needs-component-row		⑧
+hanzi-9ed9	黙	zh-Hani	⿱⿰里犬灬	⿱	⿰里犬 + 灬	里 + 犬 + 灬	mixed-level-extra-parts		
+hanzi-9ef1	黱	zh-Hani	⿰月⿱龹黑	⿰	月 + ⿱龹黑	月 + 龹 + 龹 + 黑	mixed-level-extra-parts		
+hanzi-9f09	鼉	zh-Hant	⿱⿱㽞一黽	⿱	⿱㽞一 + 黽	㽞 + 一 + 黽	mixed-level-extra-parts		
+hanzi-9f0d	鼍	zh-Hans	⿱⿱㽞一黾	⿱	⿱㽞一 + 黾	㽞 + 一 + 黾	mixed-level-extra-parts		
+hanzi-9f0e	鼎	zh-Hani	⿶⑧目	⿶	⑧ + 目	目	needs-component-row		⑧
+hanzi-9f11	鼑	zh-Hani	⿱⺊鼎	⿱	⺊ + 鼎	鼎	needs-component-row		⺊
+hanzi-9f20	鼠	zh-Hani	⿱臼⑦	⿱	臼 + ⑦	臼	needs-component-row		⑦
+hanzi-9f4a	齊	zh-Hant	⿱⿱亠⿲刀丫③⿲丿二丨	⿱	⿱亠⿲刀丫③ + ⿲丿二丨	亠 + 刀 + 丫 + 丿 + 二 + 丨	mixed-level-extra-parts		
+hanzi-9f50	齐	zh-Hans	⿱文⿰丿丨	⿱	文 + ⿰丿丨	文 + 丿 + 丨	mixed-level-extra-parts		
+hanzi-9f74	齴	zh-Hant	⿰齒彥	⿰	齒 + 彥	齒 + 彦	source-mismatch		
+hanzi-9f8d	龍	zh-Hant	⿰𦚏⑦	⿰	𦚏 + ⑦	𦚏	needs-component-row		𦚏 + ⑦
+hanzi-9f9f	龟	zh-Hans	⿱𠂊⿻日乚	⿱	𠂊 + ⿻日乚	𠂊 + 日 + 乚	mixed-level-extra-parts		
+hanzi-9fb8	龸	zh-Hani	⿱⺌冖	⿱	⺌ + 冖	冖	source-mismatch		
+hanzi-9fef	鿯	zh-Hani	⿱物⿱人米	⿱	物 + ⿱人米	物 + 人 + 米	mixed-level-extra-parts		

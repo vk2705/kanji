@@ -1,0 +1,81 @@
+component	codepoint	host_count	hosts	decision	note
+⺼	U+2EBC	38	hanzi-80a6:肦, hanzi-8105:脅, hanzi-8108:脈, hanzi-811b:脛, hanzi-8125:脥, hanzi-812b:脫, hanzi-8139:脹, hanzi-814e:腎, hanzi-8161:腡, hanzi-8166:腦, hanzi-816a:腪, hanzi-816b:腫, hanzi-8173:腳, hanzi-8178:腸, hanzi-8183:膃, hanzi-818b:膋, hanzi-8192:膒, hanzi-8195:膕, hanzi-819e:膞, hanzi-81a0:膠, hanzi-81a2:膢, hanzi-81a9:膩, hanzi-81ae:膮, hanzi-81b4:膴, hanzi-81b7:膷, hanzi-81b9:膹, hanzi-81bd:膽, hanzi-81be:膾, hanzi-81bf:膿, hanzi-81c7:臇, hanzi-81c9:臉, hanzi-81cd:臍, hanzi-81cf:臏, hanzi-81d7:臗, hanzi-81d8:臘, hanzi-81da:臚, hanzi-81df:臟, hanzi-81e2:臢	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+⺊	U+2E8A	16	hanzi-4e0a:上, hanzi-5353:卓, hanzi-5360:占, hanzi-5362:卢, hanzi-5363:卣, hanzi-5364:卤, hanzi-5365:卥, hanzi-5368:卨, hanzi-6534:攴, hanzi-684c:桌, hanzi-6b7a:歺, hanzi-80bb:肻, hanzi-8c9e:貞, hanzi-8d1e:贞, hanzi-9e75:鹵, hanzi-9f11:鼑	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+④	U+2463	15	hanzi-4e1a:业, hanzi-4e25:严, hanzi-4e99:亙, hanzi-4ea6:亦, hanzi-51eb:凫, hanzi-56ec:囬, hanzi-5c9b:岛, hanzi-67ad:枭, hanzi-8885:袅, hanzi-8d64:赤, hanzi-9577:長, hanzi-9578:镸, hanzi-96cb:雋, hanzi-9ad9:髙, hanzi-9e1f:鸟	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+⑤	U+2464	11	hanzi-5373:即, hanzi-537f:卿, hanzi-53da:叚, hanzi-5e36:帶, hanzi-65e2:既, hanzi-67be:枾, hanzi-6bb5:段, hanzi-751a:甚, hanzi-7714:眔, hanzi-90f7:郷, hanzi-9aa8:骨	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+⑦	U+2466	11	hanzi-5cf6:島, hanzi-5d0b:崋, hanzi-5de4:巤, hanzi-689f:梟, hanzi-83ef:華, hanzi-88ca:裊, hanzi-9b1b:鬛, hanzi-9ce5:鳥, hanzi-9cec:鳬, hanzi-9f20:鼠, hanzi-9f8d:龍	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+②	U+2461	10	hanzi-4e0e:与, hanzi-4e4b:之, hanzi-536c:卬, hanzi-5e30:帰, hanzi-5e7a:幺, hanzi-73ed:班, hanzi-7588:疈, hanzi-7676:癶, hanzi-8fa8:辨, hanzi-9a6c:马	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+③	U+2462	9	hanzi-4e0d:不, hanzi-4e4c:乌, hanzi-5317:北, hanzi-5370:印, hanzi-5728:在, hanzi-5b58:存, hanzi-7676:癶, hanzi-7cf9:糹, hanzi-8d71:赱	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+⑧	U+2467	8	hanzi-58f7:壷, hanzi-5900:夀, hanzi-5a41:婁, hanzi-5c08:專, hanzi-60e0:惠, hanzi-621e:戞, hanzi-9ed1:黑, hanzi-9f0e:鼎	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+⑥	U+2465	7	hanzi-4e9e:亞, hanzi-5178:典, hanzi-5782:垂, hanzi-70cf:烏, hanzi-81e6:臦, hanzi-865b:虛, hanzi-99ac:馬	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+⺀	U+2E80	7	hanzi-4ed2:仒, hanzi-51ac:冬, hanzi-51ad:冭, hanzi-5bd2:寒, hanzi-5c3d:尽, hanzi-67a3:枣, hanzi-6806:栆	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+⺄	U+2E84	4	hanzi-4e2e:丮, hanzi-5342:卂, hanzi-53be:厾, hanzi-8671:虱	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+𠂆	U+20086	3	hanzi-4e55:乕, hanzi-8cad:貭, hanzi-8d28:质	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+𤇾	U+241FE	3	hanzi-69ae:榮, hanzi-71df:營, hanzi-818b:膋	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+⿻二丨		2	hanzi-4e2e:丮, hanzi-8288:芈	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+㇀	U+31C0	2	hanzi-4e03:七, hanzi-5201:刁	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+㇇	U+31C7	2	hanzi-4eca:今, hanzi-6c34:水	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+䖵	U+45B5	2	hanzi-74e5:瓥, hanzi-8839:蠹	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+艹	U+FA5D	2	hanzi-7e6d:繭, hanzi-8288:芈	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+𢛳	U+226F3	2	hanzi-807c:聼, hanzi-807d:聽	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+𤴔	U+24D14	2	hanzi-758e:疎, hanzi-758f:疏	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+𥁕	U+25055	2	hanzi-8183:膃, hanzi-97de:韞	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+賁	U+2F9D5	2	hanzi-96ab:隫, hanzi-9c5d:鱝	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+⑨	U+2468	1	hanzi-7562:畢	entry-local-placeholder	Never create a canonical row: circled IDS numbers identify different shapes in different entries.
+⺆	U+2E86	1	hanzi-5468:周	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+⺸	U+2EB8	1	hanzi-54f6:哶	add-canonical-component-row	Encoded reusable component; add one source-attributed row and aliases, then reference it from every host.
+⿰亻丨		1	hanzi-8129:脩	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿰刃刃		1	hanzi-6b70:歰	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿰瓜豕		1	hanzi-74e5:瓥	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿰𠄌⿺乀丿		1	hanzi-9577:長	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱⿱𠂉丶𫩏		1	hanzi-4e34:临	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱コ又		1	hanzi-53da:叚	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱乛耳		1	hanzi-807c:聼	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱人氺		1	hanzi-9ece:黎	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱从龰		1	hanzi-8e28:踨	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱十貝		1	hanzi-8cad:貭	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱十贝		1	hanzi-8d28:质	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱爫冖		1	hanzi-611b:愛	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿱龴疋		1	hanzi-7591:疑	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿳⿻一中冖石		1	hanzi-8839:蠹	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿳丿罒丁		1	hanzi-5bd5:寕	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿴囗⿻⿱丿丿丶		1	hanzi-5365:卥	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿴囗𠂭		1	hanzi-9e75:鹵	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿶⿱𦥑冖同		1	hanzi-7228:爨	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿹耳壬		1	hanzi-807d:聽	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿺乀丿		1	hanzi-6c34:水	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿺乚⿰丶丶		1	hanzi-53af:厯	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿻⿱禾丂③		1	hanzi-7fb2:羲	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿻⿵冂丨𬗌		1	hanzi-7e6d:繭	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿻⿻二丨冂		1	hanzi-4e55:乕	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿻一中		1	hanzi-6a50:橐	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+⿻大口		1	hanzi-6806:栆	keep-flattened-unencoded-subtree	The direct child is an IDS expression without its own glyph; flattening is currently unavoidable.
+〢	U+3022	1	hanzi-4e34:临	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+㇉	U+31C9	1	hanzi-4e02:丂	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+㝉	U+3749	1	hanzi-5bd5:寕	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+㥑	U+3951	1	hanzi-6182:憂	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+䂞	U+409E	1	hanzi-6a50:橐	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+䖝	U+459D	1	hanzi-8671:虱	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+䙴	U+4674	1	hanzi-9077:遷	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+䜌	U+470C	1	hanzi-6b12:欒	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𠤕	U+20915	1	hanzi-7591:疑	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𠩵	U+20A75	1	hanzi-53af:厯	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𠫔	U+20AD4	1	hanzi-9578:镸	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𡈼	U+2123C	1	hanzi-8056:聖	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𡕙	U+21559	1	hanzi-8129:脩	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𡨄	U+21A04	1	hanzi-5bd2:寒	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𡩜	U+21A5C	1	hanzi-61b2:憲	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𡿺	U+21FFA	1	hanzi-8166:腦	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𢖻	U+225BB	1	hanzi-611b:愛	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𣏰	U+233F0	1	hanzi-68fb:棻	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𣥖	U+23956	1	hanzi-6b70:歰	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𤍾	U+2437E	1	hanzi-7228:爨	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𤰔	U+24C14	1	hanzi-5c02:専	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𥄳	U+25133	1	hanzi-9c25:鰥	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𥝢	U+25762	1	hanzi-9ece:黎	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𦍌	U+2634C	1	hanzi-7fb2:羲	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𦔻	U+2653B	1	hanzi-8056:聖	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𦚏	U+2668F	1	hanzi-9f8d:龍	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𦥯	U+2696F	1	hanzi-9ecc:黌	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𧾷	U+27FB7	1	hanzi-8e28:踨	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.
+𫩏	U+2BA4F	1	hanzi-514d:免	consider-single-use-component-row	Encoded direct child used once; a local row improves fidelity but has lower search reuse value.

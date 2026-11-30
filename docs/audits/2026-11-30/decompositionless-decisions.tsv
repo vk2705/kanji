@@ -1,0 +1,622 @@
+id	character	keyword	script	owner_id	family	chise_ids	decision	note
+hanzi-4eba	人	man	zh-Hani	1	hanzi	人	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-4ebb	亻	person	zh-Hani	1	hanzi	亻	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5142	兂	hairpin, clasp	zh-Hani	1	hanzi	兂	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5146	兆	omen	zh-Hani	1	hanzi	兆	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5165	入	enter, come in(to), join	zh-Hani	1	hanzi	入	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-516b	八	eight	zh-Hani	1	hanzi	八	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5182	冂	wide	zh-Hani	1	hanzi	冂	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5189	冉	tender	zh-Hani	1	hanzi	冉	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-518c	册	book, volume, register, list	zh-Hans	1	hanzi	册	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5196	冖	cover	zh-Hani	1	hanzi	冖	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-51ab	冫	ice	zh-Hani	1	hanzi	冫	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-51e0	几	small table	zh-Hans	1	hanzi	几	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-51f5	凵	receptacle	zh-Hani	1	hanzi	凵	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-51f8	凸	protrude, bulge out, convex	zh-Hani	1	hanzi	凸	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-51f9	凹	concave, hollow, depressed	zh-Hani	1	hanzi	凹	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5202	刂	knife	zh-Hani	1	hanzi	刂	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-52f9	勹	wrap	zh-Hani	1	hanzi	勹	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-531a	匚	box	zh-Hani	1	hanzi	匚	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5338	匸	box	zh-Hani	1	hanzi	匸	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5341	十	ten, tenth	zh-Hani	1	hanzi	十	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-534c	卌	forty, fortieth	zh-Hani	1	hanzi	卌	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-534d	卍	swastika, one of the auspicious signs recognized (e.g. in chinese tathagata buddhism) as being on the chest of buddha (and variously seen in statuary on the chest, soles of the feet, or palms of the hands)	zh-Hani	1	hanzi	卍	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5350	卐	swastika, one of the auspicious signs recognized (e.g. in chinese tathagata buddhism) as being on the chest of buddha (and variously seen in statuary on the chest, soles of the feet, or palms of the hands)	zh-Hani	1	hanzi	卐	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-535c	卜	fortune telling	zh-Hans	1	hanzi	卜	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-535d	卝	hair style	zh-Hani	1	hanzi	卝	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5369	卩	seal	zh-Hani	1	hanzi	卩	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5382	厂	factory, workshop	zh-Hans	1	hanzi	厂	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-53b6	厶	private, secret	zh-Hani	1	hanzi	厶	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-53c8	又	and, also, again, in addition	zh-Hani	1	hanzi	又	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-53d1	发	issue, dispatch, send out	zh-Hans	1	hanzi	⿸⿺&CDP-89F6;丶又	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-53e3	口	mouth	zh-Hani	1	hanzi	口	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-56d7	囗	erect, proud	zh-Hani	1	hanzi	囗	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5902	夂	go	zh-Hani	1	hanzi	夂	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-590a	夊	winter walk	zh-Hani	1	hanzi	夊	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5934	头	head	zh-Hans	1	hanzi	头	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5973	女	woman, girl	zh-Hani	1	hanzi	女	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5b50	子	offspring, child	zh-Hani	1	hanzi	子	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5b51	孑	remaining, left-over	zh-Hani	1	hanzi	孑	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5b52	孒	larvae of the mosquito	zh-Hani	1	hanzi	孒	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5b53	孓	beautiful	zh-Hani	1	hanzi	孓	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5b80	宀	roof	zh-Hani	1	hanzi	宀	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5c0f	小	small, tiny, insignificant	zh-Hani	1	hanzi	小	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5c22	尢	weak	zh-Hani	1	hanzi	尢	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5c38	尸	corpse	zh-Hans	1	hanzi	尸	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5c71	山	mountain, hill, peak	zh-Hani	1	hanzi	山	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5ddd	川	stream, river	zh-Hani	1	hanzi	川	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5de5	工	labor, work	zh-Hani	1	hanzi	工	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5de8	巨	large, great, enormous	zh-Hani	1	hanzi	巨	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5df1	己	self, oneself	zh-Hani	1	hanzi	己	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5df2	已	already	zh-Hani	1	hanzi	已	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5df3	巳	sixth earthly branch	zh-Hani	1	hanzi	巳	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5df4	巴	greatly desire, anxiously hope	zh-Hani	1	hanzi	巴	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5dfe	巾	kerchief	zh-Hani	1	hanzi	巾	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5e7f	广	wide, extensive, broad	zh-Hans	1	hanzi	广	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5ef4	廴	go	zh-Hani	1	hanzi	廴	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5f13	弓	bow	zh-Hani	1	hanzi	弓	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5f50	彐	snout	zh-Hani	1	hanzi	彐	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5f51	彑	snout	zh-Hani	1	hanzi	彑	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5f61	彡	hair	zh-Hani	1	hanzi	彡	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5f73	彳	step with left foot	zh-Hani	1	hanzi	彳	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5fc3	心	heart	zh-Hani	1	hanzi	心	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-5fc4	忄	heart	zh-Hani	1	hanzi	忄	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6209	戉	a battle-axe, a halberd	zh-Hani	1	hanzi	戉	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-620a	戊	5th heavenly stem	zh-Hani	1	hanzi	戊	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-623c	戼	fourth earthly branch	zh-Hani	1	hanzi	⿰&U-i002+200DB;戶	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-624b	手	hand	zh-Hani	1	hanzi	手	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-624c	扌	hand	zh-Hani	1	hanzi	扌	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-624d	才	talent, ability	zh-Hans	1	hanzi	才	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6535	攵	rap, tap	zh-Hani	1	hanzi	攵	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6597	斗	a dipper	zh-Hans	1	hanzi	斗	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-65e1	旡	choke on something eaten	zh-Hani	1	hanzi	旡	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-65e5	日	sun	zh-Hani	1	hanzi	日	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-66f0	曰	say	zh-Hani	1	hanzi	曰	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-66f1	曱	(cant.) cockroach	zh-Hani	1	hanzi	曱	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6708	月	moon	zh-Hani	1	hanzi	月	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6728	木	tree	zh-Hani	1	hanzi	木	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6729	朩	kwukyel: rank, grade	zh-Hani	1	hanzi	朩	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-67ec	柬	letter, invitation	zh-Hani	1	hanzi	柬	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6b20	欠	owe, lack, be deficient	zh-Hani	1	hanzi	欠	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6b62	止	stop, halt, desist	zh-Hani	1	hanzi	止	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6bcb	毋	do not	zh-Hani	1	hanzi	毋	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6bcc	毌	old form of 貫	zh-Hani	1	hanzi	毌	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6c0f	氏	clan, family	zh-Hani	1	hanzi	氏	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-6c35	氵	water	zh-Hani	1	hanzi	氵	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-706c	灬	fire	zh-Hani	1	hanzi	灬	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-718f	熏	smoke, fog, vapor	zh-Hani	1	hanzi	熏	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-722a	爪	claw, nail, talon	zh-Hani	1	hanzi	爪	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7232	爲	do, handle, govern, act	zh-Hant	1	hanzi	爲	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-723f	爿	half of tree trunk	zh-Hani	1	hanzi	爿	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7247	片	slice, splinter, strip	zh-Hani	1	hanzi	片	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7259	牙	tooth, molars, teeth	zh-Hani	1	hanzi	牙	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-725b	牛	cow, ox, bull	zh-Hani	1	hanzi	牛	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-725c	牜	ox	zh-Hani	1	hanzi	牜	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-72ad	犭	dog	zh-Hani	1	hanzi	犭	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7518	甘	sweetness	zh-Hani	1	hanzi	甘	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-751f	生	life, living, lifetime	zh-Hani	1	hanzi	生	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7530	田	field, arable land, cultivated	zh-Hani	1	hanzi	田	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-758b	疋	roll, bolt of cloth	zh-Hani	1	hanzi	疋	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-758c	疌	疌	zh-Hani	1	hanzi	疌	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7592	疒	sick	zh-Hani	1	hanzi	疒	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7676	癶	legs	zh-Hani	1	hanzi	癶	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-76bf	皿	shallow container	zh-Hani	1	hanzi	皿	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-76ee	目	eye	zh-Hani	1	hanzi	目	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-793b	礻	cult	zh-Hani	1	hanzi	礻	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-79b9	禹	legendary hsia dynasty founder	zh-Hani	1	hanzi	禹	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7c73	米	hulled or husked uncooked rice	zh-Hani	1	hanzi	米	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7e9f	纟	silk	zh-Hans	1	hanzi	纟	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-7f52	罒	net	zh-Hani	1	hanzi	罒	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8033	耳	ear	zh-Hani	1	hanzi	耳	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8083	肃	pay respects	zh-Hans	1	hanzi	&U-i001+2FF1;聿⿴&CDP-8BF5;八	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-8085	肅	pay respects	zh-Hant	1	hanzi	&U-i001+2FF1;聿𣶒	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-81e3	臣	minister, statesman, official	zh-Hani	1	hanzi	臣	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-81fc	臼	mortar	zh-Hani	1	hanzi	臼	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-821f	舟	boat, ship	zh-Hani	1	hanzi	舟	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-826e	艮	stopping	zh-Hani	1	hanzi	艮	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-866b	虫	insects, worms	zh-Hans	1	hanzi	虫	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8864	衤	clothes	zh-Hani	1	hanzi	衤	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-897e	襾	cover	zh-Hani	1	hanzi	襾	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-89c1	见	see, observe, behold	zh-Hans	1	hanzi	见	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8a00	言	words, speech	zh-Hani	1	hanzi	言	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8a01	訁	words	zh-Hant	1	hanzi	訁	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8ba0	讠	words	zh-Hans	1	hanzi	讠	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8c78	豸	legless insect-like animal, worm	zh-Hani	1	hanzi	豸	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8d1d	贝	sea shell	zh-Hans	1	hanzi	贝	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8eab	身	body	zh-Hani	1	hanzi	身	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8eca	車	cart, vehicle	zh-Hant	1	hanzi	車	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-8f66	车	cart, vehicle	zh-Hans	1	hanzi	车	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9149	酉	a wine vessel	zh-Hani	1	hanzi	酉	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-91d2	釒	gold	zh-Hant	1	hanzi	釒	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9485	钅	gold	zh-Hans	1	hanzi	钅	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-957f	长	long	zh-Hans	1	hanzi	长	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-95e8	门	gate, door, entrance, opening	zh-Hans	1	hanzi	门	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-961d	阝	place	zh-Hani	1	hanzi	阝	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-96b9	隹	short-tailed bird	zh-Hani	1	hanzi	隹	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-975e	非	not, negative, non-	zh-Hani	1	hanzi	非	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-97e6	韦	tanned leather	zh-Hans	1	hanzi	韦	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9875	页	page, sheet, leaf	zh-Hans	1	hanzi	页	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-98db	飛	fly	zh-Hant	1	hanzi	飛	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-98de	飞	fly	zh-Hans	1	hanzi	飞	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9963	饣	eat, food	zh-Hans	1	hanzi	饣	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9efd	黽	to strive	zh-Hant	1	hanzi	黽	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9f7f	齿	teeth	zh-Hans	1	hanzi	⿱止⿶凵人	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9f9c	龜	turtle or tortoise	zh-Hant	1	hanzi	龜	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9fb0	龰	龰	zh-Hani	1	hanzi	龰	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9fb5	龵	龵	zh-Hani	1	hanzi	龵	keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+hanzi-9ff0	鿰	鿰	zh-Hans	1	hanzi	⿰氵韩	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff1	鿱	鿱	zh-Hani	1	hanzi	⿰𤣩巴	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff2	鿲	鿲	zh-Hans	1	hanzi	⿰豆劳	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff3	鿳	鿳	zh-Hant	1	hanzi	⿰魚舵	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff4	鿴	鿴	zh-Hans	1	hanzi	⿰鱼冬	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff5	鿵	鿵	zh-Hans	1	hanzi	⿰鱼志	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff6	鿶	鿶	zh-Hans	1	hanzi	⿰鱼良	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff7	鿷	鿷	zh-Hans	1	hanzi	⿰鱼音	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff8	鿸	鿸	zh-Hans	1	hanzi	⿰鱼舵	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ff9	鿹	鿹	zh-Hans	1	hanzi	⿰鱼密	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ffa	鿺	鿺	zh-Hans	1	hanzi	⿰麦鸟	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ffb	鿻	鿻	zh-Hani	1	hanzi	⿰鼠布	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ffc	鿼	鿼	zh-Hani	1	hanzi	⿰鼠加	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9ffe	鿾	鿾	zh-Hani	1	hanzi	⿰土郎	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+hanzi-9fff	鿿	鿿	zh-Hani	1	hanzi	⿰甫𱥯	add-chise-expanded-alternative	cjkvi treats the glyph as atomic, but independent CHISE supplies a structural expansion.
+kangxi10	儿	human legs	ja-kanji	1	kangxi	儿	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi104	疒	sickness radical	ja-kanji	1	kangxi	疒	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi105	癶	footsteps	ja-kanji	1	kangxi	癶	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi113	礻	leftside altar	ja-kanji	1	kangxi	礻	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi12	丷	horns	ja-kanji	1	kangxi	⿰丶丿	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi122	罒	net	ja-kanji	1	kangxi	罒	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi127	耒	plow	ja-kanji	1	kangxi	耒	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi129	聿	brush	ja-kanji	1	kangxi	聿	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi13	冂	border	ja-kanji	1	kangxi	冂	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi138	艮	stopping	ja-kanji	1	kangxi	艮	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi14	冖	cover	ja-kanji	1	kangxi	冖	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi141	虍	tiger	ja-kanji	1	kangxi	虍	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi145	衤	cloak	ja-kanji	1	kangxi	衤	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi15	冫	ice	ja-kanji	1	kangxi	冫	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi152	豕	pig	ja-kanji	1	kangxi	豕	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi153	豸	badger	ja-kanji	1	kangxi	豸	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi16	几	table	ja-kanji	1	kangxi	几	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi163	⻏	walls	ja-kanji	1	kangxi		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi17	凵	container	ja-kanji	1	kangxi	凵	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi170	阝	pinnacle	ja-kanji	1	kangxi	阝	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi172	隹	short-tailed bird	ja-kanji	1	kangxi	隹	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi179	韭	leek	ja-kanji	1	kangxi	韭	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi192	鬯	sacrificial wine	ja-kanji	1	kangxi	⿱𠚍匕	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi20	勹	bound up	ja-kanji	1	kangxi	勹	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi205	黽	frog	ja-kanji	1	kangxi	黽	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi22	匚	box	ja-kanji	1	kangxi	匚	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi25	卜	divining rod	ja-kanji	1	kangxi	卜	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi26	卩	stamp	ja-kanji	1	kangxi	卩	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi27	厂	cliff	ja-kanji	1	kangxi	厂	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi28	厶	elbow	ja-kanji	1	kangxi	厶	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi3	丶	dot	ja-kanji	1	kangxi	丶	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi31	囗	enclosure	ja-kanji	1	kangxi	囗	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi34	夂	walking legs	ja-kanji	1	kangxi	夂	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi4	丿	slash	ja-kanji	1	kangxi	丿	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi40	宀	roof	ja-kanji	1	kangxi	宀	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi43	尢	chihuahua with one human leg	ja-kanji	1	kangxi	尢	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi44	尸	corpse	ja-kanji	1	kangxi	尸	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi45	屮	mountain goat with horns missing	ja-kanji	1	kangxi	屮	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi47	巛	curving river	ja-kanji	1	kangxi	⿲𡿨𡿨𡿨	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi52	幺	cocoon	ja-kanji	1	kangxi	幺	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi53	广	cave	ja-kanji	1	kangxi	广	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi54	廴	long stride	ja-kanji	1	kangxi	廴	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi55	廾	two hands	ja-kanji	1	kangxi	廾	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi56	弋	stake	ja-kanji	1	kangxi	弋	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi58	彐	broom	ja-kanji	1	kangxi	彐	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi59	彡	bristle	ja-kanji	1	kangxi	彡	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi6	亅	hook	ja-kanji	1	kangxi	亅	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi60	彳	step	ja-kanji	1	kangxi	彳	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi61	忄	heart	ja-kanji	1	kangxi	忄	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi62	戈	spear	ja-kanji	1	kangxi	戈	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi64	扌	finger	ja-kanji	1	kangxi	扌	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi66	攵	rap	ja-kanji	1	kangxi	攵	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi8	亠	lid	ja-kanji	1	kangxi	亠	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi80	毋	mother	ja-kanji	1	kangxi	毋	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi89	爻	trigrams	ja-kanji	1	kangxi	爻	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi9	亻	person	ja-kanji	1	kangxi	亻	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi90	爿	turtle	ja-kanji	1	kangxi	爿	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+kangxi94	犭	pack of wild dogs	ja-kanji	1	kangxi	犭	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-antlers	?	antlers	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-apple	亦	apple	ja-kanji	1	prim	&U-i001+2FF1;亣八	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-broom	彐	broom	ja-kanji	1	prim	彐	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-bushes	丰	bushes	ja-kanji	1	prim	丰	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-canopy	仒	canopy	ja-kanji	1	prim	⿱𠆢冫	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-chair	𠃑	chair	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-chop-seal	龴	chop-seal	ja-kanji	1	prim	龴	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-clothes-hanger	𠃌	clothes hanger	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-consolidate	巩	consolidate	ja-kanji	1	prim	⿰工凡	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-cornstalk	?	cornstalk	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-cornucopia	丩	cornucopia	ja-kanji	1	prim	丩	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-crossed-claw	㕚	crossed claw	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-crowd	乑	crowd	ja-kanji	1	prim	乑	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-double-ten	卄	double ten	ja-kanji	1	prim	卄	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-fingerprint	㔾	fingerprint	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-fire-radical	灬	fire radical	ja-kanji	1	prim	灬	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-fishhook	𠃊	fishhook	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-framed-ladder	亚	framed ladder	ja-kanji	1	prim	亚	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-gathering	會	gathering	ja-kanji	1	prim	⿱亼&CDP-8B63;	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-grains-of-rice	氺	grains of rice	ja-kanji	1	prim	氺	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-grand	丕	grand	ja-kanji	1	prim	⿱不一	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-grow-up	龶	grow up	ja-kanji	1	prim	龶	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-half-turtle	丬	turtle	ja-kanji	1	prim	丬	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-hand-radical	扎	hand radical	ja-kanji	1	prim	⿰扌乚	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-hasty	匆	hasty	ja-kanji	1	prim	⿹勹&CDP-89D5;	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-hooked-hand	𠂊	bound up	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-hooked-horizontal	乛	hooked horizontal	ja-kanji	1	prim	乛	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-hooked-stick	𫝀	stick	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-joint	冎	joint	ja-kanji	1	prim	冎	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-katakana-ha	ハ	katakana ha	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-katakana-ma	マ	katakana ma	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-katakana-no	ノ	katakana no	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-katakana-yo	ヨ	katakana yo	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-katakana-yu	ユ	katakana yu	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-legless-bird	?	legless bird	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-maestro	𠂤	maestro	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-march-tick	戍	march	ja-kanji	1	prim	⿵戊丶	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-mending	龰	mending	ja-kanji	1	prim	龰	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-mirrored-spoon	?	mirrored spoon	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-mop	尹	mop	ja-kanji	1	prim	尹	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-mound-radical	阡	mound radical	ja-kanji	1	prim	⿰⻖千	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-owl	𭕄	owl crown	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-parade	戊	parade	ja-kanji	1	prim	戊	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-parade-hooked	戉	parade	ja-kanji	1	prim	戉	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-pigs-head	彑	pig's head	ja-kanji	1	prim	彑	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-pipe	｜	pipe	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-potato-stalk	于	potato	ja-kanji	1	prim	于	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-pull-out	犮	pull out	ja-kanji	1	prim	犮	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-rake	⺕	rake	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-receipt	𠂎	receipt	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-right-falling-stroke	乀	right-falling stroke	ja-kanji	1	prim	乀	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-saw	乍	saw	ja-kanji	1	prim	乍	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-scarf	𧘇	scarf	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-screwdriver	?	screwdriver	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-sheaf	㐅	sheaf	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-sitting-on-the-ground	?	sitting on the ground	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-skewer	毌	skewer	ja-kanji	1	prim	毌	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-slender	韱	slender	ja-kanji	1	prim	⿹㦰韭	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-small-radical	⺌	small radical	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-stacked-boxes	㠯	stacked boxes	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-stamp-album	卬	stamp album	ja-kanji	1	prim	⿰&CDP-8CBD;卩	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-staple-gun	㐆	staple gun	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-staples	𦥑	staples	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-stitches	叕	stitches	ja-kanji	1	prim	⿱双双	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-stool	兀	stool	ja-kanji	1	prim	兀	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-surely-not	豈	surely not	ja-kanji	1	prim	⿱山豆	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-thirty	丗	thirty	ja-kanji	1	prim	丗	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-track-radical	禹	track radical	ja-kanji	1	prim	禹	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-tributary	𠂢	drag	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-tub	卌	tub	ja-kanji	1	prim	卌	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-tucked-under-the-arm	乂	tucked under the arm	ja-kanji	1	prim	乂	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-turned-back-person	旡	turned back person	ja-kanji	1	prim	旡	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-twigs	丵	twigs	ja-kanji	1	prim	⿱业𢆉	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-twin-tufts	丱	twin tufts	ja-kanji	1	prim	丱	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-umbrella	𠆢	umbrella	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-uphold	氶	uphold	ja-kanji	1	prim	氶	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-upside-down-row	业	upside down in a row	ja-kanji	1	prim	业	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-winter-cow	㐄	winter cow	ja-kanji	1	prim		keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim-wooden-pole	朩	wooden pole	ja-kanji	1	prim	朩	keep-canonical-atomic	Canonical search/teaching primitive; an empty decomposition is intentional.
+prim28.2	'	a drop of	ja-kanji	1	other		keep-source-atomic	Both cjkvi and CHISE treat the glyph as atomic or provide no usable expansion.
+rad1.2	｜	pipe	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1.3	丶	dot	ja-kanji	1	rad	丶	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1.4	?	drop2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1.6	?	feathered stick	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.1	?	rad10.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.10	?	rad10.10	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.2	?	rad10.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.3	?	rad10.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.4	?	rad10.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.5	?	rad10.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.6	?	rad10.6	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.7	?	rad10.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.8	?	rad10.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad10.9	?	rad10.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1001	亠	lid	ja-kanji	1	rad	亠	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1002	冂	border	ja-kanji	1	rad	冂	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1003	冖	cover	ja-kanji	1	rad	冖	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1004	亅	hook	ja-kanji	1	rad	亅	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1005	尸	corpse	ja-kanji	1	rad	尸	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1006	戈	spear	ja-kanji	1	rad	戈	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1007	禾	grain	ja-kanji	1	rad	禾	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1008	隹	short-tailed bird	ja-kanji	1	rad	隹	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1009	攵	rap	ja-kanji	1	rad	攵	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1010	广	cave	ja-kanji	1	rad	广	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1011	几	table	ja-kanji	1	rad	几	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1012	凵	container	ja-kanji	1	rad	凵	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1013	彳	step	ja-kanji	1	rad	彳	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1014	囗	enclosure	ja-kanji	1	rad	囗	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1015	艮	stopping	ja-kanji	1	rad	艮	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1016	彡	bristle	ja-kanji	1	rad	彡	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1017	殳	weapon	ja-kanji	1	rad	⿱几又	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1018	匚	box	ja-kanji	1	rad	匚	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1019	豕	pig	ja-kanji	1	rad	豕	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1020	歹	death	ja-kanji	1	rad	歹	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1021	弋	stake	ja-kanji	1	rad	弋	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1022	廴	long stride	ja-kanji	1	rad	廴	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1023	虍	tiger	ja-kanji	1	rad	虍	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1024	癶	footsteps	ja-kanji	1	rad	癶	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1025	釆	distinguish	ja-kanji	1	rad	釆	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1026	隶	reach	ja-kanji	1	rad	隶	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1027	聿	brush	ja-kanji	1	rad	聿	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1028	舛	oppose	ja-kanji	1	rad	⿰夕㐄	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1029	韋	tanned leather	ja-kanji	1	rad	⿴⿱𫝀㐄口	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1030	耒	plow	ja-kanji	1	rad	耒	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1031	豸	badger	ja-kanji	1	rad	豸	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1032	爻	trigrams	ja-kanji	1	rad	爻	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1033	韭	leek	ja-kanji	1	rad	韭	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1034	鬲	cauldron	ja-kanji	1	rad	鬲	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1035	气	steam	ja-kanji	1	rad	⿳𠂉一⺄	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1036	髟	long hair	ja-kanji	1	rad	⿰镸彡	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1037	鬯	sacrificial wine	ja-kanji	1	rad	⿱𠚍匕	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1038	黽	frog	ja-kanji	1	rad	黽	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1039	艾	mugwort	ja-kanji	1	rad	⿱艹乂	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1040	幺	tiny	ja-kanji	1	rad	幺	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1041	宀	roof	ja-kanji	1	rad	宀	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1042	厶	cocoon	ja-kanji	1	rad	厶	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1043	个	person radical	ja-kanji	1	rad	⿱𠆢丨	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1044	并	eight radical	ja-kanji	1	rad	⿱丷开	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1045	扎	hand radical	ja-kanji	1	rad	⿰扌乚	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1046	阡	mound radical	ja-kanji	1	rad	⿰⻖千	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1047	杰	fire radical	ja-kanji	1	rad	⿱木灬	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1048	疔	sickness radical	ja-kanji	1	rad	⿸疒丁	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1049	禹	track radical	ja-kanji	1	rad	禹	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1050	ノ	katakana no	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1051	ハ	katakana ha	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1052	マ	katakana ma	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1053	ユ	katakana yu	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1054	辟	heki	ja-kanji	1	rad	⿰𡰪辛	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad1055	啇	teki	ja-kanji	1	rad	⿱&CDP-8BAE;𪞎	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.1	?	rad11.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.2	?	rad11.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.3	?	rad11.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.4	?	rad11.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.5	?	rad11.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.6	?	rad11.6	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.7	?	rad11.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.8	?	rad11.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad11.9	?	rad11.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad12.1	?	rad12.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad12.2	?	rad12.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad12.3	?	rad12.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad12.4	?	rad12.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad13.1	?	rad13.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad13.2	?	rad13.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad13.3	?	rad13.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad13.4	?	rad13.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad14.1	?	rad14.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad14.2	?	rad14.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad17	?	rad17	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.10	?	hood	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.11	?	reclining	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.12	冫	ice	ja-kanji	1	rad	冫	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.13	?	wind	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.14	?	shovel	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.15	?	sword	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.16	?	vertical sabre	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.17	?	power	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.18	勹	bound up	ja-kanji	1	rad	勹	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.19	?	spoon	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.2	?	top tah	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.20	?	box	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.22	卜	divining rod	ja-kanji	1	rad	卜	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.23	卩	stamp	ja-kanji	1	rad	卩	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.24	厂	cliff	ja-kanji	1	rad	厂	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.25	ヨ	elbow	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.26	?	again	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.27	?	stamp2?	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.29	?	yu	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.3	亻	person	ja-kanji	1	rad	亻	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.31	𠂊	bound up	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.4	?	obama	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.5	?	pagoda-roof--vk	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.6	儿	human legs	ja-kanji	1	rad	儿	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.7	?	enter	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad2.9	?	horns	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.1	辶	road	ja-kanji	1	rad	辶	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.10	?	child	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.11	?	house	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.12	?	measurement	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.13	?	little	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.14	?	?????????????????????????????	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.15	尢	chihuahua with one human leg	ja-kanji	1	rad	尢	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.16	?	flag	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.17	屮	mountain goat with horns missing	ja-kanji	1	rad	屮	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.18	?	mountain	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.19	?	stream	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.20	巛	curving river	ja-kanji	1	rad	⿲𡿨𡿨𡿨	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.21	?	craft	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.22	?	towel	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.23	?	dry	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.24	?	rad3.24	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.25	?	cave	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.26	?	stretch	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.27	廾	two hands	ja-kanji	1	rad	廾	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.28	?	arrow	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.29	?	bow	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.3	?	pent in	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.30	?	broom	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.31	彑	pig's head	ja-kanji	1	rad	彑	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.32	?	shape	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.33	?	column	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.34	扌	finger	ja-kanji	1	rad	扌	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.36	?	drops of water	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.37	?	wild dogs	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.38	?	flower-radical	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.4	?	soil	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.41	㐄	winter cow	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.5	?	gentleman	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.6	夂	walking legs	ja-kanji	1	rad	夂	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad3.9	?	woman	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.1	?	old man primitive	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.10	?	axe	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.11	?	direction	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.12	?	radical 71	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.14	?	sayeth	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.16	?	tree	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.18	?	stop	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.19	?	bones	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.2	?	heart	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.20	?	missile	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.21	?	compare	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.22	?	fur	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.24	?	spirit	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.25	?	water	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.27	?	fire	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.28	?	fire2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.29	?	claw	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.3	?	fiesta	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.30	?	father	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.31	?	two sheaves	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.32	爿	radical 90	ja-kanji	1	rad	爿	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.33	?	one-sided	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.34	?	tusk	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.35	?	dog	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.36	?	leftside altar	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.4	?	door	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.43	?	ton	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.44	?	huge comma design	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.45	毋	mother	ja-kanji	1	rad	毋	consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.5	?	hand	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.6	?	branch	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.7	?	taskmaster	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.8	?	sentence	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad4.9	?	big dipper	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.1	?	rad5.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.10	?	rad5.10	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.11	?	rad5.11	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.12	?	rad5.12	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.14	?	rad5.14	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.15	?	rad5.15	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.16	?	rad5.16	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.17	?	rad5.17	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.18	?	rad5.18	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.19	?	rad5.19	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.2	?	rad5.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.20	?	rad5.20	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.21	?	rad5.21	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.22	?	rad5.22	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.23	?	rad5.23	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.24	?	rad5.24	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.25	?	rad5.25	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.26	?	rad5.26	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.27	?	eyeball	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.28	?	rad5.28	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.3	?	rad5.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.4	?	rad5.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.5	?	rad5.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.7	?	rad5.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.8	?	rad5.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad5.9	?	rad5.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.1	?	rad6.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.10	?	rad6.10	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.11	?	rad6.11	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.12	?	rad6.12	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.13	?	rad6.13	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.14	?	rad6.14	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.15	?	rad6.15	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.16	?	rad6.16	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.17	?	rad6.17	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.18	?	rad6.18	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.19	?	rad6.19	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.2	?	rad6.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.20	?	rad6.20	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.21	?	rad6.21	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.22	?	rad6.22	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.23	?	rad6.23	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.24	?	rad6.24	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.25	?	rad6.25	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.3	?	rad6.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.4	?	rad6.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.5	?	rad6.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.6	?	rad6.6	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.7	?	rad6.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.8	?	rad6.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad6.9	?	rad6.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.1	?	rad7.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.10	?	rad7.10	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.11	?	rad7.11	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.12	?	rad7.12	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.13	?	rad7.13	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.14	?	rad7.14	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.15	?	rad7.15	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.16	?	rad7.16	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.17	?	rad7.17	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.18	?	rad7.18	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.19	?	rad7.19	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.2	?	rad7.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.20	?	rad7.20	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.21	?	rad7.21	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.3	?	rad7.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.4	?	rad7.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.5	?	rad7.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.6	?	rad7.6	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.7	?	rad7.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.8	?	rad7.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad7.9	?	rad7.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.1	?	rad8.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.10	?	rad8.10	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.11	?	rad8.11	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.12	?	rad8.12	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.2	?	rad8.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.3	?	rad8.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.4	?	rad8.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.5	?	rad8.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.6	?	rad8.6	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.7	?	rad8.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.8	?	rad8.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad8.9	?	rad8.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.1	?	rad9.1	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.10	?	rad9.10	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.11	?	rad9.11	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.2	?	rad9.2	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.3	?	rad9.3	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.4	?	rad9.4	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.5	?	rad9.5	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.6	?	rad9.6	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.7	?	rad9.7	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.8	?	rad9.8	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rad9.9	?	rad9.9	ja-kanji	1	rad		consolidate-legacy-duplicate	Legacy radical row; migrate references to the canonical kangxi/prim row and retain an ID redirect.
+rtk1	一	one	ja-kanji	1	rtk	一	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk101	了	complete	ja-kanji	1	rtk	了	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk102	女	woman	ja-kanji	1	rtk	女	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1023	人	person	ja-kanji	1	rtk	人	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk11	口	mouth	ja-kanji	1	rtk	口	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1299	之	of	ja-kanji	1	rtk	之	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1317	弓	bow	ja-kanji	1	rtk	弓	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk137	水	water	ja-kanji	1	rtk	水	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk15	目	eye	ja-kanji	1	rtk	目	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1555	皿	dish	ja-kanji	1	rtk	皿	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1743	門	gates	ja-kanji	1	rtk	門	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1924	並	row	ja-kanji	1	rtk	⿱䒑业	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk1946	井	well	ja-kanji	1	rtk	井	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2012	舟	boat	ja-kanji	1	rtk	舟	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2053	牙	tusk	ja-kanji	1	rtk	牙	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2200	巳	sign of the snake	ja-kanji	1	rtk	巳	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2236	也	est	ja-kanji	1	rtk	也	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2237	巴	comma-design	ja-kanji	1	rtk	巴	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2238	疋	critters	ja-kanji	1	rtk	疋	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2243	而	and then	ja-kanji	1	rtk	而	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk250	兆	portent	ja-kanji	1	rtk	兆	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk260	牛	cow	ja-kanji	1	rtk	牛	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk2944	已	stop short	ja-kanji	1	rtk	已	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk33	凹	concave	ja-kanji	1	rtk	凹	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk34	凸	convex	ja-kanji	1	rtk	凸	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk432	巾	towel	ja-kanji	1	rtk	巾	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk5	五	five	ja-kanji	1	rtk	五	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk505	欠	lack	ja-kanji	1	rtk	欠	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk564	己	self	ja-kanji	1	rtk	己	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk615	羽	feathers	ja-kanji	1	rtk	羽	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk687	手	hand	ja-kanji	1	rtk	手	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk7	七	seven	ja-kanji	1	rtk	七	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk736	才	genius	ja-kanji	1	rtk	才	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk741	乃	from	ja-kanji	1	rtk	乃	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk8	八	eight	ja-kanji	1	rtk	八	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk830	山	mountain	ja-kanji	1	rtk	山	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk842	入	enter	ja-kanji	1	rtk	入	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk881	耳	ear	ja-kanji	1	rtk	耳	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk911	臣	retainer	ja-kanji	1	rtk	臣	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk920	巨	gigantic	ja-kanji	1	rtk	巨	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk938	行	going	ja-kanji	1	rtk	⿰彳亍	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk987	米	rice	ja-kanji	1	rtk	米	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+rtk99	子	child	ja-kanji	1	rtk	子	keep-teaching-atomic	Japanese teaching atom; no independently supported structural replacement was found.
+usr3	丗	thirty	ja-kanji	8	usr	丗	user-entry-incomplete	User-owned entry has no decomposition; this is content completeness, not system-source corruption.

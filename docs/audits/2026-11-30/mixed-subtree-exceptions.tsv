@@ -1,0 +1,7 @@
+id	character	current_subtree	matching_row	recommendation	decision	evidence
+hanzi-5313	匓	⿰⑤殳	段	keep current flattening	reject-placeholder-match	⑤ is entry-local; rendered 匓 does not contain the complete rendered 段 glyph.
+hanzi-5ec4	廄	⿰⑤殳	段	keep current flattening	reject-placeholder-match	⑤ is entry-local; rendered 廄 does not contain the complete rendered 段 glyph.
+hanzi-55c7	嗇	⿻土从	坐	坐 + 回	use-grouped-primary	CHISE/cjkvi expression exactly matches 坐 and the grouped shape is visible above 回.
+hanzi-7adc	竜	⿻日乚	电	立 + 电	use-grouped-primary	The lower rendered shape is exactly 电; the grouping preserves the host's top/bottom structure.
+hanzi-96fb	電	⿻日乚	电	雨 + 电	add-grouped-alternative	The rendered lower shape matches 电, but using a Simplified encoded child as a Traditional primary should remain an explicit policy choice.
+hanzi-9f9f	龟	⿻日乚	电	𠂊 + 电	use-grouped-primary	The lower rendered shape is exactly 电 and the host is Simplified Chinese.
