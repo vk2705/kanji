@@ -4307,7 +4307,10 @@ def check_hanzi_decompositions(conn) -> list[str]:
         terms = [r[0] for r in conn.execute(
             "SELECT p.part_term FROM parts p JOIN decompositions d ON d.id = p.decomposition_id "
             "WHERE d.kanji_id = ? AND d.owner_id = 1 AND d.label = 'ids' ORDER BY p.position", (kid,))]
-        actual = [t for t in terms if len(t) == 1 and ord(t) > 0x2000]
+        # A glyph with no English gloss has itself as keyword, so its glyph term is
+        # followed by an identical "name" term (蒍, 雈): count it once.
+        actual = [t for i, t in enumerate(terms)
+                  if len(t) == 1 and ord(t) > 0x2000 and not (i and terms[i - 1] == t)]
         if sorted(actual) != sorted(glyphs):
             failures.append(f"{kid} ({ch}): expected parts {glyphs}, got {actual}")
     return failures
