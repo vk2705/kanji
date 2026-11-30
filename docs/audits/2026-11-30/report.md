@@ -19,19 +19,21 @@ sessions; the bundle was trimmed and corrected accordingly.
   (CLAUDE.md). The proposals replace it with cjkvi groupings through characters RTK
   never teaches (厓 勻 宁 咸 袁 哥), which Heisig's components column contradicts
   (歌 is "can; can; yawn"), and which `audit_grouping.py` filters out on purpose.
-- **卿:** "remove 皀" is incomplete; the render shows a real middle shape (the same
-  as 郷's), which needs the right component, not deletion.
-- **`question mark`:** inferable. Heisig's CSV gives 呼 as "mouth; even;
-  water-lily; question mark"; the real bug is that the row reads 口 + 平 while the
-  glyph is 口 + 乎.
+- **卿:** keep it. Its middle renders identical to the left of 即 and the middle of
+  郷, which this project writes as 皀 throughout (cjkvi has the same placeholder `⑤`
+  in all three). "Remove 皀" would have left the middle unaccounted for.
+- **`question mark`:** inferable. It is Heisig's primitive 乎; his components for
+  呼 read "mouth; even; water-lily; lily pad; question mark", the middle names being
+  the 平 inside 乎. Fixed: 呼 = 口 + 乎, new row `prim-question-mark` (乎 = 平).
 - **Google identity race:** overstated as High. Both concurrent first logins
   derive the same username and `users.username` is UNIQUE, so the loser gets an
   error rather than a second account. Fixed anyway (unique index, race handled).
 - **CHISE** (proposed for 20 expanded alternatives) is not in `docs/DATA_SOURCES.md`
   and must be added there before any of its data is used.
-- **Still valid on prod:** 亀's hanzi row (false 日), 艘 (false 日), 上 / 光 / 廣
-  and the Traditional-host-with-Simplified-child family, and the code findings,
-  most of which are now fixed.
+- **Still valid on prod, and fixed 2026-11-30:** 亀's hanzi row (false 日), 艘
+  (日 → 臼 + ｜), 呼, 上 / 光 / 廣 and the rest of the 64 hanzi rows in
+  `deep-audit-recommendations.tsv`'s `fix-hanzi-primary` set plus 戠, and most of
+  the code findings.
 
 Trimmed from the original commit as low-value or reproducible: the four
 `individual-review-*.tsv` dumps (24,381 automated classifications of the dev DB),

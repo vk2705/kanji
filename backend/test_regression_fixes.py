@@ -71,6 +71,10 @@ import database  # noqa: E402
 #   abbreviated shape, not the 卩 that 印 plainly draws, so 卩 was the lookalike.
 #   夜 lost 夕 for 丶. cjkvi (⿱亠⿰亻⿴夂丶) and the CSV ("walking legs; drop") agree.
 EXPECTED_DECOMPOSITIONS = {
+    # 2026-11-30, from the 2026-11-30 audit (docs/audits/2026-11-30/report.md):
+    # Heisig's "question mark" 乎, the right side of 呼 (pinned below with 平).
+    "prim-question-mark": {"character": "乎", "keyword": "question mark",
+                           "expected_part_ids": {"rtk1596"}},
     # 2026-09-05: five wrong-left-component bugs surfaced by the LLM re-read of
     # the full results.jsonl Google cross-check, each then confirmed against
     # cjkvi-ids + a rendered-glyph comparison before fixing.
@@ -542,8 +546,10 @@ EXPECTED_DECOMPOSITIONS = {
     # re-flattened 平 into 干+并 (plus other stray fragments) instead.
     # 平's own "干,并" -> "干,?" question (what "并" really is at the top
     # of 平 itself) is left open, same bucket as vase/quarter.
+    # 2026-11-30 (audit 2026-11-30): the right side is 乎 (Heisig's "question
+    # mark", now prim-question-mark), itself built on 平 -- not a bare 平.
     "rtk1597": {"character": "呼", "keyword": "call",
-                "expected_part_ids": {"rtk11", "rtk1596"}},
+                "expected_part_ids": {"rtk11", "prim-question-mark"}},
     "rtk1598": {"character": "坪", "keyword": "two-mat area",
                 "expected_part_ids": {"rtk161", "rtk1596"}},
     "rtk1599": {"character": "評", "keyword": "evaluate",
@@ -4050,8 +4056,10 @@ EXPECTED_DECOMPOSITIONS = {
     # and rtk1818 痩 (both already use 又 for the same 叟-shape region),
     # the lower-right stroke is a plain hook matching 又, not 支's extra
     # crossbar.
+    # 2026-11-30 (audit 2026-11-30): the top of that 叟 is 臼 split by a
+    # vertical (cjkvi ⿻臼丨), not 日; unlike 捜/痩, 艘 keeps the traditional form.
     "rtk2858": {"character": "艘", "keyword": "counter for small boats",
-               "expected_part_ids": {"rtk12", "rtk2012", "rtk752"}},
+               "expected_part_ids": {"rtk1531", "prim-pipe", "rtk2012", "rtk752"}},
     "rtk2176": {"character": "醜", "keyword": "ugly",
                "expected_part_ids": {"rtk1534", "rtk2175"}},
     "rtk2177": {"character": "魂", "keyword": "soul",  # was flattening a redundant 二 instead of referencing 云
@@ -4186,6 +4194,80 @@ EXPECTED_ATOMIC = {
 }
 
 
+# 2026-11-30, from the 2026-11-30 audit: system hanzi decompositions fixed by
+# set_hanzi_parts.py. Most are zh-Hant rows that import_hanzi.py built from
+# cjkvi's first ([G], Mainland) IDS instead of the [T] one -- 納 from 内 rather
+# than 內, 廣 from 黄 rather than 黃; the rest (光 尚 当 肖 龸 上 鵖) had dropped a
+# visible component, 亀 had a false 日 and 戠 is grouped as 音 + 戈. Checked against
+# cjkvi's region tags and rendered in the Taiwan font. id -> (glyph, its parts'
+# glyphs); only the glyph terms are compared, not the keyword terms between them.
+EXPECTED_HANZI_DECOMPOSITIONS = {
+    "hanzi-5130": ("儰", ['亻', '蒍']),
+    "hanzi-5149": ("光", ['⺌', '兀']),
+    "hanzi-5340": ("區", ['匸', '品']),
+    "hanzi-5645": ("噅", ['口', '為']),
+    "hanzi-5b3e": ("嬾", ['女', '賴']),
+    "hanzi-5bea": ("寪", ['宀', '為']),
+    "hanzi-5c1a": ("尚", ['⺌', '冋']),
+    "hanzi-5d7c": ("嵼", ['山', '產']),
+    "hanzi-5db4": ("嶴", ['奧', '山']),
+    "hanzi-5ee3": ("廣", ['广', '黃']),
+    "hanzi-5f53": ("当", ['⺌', '彐']),
+    "hanzi-649d": ("撝", ['扌', '為']),
+    "hanzi-64a7": ("撧", ['扌', '絶']),
+    "hanzi-6efb": ("滻", ['氵', '產']),
+    "hanzi-74ca": ("瓊", ['王', '敻']),
+    "hanzi-7a68": ("穨", ['禿', '貴']),
+    "hanzi-7c59": ("籙", ['竹', '錄']),
+    "hanzi-7d0d": ("納", ['糹', '內']),
+    "hanzi-7d7d": ("絽", ['糹', '呂']),
+    "hanzi-7d90": ("綐", ['糹', '兌']),
+    "hanzi-7e09": ("縉", ['糹', '晉']),
+    "hanzi-8096": ("肖", ['⺌', '月']),
+    "hanzi-820a": ("舊", ['雈', '臼']),
+    "hanzi-855d": ("蕝", ['艹', '絕']),
+    "hanzi-8608": ("蘈", ['艹', '頹']),
+    "hanzi-87e1": ("蟡", ['虫', '為']),
+    "hanzi-8853": ("術", ['彳', '朮', '亍']),
+    "hanzi-8956": ("襖", ['衤', '奧']),
+    "hanzi-89b7": ("覷", ['虛', '見']),
+    "hanzi-8a25": ("訥", ['言', '內']),
+    "hanzi-8a39": ("訹", ['言', '朮']),
+    "hanzi-8aa4": ("誤", ['言', '吳']),
+    "hanzi-8acd": ("諍", ['言', '爭']),
+    "hanzi-8afa": ("諺", ['言', '彥']),
+    "hanzi-8b82": ("讂", ['言', '敻']),
+    "hanzi-8edc": ("軜", ['車', '內']),
+    "hanzi-912c": ("鄬", ['為', '阝']),
+    "hanzi-9209": ("鈉", ['金', '內']),
+    "hanzi-921e": ("鈞", ['金', '勻']),
+    "hanzi-9265": ("鉥", ['金', '朮']),
+    "hanzi-928a": ("銊", ['金', '戍']),
+    "hanzi-928f": ("銏", ['金', '冊']),
+    "hanzi-92a9": ("銩", ['金', '丟']),
+    "hanzi-92c1": ("鋁", ['金', '呂']),
+    "hanzi-92d8": ("鋘", ['金', '吳']),
+    "hanzi-931a": ("錚", ['金', '爭']),
+    "hanzi-93df": ("鏟", ['金', '產']),
+    "hanzi-93f9": ("鏹", ['金', '強']),
+    "hanzi-9404": ("鐄", ['金', '黃']),
+    "hanzi-95ad": ("閭", ['門', '呂']),
+    "hanzi-99fe": ("駾", ['馬', '兌']),
+    "hanzi-9a04": ("騄", ['馬', '彔']),
+    "hanzi-9a49": ("驉", ['馬', '虛']),
+    "hanzi-9b76": ("魶", ['魚', '內']),
+    "hanzi-9bb5": ("鮵", ['魚', '兌']),
+    "hanzi-9c4b": ("鱋", ['魚', '虛']),
+    "hanzi-9c51": ("鱑", ['魚', '黃']),
+    "hanzi-9cf8": ("鳸", ['戶', '鳥']),
+    "hanzi-9d56": ("鵖", ['皀', '鳥']),
+    "hanzi-9f74": ("齴", ['齒', '彥']),
+    "hanzi-9fb8": ("龸", ['⺌', '冖']),
+    "hanzi-6220": ("戠", ['音', '戈']),
+    "hanzi-4e80": ("亀", ['𠂊', '电']),
+    "hanzi-4e0a": ("上", ['卜', '一']),
+}
+
 def check_decompositions(conn) -> list[str]:
     failures = []
     for kid, spec in EXPECTED_DECOMPOSITIONS.items():
@@ -4213,6 +4295,21 @@ def check_decompositions(conn) -> list[str]:
             failures.append(f"{kid} ({spec['character']}/{spec['keyword']}): "
                              f"{', '.join(detail_msg)} (expected {sorted(spec['expected_part_ids'])}, "
                              f"got {sorted(actual)})")
+    return failures
+
+
+def check_hanzi_decompositions(conn) -> list[str]:
+    """Pinned hanzi decompositions; skipped without zh-* rows, like check_hanzi_present."""
+    if conn.execute("SELECT 1 FROM kanji WHERE script LIKE 'zh-%' LIMIT 1").fetchone() is None:
+        return []
+    failures = []
+    for kid, (ch, glyphs) in EXPECTED_HANZI_DECOMPOSITIONS.items():
+        terms = [r[0] for r in conn.execute(
+            "SELECT p.part_term FROM parts p JOIN decompositions d ON d.id = p.decomposition_id "
+            "WHERE d.kanji_id = ? AND d.owner_id = 1 AND d.label = 'ids' ORDER BY p.position", (kid,))]
+        actual = [t for t in terms if len(t) == 1 and ord(t) > 0x2000]
+        if sorted(actual) != sorted(glyphs):
+            failures.append(f"{kid} ({ch}): expected parts {glyphs}, got {actual}")
     return failures
 
 
@@ -4609,6 +4706,7 @@ def main():
     all_failures = []
     all_failures += check_decompositions(conn)
     all_failures += check_hanzi_present(conn)
+    all_failures += check_hanzi_decompositions(conn)
     all_failures += check_primitive_images(conn)
     all_failures += check_no_kradfile_proxy(conn)
     all_failures += check_atomic(conn)
@@ -4623,6 +4721,7 @@ def main():
     all_failures += check_migration_atomicity()
 
     total_checks = (len(EXPECTED_DECOMPOSITIONS) + len(EXPECTED_HANZI_PRESENT)
+                    + len(EXPECTED_HANZI_DECOMPOSITIONS)
                     + len(EXPECTED_ATOMIC) + len(PERSON_RADICAL_HOSTS)
                     + len(NET_RADICAL_HOSTS) + len(WILD_DOG_RADICAL_HOSTS)
                     + len(HEISIG_PRIMITIVE_NAMES) + 5)

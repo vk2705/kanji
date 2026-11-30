@@ -31713,3 +31713,37 @@ Code fixes from its findings, all confirmed by reading the code:
 Not done: the silent preference-save failure (needs a UI decision), Android's HTTPS-only
 in-app navigation (needs an APK build and device check), and MCP script selection
 (already queued in CLAUDE.md).
+
+## 2026-11-30 — data fixes from the 2026-11-30 audit: 64 hanzi rows, 呼, 艘
+
+Owner asked for the audit's confirmed data findings to be fixed. Every one was
+re-checked against **prod's** current data first (the audit ran on the dev DB); all
+were unchanged there.
+
+**Hanzi (64 rows, `set_hanzi_parts.py`).** 55 are zh-Hant rows that `import_hanzi.py`
+built from cjkvi's first IDS, which is the `[G]` (Mainland) variant, instead of the `[T]`
+one: 納 from 内 for 內, 廣 from 黄 for 黃, 噅 from 爲 for 為, 鳸 from 户 for 戶 and so on. In each
+case cjkvi itself tags the replacement `[T]` (蘈's 頹 is the one untagged second IDS).
+Because a Japanese font draws exactly the Mainland/Japanese child, the check was
+rendered in Noto Serif CJK TC: the Taiwan font draws 為, 內, 產, 頹, 呂, 戶 in the hosts.
+The other rows had lost a visible piece: 光 尚 肖 龸 (⺌ + …), 当 (⺌ + 彐), 上 (only 一; now
+卜 + 一, since ⺊ has no row and renders the same), 鵖 (皀 + 鳥, cjkvi `[T]`); 亀 had a false 日
+(𠂊 + 电, as the Japanese row already is); 戠 is grouped 音 + 戈 per cjkvi `[TJK]`. All 64 are
+pinned in `test_regression_fixes.py`'s new `EXPECTED_HANZI_DECOMPOSITIONS`, which
+skips itself on a DB without hanzi rows, as `check_hanzi_present` does.
+
+**呼 (rtk1597): 口 + 平 → 口 + 乎.** The right side is 乎 (slanted top stroke, hooked
+vertical), and it is Heisig's primitive "question mark": his components column reads
+"mouth; even; water-lily; lily pad; question mark", the middle names being those of
+the 平 that 乎 contains; Kanshudo gives 乎 the same primitive name. New row
+`prim-question-mark:乎:question mark:平`. This also ends `audit_anachronistic_names.py`'s
+one finding, "question mark" resolving only to 耶 (frame 2720). 率's components also
+list "question mark" and are left alone: the render shows no 乎 shape in 率.
+
+**艘 (rtk2858): 舟,日,又 → 舟,臼,｜,又.** cjkvi has 叟 = ⿱⿻臼丨又. Rendered in the Japanese
+font beside 捜 and 痩, whose simplified top is a closed 申: 艘 keeps the traditional split
+臼 top with a vertical through it, so neither 日 nor 申 is right.
+
+**卿 kept**, correcting both the audit and this doc's previous entry: its middle renders
+identical to 即's left and 郷's middle, which this project writes as 皀 throughout (cjkvi
+uses the same placeholder for all three).

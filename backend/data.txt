@@ -2062,7 +2062,14 @@ rtk1593:既:previously,waitress:皀,旡
 rtk1594:概:outline:既,木
 rtk1595:慨:rue:既,忄
 rtk1596:平:even,lily pad,water-lily:干,丷
-rtk1597:呼:call:口,平
+# 2026-11-30 (audit 2026-11-30, docs/audits/2026-11-30/report.md): the right
+# side is 乎, not 平 -- the top stroke slants and the vertical ends in a hook.
+# Heisig's components column reads "mouth; even; water-lily; lily pad;
+# question mark": "question mark" is his primitive 乎, and "even; water-lily;
+# lily pad" are the names of the 平 it contains (Kanshudo also gives 乎 the
+# primitive name "question mark"). New row prim-question-mark below. Also ends
+# the anachronism where "question mark" resolved only to 耶 (frame 2720).
+rtk1597:呼:call:口,乎
 rtk1598:坪:two-mat area:土,平
 rtk1599:評:evaluate:言,平
 rtk1600:刈:reap:㐅,刀
@@ -3947,7 +3954,11 @@ rtk2857:鑿:chisel:prim-twigs,千,臼,殳,金
 # lower-right stroke is a plain hook, matching 又's two strokes, not 支's
 # four-stroke cross-plus-hook shape. 支 replaced with 又 to match the
 # established shape-family reading.
-rtk2858:艘:counter for small boats:舟,日,又
+# 2026-11-30 (audit 2026-11-30): the right side is the traditional 叟, whose
+# top is 臼 with a vertical through it (cjkvi 叟 = ⿱⿻臼丨又), not 日. Rendered
+# in the Japanese font beside 捜/痩 (whose simplified top is a closed 申) and
+# 臼: 艘 keeps the split 臼 top. 日 replaced with 臼 + ｜.
+rtk2858:艘:counter for small boats:舟,臼,｜,又
 rtk2859:瞑:sleep:冥,目
 rtk2860:暝:dark:冥,日
 rtk2861:坐:sit:从,土
@@ -6780,3 +6791,8 @@ prim-hooked-horizontal:乛:hooked horizontal
 # hosts (番 審 翻 藩) in one edit; verified by search: "dice" at depth 1 now
 # matches rtk2058 番 directly (previously only via the already-registered
 # "animal tracks").
+
+# 2026-11-30 (audit 2026-11-30): Heisig's "question mark", the right side of
+# 呼 (rtk1597). Built on 平 in his expansion ("even; water-lily; lily pad");
+# the slanting top stroke and the final hook are what set it apart.
+prim-question-mark:乎:question mark:平
