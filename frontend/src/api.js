@@ -245,12 +245,15 @@ const sentEvents = new Set();
 export function recordEvent(kind) {
   if (sentEvents.has(kind)) return;
   sentEvents.add(kind);
+  // Forget it on failure, so the next search/detail view retries it.
   fetch(`${BASE}/analytics/event`, {
     method: "POST",
     credentials: "include",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ kind }),
-  }).catch(() => {});
+  })
+    .then((res) => { if (!res.ok) sentEvents.delete(kind); })
+    .catch(() => sentEvents.delete(kind));
 }
 
 export function recordPageView() {

@@ -46,7 +46,11 @@ def main():
     if not DB_PATH.exists():
         raise SystemExit(f"No database at {DB_PATH}")
 
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=args.retain_days)).isoformat()
+    # Midnight UTC, so only whole days are rolled up: a cutoff with a time of day
+    # split one date between a summary row and live rows, and the next run
+    # summarised the rest of it again (2026-11-30 audit).
+    cutoff_day = (datetime.now(timezone.utc) - timedelta(days=args.retain_days)).date()
+    cutoff = cutoff_day.isoformat()
 
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row

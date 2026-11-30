@@ -463,6 +463,24 @@ def _migrate_v11(conn):
 _register(11, _migrate_v11)
 
 
+def _migrate_v12(conn):
+    """One account per external identity: UNIQUE(auth_provider, provider_user_id).
+
+    Google first login is SELECT-then-INSERT (auth.py's google_login), and nothing
+    in the schema stopped two rows for the same Google `sub`. Found by the
+    2026-11-30 audit; prod had no duplicates when this landed, so the index is
+    created as is rather than after a dedupe. Partial, because local accounts
+    leave provider_user_id NULL.
+    """
+    conn.execute(
+        "CREATE UNIQUE INDEX IF NOT EXISTS idx_users_provider_identity "
+        "ON users(auth_provider, provider_user_id) WHERE provider_user_id IS NOT NULL"
+    )
+
+
+_register(12, _migrate_v12)
+
+
 def record_page_view(conn, visitor_id: str, path: str | None):
     conn.execute(
         "INSERT INTO page_views (visitor_id, path) VALUES (?, ?)",

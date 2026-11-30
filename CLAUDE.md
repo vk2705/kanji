@@ -184,8 +184,10 @@ above (minus the last two `users` columns), v2 added `users.ui_language`/`study_
 v3 added `kanji.image_url`, v4 added `decomposition_reviews`, v5 added `page_views`, v6
 added `daily_visit_summary`/`known_visitors` (analytics retention), v7 added
 `kanji.onyomi`/`kunyomi`/`pinyin` (see Pronunciation display below), v8 split comma-separated
-system keywords into per-term aliases, v9 added `visitor_engagement` (see Analytics), v10 renamed the alternate-decomposition label to `alternative`. Adding a v11 means
-writing a new `_migrate_v11` function and calling `_register(11, _migrate_v11)` right after
+system keywords into per-term aliases, v9 added `visitor_engagement` (see Analytics), v10 renamed the alternate-decomposition label to `alternative`, v11 indexed
+`parts(decomposition_id, position)`, v12 made `users(auth_provider, provider_user_id)` unique
+(partial, non-NULL ids only). Adding a v13 means
+writing a new `_migrate_v13` function and calling `_register(13, _migrate_v13)` right after
 it, **not** touching the existing registered functions (they must stay
 non-idempotent-safe, i.e. never re-run against an already-migrated DB).
 

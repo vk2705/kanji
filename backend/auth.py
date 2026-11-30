@@ -1,5 +1,6 @@
 import os
 import secrets
+import sqlite3
 from datetime import datetime, timedelta, timezone
 
 import bcrypt
@@ -186,13 +187,25 @@ def google_login(body: GoogleLoginBody, response: Response, conn=Depends(db_conn
         email = idinfo.get("email")
         base_username = (email.split("@")[0] if email else f"google{provider_user_id}").strip().lower() or f"google{provider_user_id}"
         username = _unique_username(conn, base_username)
-        cur = conn.execute(
-            "INSERT INTO users (username, password_hash, auth_provider, provider_user_id, display_name, ui_language, study_script) "
-            "VALUES (?, NULL, 'google', ?, ?, ?, ?)",
-            (username, provider_user_id, idinfo.get("name") or username, body.ui_language, body.study_script),
-        )
-        conn.commit()
-        user_id = cur.lastrowid
+        try:
+            cur = conn.execute(
+                "INSERT INTO users (username, password_hash, auth_provider, provider_user_id, display_name, ui_language, study_script) "
+                "VALUES (?, NULL, 'google', ?, ?, ?, ?)",
+                (username, provider_user_id, idinfo.get("name") or username, body.ui_language, body.study_script),
+            )
+            conn.commit()
+            user_id = cur.lastrowid
+        except sqlite3.IntegrityError:
+            # A concurrent first login for the same Google account won the insert
+            # (UNIQUE provider identity, or the same derived username): use its row.
+            conn.rollback()
+            row = conn.execute(
+                "SELECT id FROM users WHERE auth_provider = 'google' AND provider_user_id = ?",
+                (provider_user_id,),
+            ).fetchone()
+            if not row:
+                raise
+            user_id = row["id"]
 
     token = create_session(conn, user_id)
     _set_session_cookie(response, token)

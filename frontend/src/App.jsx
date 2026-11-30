@@ -261,7 +261,8 @@ export default function App() {
       next.delete("mine");
       return next.size ? next : new Set(SOURCE_SCOPES.map((s) => s.value));
     });
-  }, [user]);
+    // authResolved too: for an anonymous visitor only it changes (user stays null).
+  }, [user, authResolved]);
 
   // null (not an explicit full list) when every scope is active, so the API call
   // matches its own "no restriction" default instead of sending a redundant filter.

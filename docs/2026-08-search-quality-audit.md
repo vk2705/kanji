@@ -31679,3 +31679,37 @@ notice (2026-11-24, addressed to the search-quality-audit project-lead
 routine specifically) is moot for this job either way, same as the
 preceding daily entries' reasoning — the pending count is zero regardless
 of which routine the notice is read as covering. Stopping here.
+
+## 2026-11-30 — review of the 2026-11-30 read-only audit; code fixes from it
+
+Another AI session produced a read-only audit (`docs/audits/2026-11-30/`), reviewed by
+two further sessions before it was pushed. Main finding of the review: the audit ran
+against this dev box's `kanji.db` (24,533 rows, 279 legacy `rad*` rows), not prod's
+(24,249 rows, none), so its 剋/峪 self-references and the whole duplicate-glyph section
+do not exist on prod. Its 193 "high-confidence" Japanese grouped primaries (涯 → 厓 + 水,
+歌 → 哥 + 欠, …) would replace Heisig's breakdown with characters RTK never teaches, against
+the documented primary-is-Heisig policy, and are left as an owner decision. Valid on
+prod: the hanzi rows of 亀 (false 日), 上 (only 一), 光 (only 兀), 廣 (Japanese 黄) and the
+Traditional-host-with-Simplified-child family; 艘's false 日. Corrected: 卿 needs its
+real middle shape (as in 郷), not just 皀 removed; 呼's "question mark" is inferable from
+Heisig's CSV, and the bug is 口 + 平 where the glyph is 口 + 乎. No data was changed.
+
+The bundle was trimmed from 7.1 MB to 0.75 MB (per-entry dumps, raw detector output and
+direct-match rows dropped), two TSV defects found by a reviewer were fixed (literal `-` in
+19,431 empty cells, two duplicated columns), and `report.md` now opens with these notes.
+
+Code fixes from its findings, all confirmed by reading the code:
+- `App.jsx`: the effect that drops the `mine` source for anonymous visitors depended only
+  on `user`, which stays null for them, so it never ran once `/auth/me` resolved.
+- Google first login: `_migrate_v12` adds a partial unique index on
+  `users(auth_provider, provider_user_id)` (prod had no duplicates), and `google_login`
+  falls back to the winning row on `IntegrityError` instead of failing. The audit's
+  "High" was overstated: the shared derived username already blocked a second account.
+- `prune_page_views.py` cuts at midnight UTC, so a day is never split between a summary
+  row and live rows and summarised twice.
+- `recordEvent` forgets a kind whose request failed, so the next action retries it.
+- The decomposition-history section says the history could not be loaded instead of
+  disappearing as if there were none.
+Not done: the silent preference-save failure (needs a UI decision), Android's HTTPS-only
+in-app navigation (needs an APK build and device check), and MCP script selection
+(already queued in CLAUDE.md).

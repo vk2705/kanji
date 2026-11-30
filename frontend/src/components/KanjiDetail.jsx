@@ -297,12 +297,25 @@ function DecompositionReview({ decompositionId, myReview, lang, onReviewed }) {
 // 2026-10-21: "has it been reviewed? was it degraded by a review?").
 function DecompositionHistory({ kanjiId, lang }) {
   const [history, setHistory] = useState(null);
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
     const controller = new AbortController();
     setHistory(null);
-    getKanjiHistory(kanjiId, controller.signal).then(setHistory).catch(() => {});
+    setFailed(false);
+    getKanjiHistory(kanjiId, controller.signal).then(setHistory).catch((err) => {
+      if (err.name !== "AbortError") setFailed(true);
+    });
     return () => controller.abort();
   }, [kanjiId]);
+  // A failed request is not "no history": say so instead of hiding the section.
+  if (failed) {
+    return (
+      <section className="detail-section history-section">
+        <h3>{t(lang, "historyHeading")}</h3>
+        <p className="login-hint">{t(lang, "historyLoadFailed")}</p>
+      </section>
+    );
+  }
   if (!history || !history.available) return null;
   const versions = [...history.versions].reverse();
   const reviews = [...history.reviews].reverse();

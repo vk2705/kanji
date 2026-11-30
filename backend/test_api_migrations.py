@@ -193,3 +193,19 @@ def test_v10_renames_alternate_label_in_place(db_path):
     assert got[rows["ids"]] == "ids"
     assert got[rows[None]] is None
     conn.close()
+
+
+def test_provider_identity_is_unique(db_path):
+    """_migrate_v12: one account per external identity; local accounts (NULL id) unaffected."""
+    conn = database.get_db()
+    insert = ("INSERT INTO users (username, password_hash, auth_provider, provider_user_id) "
+              "VALUES (?, NULL, ?, ?)")
+    conn.execute(insert, ("g1", "google", "sub-123"))
+    try:
+        conn.execute(insert, ("g2", "google", "sub-123"))
+        raise AssertionError("duplicate Google identity was accepted")
+    except sqlite3.IntegrityError:
+        pass
+    conn.execute(insert, ("l1", "local", None))
+    conn.execute(insert, ("l2", "local", None))
+    conn.close()
