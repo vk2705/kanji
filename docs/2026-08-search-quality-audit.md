@@ -31824,3 +31824,24 @@ live.
 If the owner's Google consent screen stays in "Testing" status, Google expires the
 refresh token after 7 days and the nightly upload starts failing; it must be "In
 production". `journalctl -u kanji-offsite-backup.service` shows failures.
+
+## 2026-12-01 — full re-review: 0 pending rows, no-op
+
+Daily firing of the full re-review chunk job (all 3,000 Japanese kanji,
+`docs/kanji_full_review.json` / `backend/full_review.py`). Pre-work checks:
+`git status` showed no uncommitted `backend/data.txt` or
+`docs/kanji_full_review.json` changes (no prior run died midway) — only the
+usual nightly-rebuilt `docs/decomposition_worklist.json` and
+`docs/kanji_review_coverage.tsv`, plus unrelated stray files on this shared
+box, left alone per the task's own instructions. Those two files blocked a
+plain `git pull` (this box's global `pull.rebase=true`), so they were
+stashed, `git pull --no-rebase origin master` ran clean (already up to
+date, HEAD `3696bba`), and the stash was popped back.
+
+`cd backend && ./venv/bin/python3 full_review.py --pending-count` returned
+`0 pending / 3000 total` — every Japanese kanji has already been decided
+(keep/fixed/needs-render). Per the task's own guardrail ("If there are 0
+pending rows, say so in the doc entry and stop"), no chunk to work today.
+
+No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
+and no `backend/data.txt` edits were made. Stopping here.
