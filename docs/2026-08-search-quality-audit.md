@@ -31769,3 +31769,34 @@ Also committed `backend/test_api_security.py`: 25 abuse-focused API tests writte
 
 Still open: an off-host copy. `offsite_backup.py` needs an `rclone` remote the owner
 chooses and configures on prod (credentials outside the repo); `rclone` is not installed.
+
+## 2026-12-01 — hanzi worklist job: still 0 pending, no-op
+
+Daily firing of the hanzi-worklist chunk job. Pre-work baseline checks: the
+interrupted-run check (committed vs. pending decisions in
+`docs/hanzi_decomposition_worklist.json`) came back clean (`0`); `backend/kanji.db`
+exists; and `./venv/bin/pytest -v` passed (109 passed — one more than the
+108 these entries quoted through 2026-11-30, from `test_gloss_aliases.py`
+landing via unrelated same-week work). Ran `backup_db.py` as the task's own
+"always back up first" step requires regardless of whether a change turns
+out to be needed (one new snapshot written, `uploads/` still absent so
+nothing to archive there). `git status` showed only the two files other
+routines rebuild nightly (`docs/decomposition_worklist.json`,
+`docs/kanji_review_coverage.tsv`) modified, plus the usual unrelated stray
+files/DB backups/images this shared box accumulates — left alone, per the
+task's own instruction.
+
+`cd backend && ./venv/bin/python3 hanzi_worklist_next.py -n 20` returned
+`0 pending / 482 total`, confirmed again with `--pending-count` — same
+totals as every entry since 2026-11-22 and the same status breakdown
+(406 `keep-ours`, 47 `needs-render`, 18 `custom`, 11 `use-cjkvi`). Every row
+in the hanzi worklist is still already reviewed; nothing to chunk through
+today.
+
+No renders and no `kanji.db`/`data.txt` edits were made. This file's
+top-of-file stop notice (2026-11-24, addressed to the top-level
+search-quality-audit project-lead routine specifically) remains moot for
+this job either way, same as every entry since 2026-11-24 has reasoned —
+the pending count is zero regardless of which routine the notice is read
+as covering. Per the task's own guardrail ("If the worklist has 0 pending
+rows, just say so in the doc entry and stop"), stopping here.
