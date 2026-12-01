@@ -1,0 +1,10 @@
+[Unit]
+Description=Roll up and prune page_views older than 90 days (backend/prune_page_views.py)
+After=network.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/kanji/backend
+ExecStart=/opt/kanji/backend/venv/bin/python3 /opt/kanji/backend/prune_page_views.py

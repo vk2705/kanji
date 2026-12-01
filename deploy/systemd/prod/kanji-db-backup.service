@@ -1,0 +1,10 @@
+[Unit]
+Description=Backup kanji.db and uploads (backend/backup_db.py)
+After=network.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/kanji/backend
+ExecStart=/opt/kanji/backend/venv/bin/python3 /opt/kanji/backend/backup_db.py
