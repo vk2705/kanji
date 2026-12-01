@@ -1,0 +1,17 @@
+[Unit]
+Description=Back up kanji.db and copy it, encrypted, to Google Drive (backend/offsite_backup.py)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/kanji/backend
+# KANJI_BACKUP_REMOTE=kanji-gdrive-crypt: -- the rclone crypt remote over Google Drive,
+# configured by the owner in /home/ubuntu/.config/rclone/rclone.conf (never in this repo).
+EnvironmentFile=/etc/kanji/offsite-backup.env
+ExecStart=/opt/kanji/backend/venv/bin/python3 /opt/kanji/backend/offsite_backup.py
+# Drive has no lifecycle rules: drop copies older than 60 days, bypassing the trash
+# so they stop counting against the Drive quota.
+ExecStartPost=/usr/bin/rclone delete --min-age 60d --drive-use-trash=false ${KANJI_BACKUP_REMOTE}

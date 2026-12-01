@@ -16,6 +16,15 @@ systemctl list-timers 'kanji-*'
 - `kanji-pageview-prune` — weekly, `prune_page_views.py`: rolls up and deletes
   `page_views` rows older than 90 days, whole UTC days only.
 
-Not installed yet: an off-host copy (`offsite_backup.py`). It needs an `rclone` remote
-chosen and configured by the owner, credentials outside this repo; see
-DEPLOY_README.md, "Scheduled backup and tested restore".
+- `kanji-offsite-backup` — nightly 03:45 UTC, `offsite_backup.py`: a fresh backup
+  copied to the owner's Google Drive through the rclone remote `kanji-gdrive-crypt:`
+  (a `crypt` remote over a `drive` remote with scope `drive.file`, so rclone sees only
+  the files it created), then copies older than 60 days are deleted. The remote name is
+  in `/etc/kanji/offsite-backup.env`; the credentials and the crypt password are in
+  `/home/ubuntu/.config/rclone/rclone.conf` and never in this repo. **Keep the crypt
+  password somewhere other than this VM**: without it the Drive copies cannot be read.
+  Enable only once `rclone lsf kanji-gdrive-crypt:` works:
+  `sudo systemctl enable --now kanji-offsite-backup.timer`.
+
+Restoring from Drive: `rclone copy kanji-gdrive-crypt:kanji-YYYYMMDD-HHMMSS.db backups/`
+on a machine with the same rclone config, then `restore_backup.py` as in DEPLOY_README.md.

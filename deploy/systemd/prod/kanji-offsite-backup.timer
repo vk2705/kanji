@@ -1,0 +1,10 @@
+[Unit]
+Description=Nightly off-host backup of kanji.db to Google Drive
+
+[Timer]
+OnCalendar=*-*-* 03:45:00
+RandomizedDelaySec=300
+Persistent=true
+
+[Install]
+WantedBy=timers.target
