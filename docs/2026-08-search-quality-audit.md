@@ -31747,3 +31747,25 @@ font beside 捜 and 痩, whose simplified top is a closed 申: 艘 keeps the tra
 **卿 kept**, correcting both the audit and this doc's previous entry: its middle renders
 identical to 即's left and 郷's middle, which this project writes as 皀 throughout (cjkvi
 uses the same placeholder for all three).
+
+## 2026-12-01 — prod had no scheduled jobs; backup and prune timers installed
+
+`docs/review-nov26.md` (untracked, written 2026-12-01) restates the ten findings of
+`docs/2026-08-31-architecture-review.md`, all fixed in August; its one open item is
+off-host backup. Checking that on prod found a bigger gap: **no timer of this app ran on
+prod at all**. The backup and page-view-prune units only ever existed on the old box
+(srv.alteon.help, still has them) and were not recreated after the 2026-09-20 move, so
+prod's only database backups were two manual ones (2026-11-21, 2026-11-30).
+
+Installed on prod from new reference copies in `deploy/systemd/prod/`:
+`kanji-db-backup.timer` (nightly 03:15 UTC, `backup_db.py`) and
+`kanji-pageview-prune.timer` (weekly, `prune_page_views.py`). Verified: the backup unit run
+once by hand succeeded; the prune dry-run found nothing older than 90 days yet; and a
+restore drill (`restore_backup.py` of that backup into a throwaway directory) passed
+`integrity_check` with row counts identical to the live database in every table checked.
+
+Also committed `backend/test_api_security.py`: 25 abuse-focused API tests written
+2026-09-21 and never committed, so CI never ran them. All pass.
+
+Still open: an off-host copy. `offsite_backup.py` needs an `rclone` remote the owner
+chooses and configures on prod (credentials outside the repo); `rclone` is not installed.
