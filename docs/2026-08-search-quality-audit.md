@@ -31800,3 +31800,27 @@ this job either way, same as every entry since 2026-11-24 has reasoned —
 the pending count is zero regardless of which routine the notice is read
 as covering. Per the task's own guardrail ("If the worklist has 0 pending
 rows, just say so in the doc entry and stop"), stopping here.
+
+## 2026-12-01 — off-host backups to the owner's Google Drive
+
+Owner chose Google Drive. On prod: `rclone` 1.60 installed; remote `gdrive` uses the
+owner's own Google OAuth client (not rclone's shared, rate-limited one) with scope
+`drive.file`, so rclone sees only files it created; `kanji-gdrive-crypt` is a `crypt`
+remote over `gdrive:kanji-backups` with a generated password the owner keeps outside the
+VM (file and folder names are encrypted too). Sign-in ran without a port tunnel: the
+owner's `rclone config reconnect` on prod listened on 127.0.0.1:53682, the Google consent
+URL was taken from its redirect on prod, and the owner's browser's failed redirect URL
+was replayed to it on prod, so the token never left the VM. A half-made remote from an
+earlier attempt (`vitaly_gdrive`, no type) was deleted.
+
+`kanji-offsite-backup.timer` (nightly 03:45 UTC, unit in `deploy/systemd/prod/`) runs
+`offsite_backup.py` and then deletes Drive copies older than 60 days, bypassing the
+trash so they stop counting against the quota (Drive has no lifecycle rules). First run
+through systemd succeeded; a drill then rebuilt the crypt remote from the plain password
+alone (env-var config, not rclone.conf), downloaded and decrypted that copy, and
+restored it into a throwaway directory: `integrity_check` ok, row counts identical to
+live.
+
+If the owner's Google consent screen stays in "Testing" status, Google expires the
+refresh token after 7 days and the nightly upload starts failing; it must be "In
+production". `journalctl -u kanji-offsite-backup.service` shows failures.
