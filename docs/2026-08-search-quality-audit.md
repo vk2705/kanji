@@ -31845,3 +31845,39 @@ pending rows, say so in the doc entry and stop"), no chunk to work today.
 
 No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
 and no `backend/data.txt` edits were made. Stopping here.
+
+## 2026-12-02 — hanzi worklist job: still 0 pending, no-op
+
+Daily firing of the hanzi-worklist chunk job. Pre-work checks: the
+interrupted-run check (committed vs. pending decisions in
+`docs/hanzi_decomposition_worklist.json`) came back clean (`0`);
+`backend/kanji.db` exists (24MB, last modified Nov 30); and
+`./venv/bin/pytest -v` passed (109 passed, same as 2026-12-01). Ran
+`backup_db.py` as the task's own "always back up first" step requires
+regardless of whether a change turns out needed (one new snapshot written,
+`uploads/` still absent so nothing to archive there; one old snapshot
+pruned). `git status` on the worklist/doc files showed both clean against
+`origin/master` — unlike the initial snapshot at session start, which only
+flagged `docs/decomposition_worklist.json` and
+`docs/kanji_review_coverage.tsv` (the separate full-review/CSV-regen
+routines' own files, not this job's) as modified; left those alone per the
+task's own instruction.
+
+`cd backend && ./venv/bin/python3 hanzi_worklist_next.py -n 20` returned
+`0 pending / 482 total`, confirmed again with `--pending-count` — same
+totals and the same status breakdown as every entry since 2026-11-22
+(406 `keep-ours`, 47 `needs-render`, 18 `custom`, 11 `use-cjkvi`). Every row
+in the hanzi worklist is still already reviewed; nothing to chunk through
+today.
+
+No renders and no `kanji.db` edits were made. This file's top-of-file stop
+notice (2026-11-24, addressed to the top-level search-quality-audit
+project-lead routine specifically) remains moot for this job either way,
+same as every entry since 2026-11-24 has reasoned — the pending count is
+zero regardless of which routine the notice is read as covering. Not
+sending another `PushNotification` about the account-level schedule still
+being live — that condition was already reported multiple times between
+2026-11-24 and 2026-11-25 by this and other routines sharing this file, and
+a ninth day of repeating it would just be noise. Per the task's own
+guardrail ("If the worklist has 0 pending rows, just say so in the doc
+entry and stop"), stopping here.
