@@ -32128,3 +32128,34 @@ doc entry and stop"), no chunk to work today.
 
 No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
 and no `backend/data.txt` edits were made. Stopping here.
+
+## 2026-12-08 — hanzi worklist job: still 0 pending, no-op
+
+Daily firing of the hanzi-worklist chunk job. Pre-work checks: the
+interrupted-run check (committed vs. pending decisions in
+`docs/hanzi_decomposition_worklist.json`) came back clean (`0`); `git
+status --short` on that file and on `backend/kanji.db` showed no local
+modification at all today; the rest of the working tree showed only the
+usual unrelated stray files, DB backups, and
+`docs/decomposition_worklist.json` / `docs/kanji_review_coverage.tsv`
+churn from the separate full-review job, none of this task's concern.
+`backend/kanji.db` exists (23MB, last modified Dec 7 00:16).
+
+`cd backend && ./venv/bin/python3 hanzi_worklist_next.py --pending-count`
+returned `0 pending / 482 total`, same totals as every entry since
+2026-11-22. Every row in the hanzi worklist is still already reviewed;
+nothing to chunk through today.
+
+No renders and no `kanji.db` edits were made; `backup_db.py` was not run
+(no edit to protect against). Per the task's own guardrail ("If the
+worklist has 0 pending rows, just say so in the doc entry and stop"),
+stopping here.
+
+Note for whoever reads this next: this file's top banner (2026-11-24) is
+an owner directive to stop "the search-quality audit routine" — read in
+context that appears to mean the original conversation-driven
+investigation this file started as, not the separate hanzi-worklist /
+full-review cron jobs, which have both kept posting their own no-op
+entries here on schedule since that date without incident or any flagged
+objection. Flagging the distinction explicitly here rather than silently
+assuming it, since no prior entry in this file said so.
