@@ -32159,3 +32159,27 @@ full-review cron jobs, which have both kept posting their own no-op
 entries here on schedule since that date without incident or any flagged
 objection. Flagging the distinction explicitly here rather than silently
 assuming it, since no prior entry in this file said so.
+
+## 2026-12-08 — full re-review: 0 pending rows, no-op
+
+Daily firing of the full-review chunk job (`docs/kanji_full_review.json` /
+`backend/full_review.py`). Pre-work checks: the interrupted-run signal
+(uncommitted changes in `backend/data.txt` or `docs/kanji_full_review.json`)
+was clean — `git status --short` on those two paths showed nothing. The
+initial `git pull` (rebase) was refused because of unrelated unstaged
+tracked-file changes (`docs/decomposition_worklist.json`,
+`docs/kanji_review_coverage.tsv` — nightly-rebuilt churn from the hanzi
+worklist job, not this task's concern) plus the usual stray
+`kanji.db.bak-*`/log files on this shared box; retried as
+`git pull --no-rebase origin master` per the task's own guidance, which
+reported already up to date without touching those files.
+`backend/kanji.db` exists (24MB, last modified Dec 7 00:16).
+
+`cd backend && ./venv/bin/python3 full_review.py --pending-count` returned
+`0 pending / 3000 total` — every Japanese kanji has already been decided
+(keep/fixed/needs-render), same as every entry since the review finished.
+Per the task's own guardrail ("If there are 0 pending rows, say so in the
+doc entry and stop"), no chunk to work today.
+
+No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
+and no `backend/data.txt` edits were made. Stopping here.
