@@ -32205,3 +32205,28 @@ No renders, no `backup_db.py` (the pytest run above needed no DB edit to
 protect against), and no `kanji.db` edits were made. Per the task's own
 guardrail ("If the worklist has 0 pending rows, just say so in the doc
 entry and stop"), stopping here.
+
+## 2026-12-10 — hanzi worklist job: still 0 pending, no-op
+
+Daily firing of the hanzi-worklist chunk job. Pre-work checks: the
+interrupted-run check (committed vs. pending decisions in
+`docs/hanzi_decomposition_worklist.json`) came back clean (`0`); `git
+status --short` on that file and on `backend/kanji.db` showed no local
+modification at all today. `backend/kanji.db` exists (23MB, last modified
+Dec 7 00:16). `git pull --no-rebase origin master` reported already up to
+date.
+
+`cd backend && ./venv/bin/python3 hanzi_worklist_next.py -n 20` returned
+"0 pending / 482 total -- next 0:" — no rows to review, same totals as
+every entry since 2026-11-22. `--pending-count` confirmed the same.
+
+This file's top-of-file stop notice (2026-11-24, addressed to the
+top-level search-quality-audit project-lead routine, not this hanzi-worklist
+sub-job — see the 2026-11-24/25 entries above for that reasoning, and the
+`PushNotification` already sent once that day) doesn't change anything here
+either way, since the pending count is what ends this session regardless.
+
+No renders, no `backup_db.py`, no `kanji.db` edits, no pytest run needed
+(nothing was going to touch the DB). Per the task's own guardrail ("If the
+worklist has 0 pending rows, just say so in the doc entry and stop"),
+stopping here.
