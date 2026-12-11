@@ -32254,3 +32254,23 @@ doc entry and stop"), no chunk to work today.
 
 No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
 and no `backend/data.txt` edits were made. Stopping here.
+
+## 2026-12-11 — hanzi worklist: still 0 pending, no-op
+
+Daily firing of the hanzi decomposition-quality worklist chunk job.
+Pre-work checks: the interrupted-run signal (decisions present in the
+working copy of `docs/hanzi_decomposition_worklist.json` but not yet
+committed) printed `0`, and `git status --short` on that file alone showed
+no modification at all — the nightly rebuild job didn't even touch it this
+time. `backend/kanji.db` exists (24MB, last modified Dec 7 00:16). `git
+pull --no-rebase origin master` reported already up to date.
+
+`cd backend && ./venv/bin/python3 hanzi_worklist_next.py --pending-count`
+returned `0 pending / 482 total` — every row in the hanzi worklist has
+already been decided (keep-ours/use-cjkvi/custom/needs-render), same
+totals as every entry since 2026-11-22. Per the task's own guardrail ("If
+the worklist has 0 pending rows, just say so in the doc entry and stop"),
+there was no chunk of 20 to review.
+
+No renders, no `backup_db.py`, no pytest run, and no `kanji.db` edits were
+made. Stopping here.
