@@ -32316,3 +32316,24 @@ there was no chunk of 20 to review.
 
 No renders, no `backup_db.py`, no pytest run, and no `kanji.db` edits were
 made. Stopping here.
+
+## 2026-12-12 — full re-review: no-op, 0 pending
+
+Daily firing of the full re-review of every Japanese kanji
+(`backend/full_review.py`). Pre-work checks: `git pull` initially refused
+("cannot pull with rebase: you have unstaged changes") because of the usual
+unrelated `docs/decomposition_worklist.json`/`docs/kanji_review_coverage.tsv`
+churn (nightly-rebuilt by other jobs, not this task's concern) — stashed,
+pulled (already up to date with `origin/master`), restored. The
+interrupted-run signal (uncommitted changes in `backend/data.txt` or
+`docs/kanji_full_review.json`) was clean. `backend/kanji.db` exists (24MB,
+last modified Dec 7 00:16).
+
+`cd backend && ./venv/bin/python3 full_review.py --pending-count` returned
+`0 pending / 3000 total` — every Japanese kanji has already been decided
+(keep/fixed/needs-render), same as every entry since the review finished.
+Per the task's own guardrail ("If there are 0 pending rows, say so in the
+doc entry and stop"), no chunk to work today.
+
+No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
+and no `backend/data.txt` edits were made. Stopping here.
