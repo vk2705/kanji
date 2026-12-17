@@ -32495,6 +32495,35 @@ of 20 to review today.
 No renders, no `backup_db.py` (nothing pending to back up for), and no
 `backend/kanji.db` edits were made. Stopping here.
 
+## 2026-12-17 — hanzi worklist: still 0 pending, no-op
+
+Daily firing of the hanzi decomposition-quality worklist chunk job.
+Pre-work checks: the interrupted-run signal (decisions present in the
+working copy of `docs/hanzi_decomposition_worklist.json` but not yet
+committed upstream) printed `0` — nothing to build on or flag. `git
+status --short` on the worklist/audit-doc paths specifically came back
+clean. `backend/kanji.db` exists (23MB, last modified Dec 14 00:23).
+
+Ran `./venv/bin/pytest -v` as the baseline check before looking at the
+pending count — all 109 tests passed. Also ran `backup_db.py` (per this
+task's "always back up first" instruction, ahead of knowing whether
+there'd be anything to apply) — it wrote a fresh snapshot to
+`backend/backups/kanji-20261217-100423.db`; no `uploads/` to back up.
+That backup turned out not to be needed this run since nothing ended up
+changing, but it's a cheap, harmless read of the DB taken before the
+pending-count check rather than after.
+
+`cd backend && ./venv/bin/python3 hanzi_worklist_next.py -n 20` returned
+an empty batch, and `--pending-count` confirmed `0 pending / 482 total` —
+every row in the hanzi worklist has already been decided
+(keep-ours/use-cjkvi/custom/needs-render), same totals as every entry
+since 2026-11-22. Per the task's own guardrail ("If the worklist has 0
+pending rows, just say so in the doc entry and stop"), there was no chunk
+of 20 to review today.
+
+No renders and no `backend/kanji.db` content changes were made (the
+backup above is a read-only snapshot, not a data edit). Stopping here.
+
 ## 2026-12-16 — full re-review: still 0 pending, no-op
 
 Daily firing of the FULL re-review chunk job (`full_review.py -n 50`).
