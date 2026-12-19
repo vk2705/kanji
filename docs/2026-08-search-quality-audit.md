@@ -32642,3 +32642,27 @@ today.
 
 No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
 and no `backend/data.txt` edits were made. Stopping here.
+
+## 2026-12-19 — full re-review: still 0 pending, no-op
+
+Daily firing of the FULL re-review chunk job (`full_review.py -n 50`).
+Pre-work checks: `git status --short` on `backend/data.txt` and
+`docs/kanji_full_review.json` specifically came back clean, so there was
+no "previous run died midway" signal to build on or flag. The only
+modified tracked files were the two this job is told to ignore
+(`docs/decomposition_worklist.json`, rebuilt nightly by the unrelated
+hanzi/Google-disagreement job, and `docs/kanji_review_coverage.tsv`), plus
+a pile of unrelated untracked scratch files from other sessions. A plain
+`git pull` failed because those two ignorable modified files blocked the
+configured rebase strategy; stashed just those two, pulled (already up to
+date), and restored them. `backend/kanji.db` exists.
+
+`cd backend && ./venv/bin/python3 full_review.py --pending-count` returned
+`0 pending / 3000 total` — every Japanese kanji has already been decided
+(keep/fixed/needs-render), same as every full-review entry since
+2026-12-14. Per this task's own guardrail ("If there are 0 pending rows,
+say so in the doc entry and stop"), there was no chunk of 50 to review
+today.
+
+No renders, no `backup_db.py`, no pytest/regression/audit baseline runs,
+and no `backend/data.txt` edits were made. Stopping here.
